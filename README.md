@@ -1,143 +1,159 @@
-Terraria Vanilla+
+# Terraria Vanilla+
 
-Refine the experience. Preserve the progression.
+[简体中文](#简体中文) | [English](#english)
 
-优化游戏体验，保留成长价值。
-
-"English" (#english) | "简体中文" (#简体中文) | "Releases / 版本发布" (../../releases)
-
----
-
-简体中文
-
-项目简介
-
-Terraria Vanilla+ 是一个面向《泰拉瑞亚》移动端的原版增强模组，致力于改善操作体验、减少重复劳动，并优化部分原版游戏机制。
-
-本项目并不追求单纯降低游戏难度，而是希望玩家能够将更多时间花在游戏本身有趣的地方。
-
-通过复用原版物品、装备、合成系统及界面机制，让新增能力自然融入游戏的成长体系。
-
-核心功能
-
-模块| 主要内容
-矿车防误触| 减少移动端矿车交互误触
-更好的快速喝药| 仅使用已收藏的增益药水，兼容虚空袋
-挖掘增强| 连锁挖矿、挖掘速度收益曲线优化
-建筑增强| 放置能力提升、隔空放置、旅商背包增强
-钓鱼增强| 上钩效率优化、渔夫任务刷新、天气控制
-
-此外，项目还包含界面布局、缩放范围、字体及轻量 MC 风格材质等体验优化。
-
-大部分功能均可独立开启或关闭。涉及游戏机制的增强主要通过对应的原版物品获得，而非直接赋予玩家无条件的能力。
-
-设计原则
-
-- 保留成长过程：不轻易跳过原版游戏的装备与资源成长体系。
-- 保留机会成本：便利能力应具有合理的获取条件及使用成本。
-- 复用现有机制：优先利用原版物品、装备、配方和界面。
-- 追求全局最优：从整体游戏体验出发，而非孤立地强化某项能力。
-
-如无必要，勿增实体。
-
-下载与更新
-
-请前往 "Releases" (../../releases) 获取最新版本。
-
-所有版本的更新公告、下载文件、兼容性说明及注意事项均在对应的 Release 中发布。
-
-更新前建议备份角色及世界存档。
-
-兼容性
-
-- 主要面向 Android ARM64 平台。
-- 具体支持的游戏版本以对应 Release 中的说明为准。
-- 联机兼容性以游戏内模块标注及版本说明为准。
-
-反馈与建议
-
-如果你发现了 Bug，或者对现有机制有更好的设计建议，欢迎通过 "Issues" (../../issues) 提交反馈。
-
-提交问题时，请尽可能附上游戏版本、模组版本、问题描述及复现步骤。
-
-关于项目
-
-作者：Cain
-
-本项目为非官方社区模组，与 Re-Logic 无官方关联。
-
-开源许可
-
-本项目中具有独立授权权利的原创代码及工具采用 MIT License。
-
-泰拉瑞亚原版代码、美术资源及其他第三方内容的版权归各自权利人所有，不属于本项目许可证的授权范围。
+> Refine the experience. Preserve the progression.
+>
+> 优化游戏体验，保留成长过程。
 
 ---
 
-English
+## 简体中文
 
-Overview
+### 项目介绍
 
-Terraria Vanilla+ is a vanilla-oriented mod for Terraria Mobile, focused on improving quality of life, reducing repetitive tasks, and refining existing gameplay mechanics.
+Terraria Vanilla+ 是一个面向《泰拉瑞亚》移动端的非营利原版增强项目。
 
-Rather than simply making the game easier, this project aims to let players spend more time on what makes Terraria enjoyable.
+本项目主要针对移动端游玩过程中存在的操作痛点、交互问题及重复性操作进行优化，在尽可能保留原版游戏机制与成长体验的基础上，改善整体游玩体验。
 
-New abilities are integrated into the existing progression system by reusing vanilla items, equipment, crafting recipes, and interface mechanics.
+本项目并不以降低游戏难度为目的，而是希望玩家能够将更多时间花在游戏本身有趣的地方。
 
-Core Features
+### 主要功能
 
-Module| Features
-Minecart Tap Guard| Prevents accidental minecart interactions on mobile
-Better Quick Buff| Uses only favorited buff potions, including those in the Void Bag
-Mining Enhancement| Vein mining and refined mining speed scaling
-Building Enhancement| Improved placement abilities, free-space placement, and Peddler's Satchel enhancement
-Fishing Enhancement| Improved bite efficiency, Angler quest refreshing, and weather control
+- 移动端操作与交互优化
+- 界面布局与视觉体验优化
+- 游戏字体与阅读体验优化
+- 挖掘机制增强
+- 建筑机制增强
+- 钓鱼机制增强
+- 原版饰品功能扩展
+- 部分物品合成配方优化
+- 多人联机兼容性优化
+- 独立模组开关
 
-Additional improvements include interface layouts, extended zoom ranges, typography, and lightweight Minecraft-style textures.
+具体功能、兼容性及调整内容请参阅对应版本的更新公告。
 
-Most features can be enabled or disabled independently. Gameplay enhancements are primarily tied to existing vanilla items rather than granted unconditionally.
+### 设计理念
 
-Design Principles
+- **保留成长过程：** 不随意跳过原版游戏的成长阶段。
+- **保留机会成本：** 额外能力应具有合理的获取条件与使用成本。
+- **复用现有机制：** 优先利用原版物品、饰品及游戏机制实现功能扩展。
+- **追求全局最优：** 不局限于单一功能的便利性，而是综合考虑游戏平衡与整体体验。
 
-- Preserve progression: Respect the original equipment and resource progression system.
-- Preserve opportunity costs: Convenience should come with meaningful requirements and reasonable costs.
-- Reuse existing mechanics: Prioritize vanilla items, equipment, recipes, and interfaces.
-- Optimize globally: Improve the overall gameplay experience rather than individual mechanics in isolation.
+### 下载与更新
 
-Do not multiply entities beyond necessity.
+- [最新版本](../../releases/latest)
+- [历史版本及更新公告](../../releases)
+- [问题反馈](../../issues)
 
-Downloads & Updates
+所有版本的详细更新公告、下载文件及兼容性说明均在 Releases 页面发布。
 
-Visit "Releases" (../../releases) to download the latest version.
+更新前请注意备份游戏存档。
 
-All changelogs, downloadable files, compatibility information, and important notices are published in their respective releases.
+### 非营利声明
 
-Backing up your characters and worlds before updating is recommended.
+本项目为非营利项目，由作者免费提供。
 
-Compatibility
+禁止未经授权的收费分发、捆绑销售及其他商业牟利行为。
 
-- Primarily designed for Android ARM64.
-- Supported game versions are specified in each release.
-- Multiplayer compatibility depends on the individual module and release notes.
+任何第三方收费获取渠道均非作者授权渠道，请勿付费购买。
 
-Feedback & Contributions
+### 许可证
 
-Bug reports and gameplay design suggestions are welcome through "Issues" (../../issues).
+本项目原创且有权授权的部分采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。
 
-When reporting an issue, please include the game version, mod version, a description of the problem, and steps to reproduce it whenever possible.
+在遵守许可证条款的前提下，允许非商业性质的使用、研究、修改与分发。
 
-About
+未经授权，不得进行许可证未允许的商业使用。
 
-Author: Cain
+详细条款请参阅 [LICENSE](LICENSE)。
 
-This is an unofficial community project and is not affiliated with or endorsed by Re-Logic.
+### 免责声明
 
-License
+本项目为非官方社区模组，与 Terraria 官方开发团队及发行商无关联。
 
-Original code and tools that the project has the right to license are licensed under the MIT License.
+Terraria 原版游戏代码、素材及相关知识产权归其各自权利人所有。
 
-Terraria's original code, assets, and other third-party content remain the property of their respective copyright holders and are not covered by this project's license.
+本项目的许可证不适用于第三方游戏代码及资源。
+
+### 作者
+
+Cain
 
 ---
 
-Terraria Vanilla+ — Less friction, more Terraria.
+## English
+
+### About
+
+Terraria Vanilla+ is a noncommercial vanilla enhancement project designed for Terraria Mobile.
+
+This project focuses on improving mobile controls, interface interactions, repetitive tasks, and overall gameplay comfort while preserving the original game mechanics and progression as much as possible.
+
+The goal is not to make the game easier, but to allow players to spend more time enjoying what makes Terraria fun.
+
+### Features
+
+- Improved mobile controls and interactions
+- Enhanced interface layout and visual experience
+- Improved fonts and readability
+- Enhanced mining mechanics
+- Enhanced building mechanics
+- Enhanced fishing mechanics
+- Extended vanilla accessory functionality
+- Refined crafting recipes
+- Multiplayer compatibility improvements
+- Individually configurable mod features
+
+Refer to the release notes for specific features, compatibility information, and changes.
+
+### Design Principles
+
+- **Preserve progression:** Avoid unnecessarily bypassing the original progression system.
+- **Preserve opportunity costs:** Additional capabilities should have reasonable requirements and costs.
+- **Reuse existing mechanics:** Prioritize vanilla items, accessories, and mechanics when extending functionality.
+- **Optimize the overall experience:** Consider gameplay balance and the experience as a whole rather than maximizing individual conveniences.
+
+### Downloads and Updates
+
+- [Latest Release](../../releases/latest)
+- [Release History and Changelogs](../../releases)
+- [Issue Tracker](../../issues)
+
+Detailed changelogs, downloadable files, and compatibility information are published on the Releases page.
+
+Please back up your game saves before updating.
+
+### Noncommercial Statement
+
+This is a noncommercial project provided free of charge by the author.
+
+Unauthorized paid distribution, bundled sales, and other forms of commercial exploitation are prohibited.
+
+Third-party paid distribution channels are not authorized by the author. Please do not pay to obtain this mod.
+
+### License
+
+Original components that the author has the right to license are distributed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+Noncommercial use, research, modification, and redistribution are permitted subject to the license terms.
+
+Commercial use not permitted by the license requires separate authorization.
+
+See [LICENSE](LICENSE) for full details.
+
+### Disclaimer
+
+This is an unofficial community modification and is not affiliated with the official Terraria developers or publishers.
+
+All original Terraria game code, assets, and related intellectual property belong to their respective rights holders.
+
+The project license does not apply to third-party game code or assets.
+
+### Author
+
+Cain
+
+---
+
+Copyright © 2026 Cain
