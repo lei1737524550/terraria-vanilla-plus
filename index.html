@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-lang="zh-CN"><head><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><meta content="light dark" name="color-scheme"><title data-en="Terraria Vanilla+ Wiki">Terraria Vanilla+ Wiki</title><style>
+:root{--bg:#f5f6f8;--paper:#fff;--ink:#182337;--muted:#5b677c;--line:#dce1e9;--blue:#2b3e75;--accent:#17734f;--orange:#b56a26;--soft:#eff3fa;--chart:#c9d1df}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-underline-offset:3px}header{background:#2b3e75;color:white;padding:54px 22px 40px}header .wrap{max-width:1040px;margin:auto}h1{font-size:clamp(34px,6vw,64px);line-height:1.12;margin:12px 0;letter-spacing:-.04em}h2{font-size:clamp(25px,4vw,34px);line-height:1.3;margin:0 0 20px;letter-spacing:-.025em}h3{font-size:21px;line-height:1.4;margin:30px 0 12px}h4{margin:18px 0 6px}p{margin:10px 0 16px}header p{max-width:740px;color:#e4e9f8}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:750}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.actions a{color:#fff;border:1px solid #a4b6e0;border-radius:7px;padding:9px 15px;text-decoration:none;font-weight:650}.actions a:first-child{background:white;color:#2b3e75}.nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);display:flex;gap:18px;overflow:auto;padding:12px max(16px,calc((100vw - 1040px)/2));white-space:nowrap;font-size:14px}.nav a{color:var(--ink);text-decoration:none;font-weight:600}main{max-width:1080px;margin:0 auto;padding:22px 20px 60px}section{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:clamp(18px,4vw,40px)}.kicker{font-size:12px;letter-spacing:.13em;font-weight:700;color:var(--muted);margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px}.tile{border:1px solid var(--line);border-radius:9px;padding:16px}.tile h3,.tile h4{margin:0 0 8px}.tile p{margin:0;color:var(--muted)}.note{border-left:3px solid var(--blue);padding:10px 15px;background:var(--soft);margin:16px 0}.caution{border-left-color:var(--orange)}.tablewrap{overflow:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:14px;min-width:480px}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--soft);font-weight:700}td{font-variant-numeric:tabular-nums}code,pre{font:13px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace}pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}.formula{font:clamp(15px,2.7vw,23px)/1.7 Georgia,serif;background:var(--soft);border-radius:8px;padding:16px;overflow-wrap:anywhere;text-align:center;margin:12px 0}.recipe{display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding:12px 0}.item{display:inline-flex;gap:7px;align-items:center;font-size:14px;vertical-align:middle}.sprite{display:inline-grid;place-items:center;width:44px;height:44px;flex:0 0 44px;background:var(--soft);border:1px dashed var(--line);border-radius:6px;color:var(--muted);font-size:10px;position:relative}.sprite img{width:36px;height:36px;object-fit:contain;image-rendering:pixelated;position:absolute;inset:3px;background:var(--paper);z-index:1}.station{font-size:12px;color:var(--muted);font-weight:700}.plus{color:var(--muted)}figure{margin:14px 0}figure img{display:block;width:100%;border-radius:8px}figcaption,.small{font-size:13px;color:var(--muted)}.chart{border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}.chart svg{display:block;width:100%;height:auto;overflow:visible}.chart text{fill:var(--muted);font:12px system-ui}.chart .axis{stroke:var(--chart)}.chart .gridline{stroke:var(--line)}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:8px 0}.legend span:before{content:'';display:inline-block;width:19px;height:3px;margin-right:7px;vertical-align:middle;background:var(--c)}.controls{display:flex;flex-wrap:wrap;gap:12px 22px;margin:12px 0}.controls label{flex:1;min-width:165px;font-size:13px;font-weight:650}.controls input[type=range]{width:100%;accent-color:var(--blue)}.controls output{float:right;font-variant-numeric:tabular-nums}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.stats div{background:var(--soft);padding:10px 12px;border-radius:7px}.stats b{display:block;font-size:24px;line-height:1.4;font-variant-numeric:tabular-nums}.stats span{font-size:12px;color:var(--muted)}.hud{background:#2b3e75;color:white;border-radius:8px;padding:14px 18px;line-height:1.9;font-weight:600}.flow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}.flow .tile{flex:1;min-width:180px}.flow .arrow{align-self:center;color:var(--muted)}footer{padding:24px;text-align:center;color:var(--muted);font-size:13px}details{margin:14px 0}summary{cursor:pointer;font-weight:650}ul{padding-left:1.35em}li{margin:5px 0}@media(prefers-color-scheme:dark){:root{--bg:#121722;--paper:#1c2432;--ink:#edf1f8;--muted:#b6c1d5;--line:#374357;--blue:#9bb4f6;--accent:#6acba1;--soft:#263248;--chart:#536580}}@media(max-width:600px){main{padding:8px 10px 40px}section{padding:18px 14px}.nav{padding:10px 14px;gap:15px}.chart{padding:9px}.flow .arrow{display:none}header{padding-top:34px}.sprite{width:36px;height:36px;flex-basis:36px}.sprite img{width:28px;height:28px}}@media print{.nav,.actions,.controls{display:none}body,section{background:white;color:black}section{break-inside:auto;border:none;padding:15px}.chart,figure{break-inside:avoid}header{background:white;color:black}header p{color:black}}
+
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.language-switch{display:inline-flex;border:1px solid #a4b6e0;border-radius:7px;padding:3px;gap:3px;white-space:nowrap}.language-switch button{font:600 14px/1.4 system-ui,sans-serif;padding:8px 12px;border:0;border-radius:4px;background:transparent;color:#e4e9f8;cursor:pointer}.language-switch button[aria-pressed="true"]{background:white;color:#2b3e75}.language-switch button:focus-visible{outline:2px solid #ffe39b;outline-offset:2px}html[lang="en"] body{line-height:1.65}html[lang="en"] .recipe{column-gap:9px}html[lang="en"] .station{max-width:100%}.i18n-fragment{display:inline}@media print{.language-switch{display:none}}
+
+/* Wiki navigation and desktop */
+[hidden]{display:none!important}header{padding:24px 22px 25px}header h1{font-size:clamp(30px,4.5vw,47px);margin:8px 0}
+header .wrap{max-width:1100px}header p{margin:6px 0;line-height:1.55}header p:nth-of-type(2){font-size:14px}
+header .actions{margin-top:14px;font-size:13px}.actions a{padding:6px 12px}
+.nav{padding-top:10px;padding-bottom:10px;gap:24px}.nav a[aria-current="page"]{color:var(--blue);border-bottom:2px solid var(--blue)}
+main{max-width:1140px}.home-page{padding:clamp(18px,3vw,34px)}
+.module-group{margin-top:26px}.module-group h3{font-size:18px;margin:0 0 10px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.module-card{display:flex;align-items:center;gap:12px;min-height:100px;border:1px solid var(--line);border-radius:9px;padding:13px;background:var(--paper);text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s,transform .15s}
+.module-card:hover,.module-card:focus-visible{border-color:var(--blue);background:var(--soft);transform:translateY(-1px)}
+.module-icon{flex:0 0 48px;height:48px;position:relative;display:grid;place-items:center;border-radius:8px;background:var(--soft);color:var(--blue);font-size:25px;font-weight:750;line-height:1}
+.module-icon:has(img)>span{font-size:10px}.module-icon img{position:absolute;inset:5px;width:38px;height:38px;object-fit:contain;image-rendering:pixelated;background:var(--soft)}
+.module-info{min-width:0;flex:1;overflow-wrap:anywhere}.module-info strong{font-size:16px;line-height:1.4}
+.wiki-search{display:flex;align-items:center;gap:12px}.wiki-search input{width:min(100%,420px);font:inherit;padding:9px 13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:7px}
+.breadcrumbs{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:22px;font-size:13px;color:var(--muted)}
+.article-toc{border:1px solid var(--line);background:var(--soft);padding:13px 16px;border-radius:8px;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px}.article-toc strong{flex-basis:100%}
+.article-footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:32px;border-top:1px solid var(--line);padding-top:15px;font-size:14px}
+.hud-preview{background:#262f40;border-radius:9px;padding:15px;color:#fff;max-width:450px}.hud-preview-row{display:flex;align-items:center;gap:15px;margin:9px 0}.hud-preview-row>span{min-width:60px;font-size:13px}.pixel-group{display:flex;gap:3px;flex-wrap:wrap}.pixel-group svg{width:22px;height:22px;image-rendering:pixelated}
+.layout-demo{display:grid;grid-template-columns:1fr 1fr;gap:15px}.phone-demo{height:90px;border:2px solid var(--chart);border-radius:12px;background:var(--soft);position:relative;overflow:hidden}.phone-demo i{display:block;width:15%;height:70%;position:absolute;top:15%;background:#667faf;border-radius:4px}.left-panel{left:7%}.right-panel{right:7%}.phone-demo .drifting{left:18%;box-shadow:-12px 0 0 #667faf44}.phone-demo>span{position:absolute;left:4%;top:27%;color:var(--muted)}
+@media(max-width:820px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){header{padding:16px 14px}header h1{font-size:31px}header .actions{margin-top:10px}.module-card{min-height:100px;padding:10px;gap:8px;align-items:flex-start}.module-grid{gap:8px}.module-icon{flex-basis:34px;height:34px;font-size:20px}.module-icon img{width:26px;height:26px;inset:4px}.module-info strong{font-size:14px}.home-page{padding:16px 12px}.wiki-search{display:block}.layout-demo{gap:8px}.hud-preview-row{gap:8px}.pixel-group svg{width:19px;height:19px}}
+@media(max-width:330px){.module-grid{grid-template-columns:1fr}}
+@media print{.article-footer,.wiki-search{display:none!important}}
+
+/* Compact two-column wiki home */
+html{scroll-padding-top:12px}
+header{padding:12px 20px}header .header-top{gap:10px;justify-content:flex-start;flex-wrap:wrap}
+.wiki-brand{color:white;text-decoration:none;letter-spacing:.08em;font-size:15px;white-space:nowrap;margin-right:auto}
+.project-link{color:white;font-weight:600;font-size:13px;white-space:nowrap;text-decoration:none;border-bottom:1px solid #a4b6e0}
+.language-switch{padding:2px}.language-switch button{padding:6px 9px;font-size:12px}
+main{padding-top:12px}.home-page{margin:0;padding:0;border:0;border-radius:0;background:transparent}
+.home-page .module-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.home-page .module-card{min-height:64px;align-items:center;padding:9px 13px;gap:10px}
+.home-page .module-info strong{overflow-wrap:anywhere}
+footer{padding:18px 12px 24px}.release-link{white-space:normal}
+@media(max-width:520px){header{padding:10px 12px}.header-top{column-gap:9px}.wiki-brand{font-size:13px}.project-link{font-size:12px}.language-switch button{padding:5px 7px;font-size:11px}main{padding:10px 10px 24px}.home-page .module-grid{gap:8px}.home-page .module-card{min-height:52px;padding:8px;gap:7px}.home-page .module-icon{flex-basis:30px;height:30px;font-size:18px}.home-page .module-icon img{inset:3px;width:24px;height:24px}.home-page .module-info strong{font-size:14px}}
+@media(max-width:350px){.home-page .module-card{padding:8px 6px;gap:5px}.home-page .module-icon{flex-basis:24px;height:24px;font-size:15px}.home-page .module-icon img{width:20px;height:20px;inset:2px}.home-page .module-info strong{font-size:13px}}
+
+/* Stable language control: independent of translated labels. */
+header .header-top{display:grid;grid-template-columns:172px minmax(0,1fr) auto;grid-template-areas:"language brand project";align-items:center;gap:12px;min-height:40px}
+header .language-switch{grid-area:language;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:172px;min-width:0;gap:3px;justify-self:start;box-sizing:border-box}
+header .language-switch button{width:100%;min-width:0;height:32px;padding:0 3px;font-size:13px;line-height:1.2;white-space:nowrap;text-align:center}
+header .wiki-brand{grid-area:brand;margin:0;justify-self:start;letter-spacing:.04em;white-space:normal;line-height:1.25}
+header .project-link{grid-area:project;justify-self:end;white-space:normal;text-align:right;line-height:1.25}
+@media(max-width:560px){header{padding:10px 12px}header .header-top{grid-template-columns:152px minmax(0,1fr);grid-template-rows:18px 18px;grid-template-areas:"language brand" "language project";gap:2px 12px;min-height:38px}header .language-switch{width:152px}header .language-switch button{height:30px;font-size:12px}header .wiki-brand,header .project-link{justify-self:end;text-align:right;white-space:normal;font-size:12px}}
+@media(max-width:300px){header .header-top{grid-template-columns:132px minmax(0,1fr);gap:2px 7px}header .language-switch{width:132px}header .language-switch button{font-size:11px}header .wiki-brand,header .project-link{font-size:11px}}
+
+/* 首页原版物品像素图标：无底板、统一图标占位、加载失败显示符号。 */
+.home-page .module-icon{flex:0 0 44px;height:44px;background:transparent;border-radius:0;font-size:25px;overflow:hidden}
+.home-page .module-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;background:transparent}
+.home-page .module-icon .module-fallback{display:none!important}
+.home-page .module-icon .module-fallback[hidden]{display:none!important}
+@media(max-width:600px){.home-page .module-icon{flex-basis:34px;height:34px;font-size:20px}}
+@media(max-width:360px){.home-page .module-icon{flex-basis:26px;height:26px;font-size:16px}}
+
+/* Show the screenshots for the selected guide language. */
+html[lang="zh-CN"] .menu-shot[lang="en"],html[lang="en"] .menu-shot[lang="zh-CN"]{display:none}
+
+.export-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;margin:0 0 10px}
+.export-tools button{color:var(--blue);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.export-tools button:hover,.export-tools button:focus-visible{border-color:var(--blue);background:var(--soft)}
+#export-status:not(:empty){flex-basis:100%;font-size:13px;color:var(--muted);text-align:right}
+@media print{.export-tools{display:none!important}}
+
+.module-icon img[hidden]{display:none}
+
+.item-tooltip{padding:15px 0;border-top:1px solid var(--line)}
+.item-tooltip:first-of-type{border-top:0;padding-top:0}
+.item-tooltip .item-name{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.item-tooltip .item-name .sprite{flex:none}
+.item-tooltip p{margin:3px 0;line-height:1.55}
+.item-tooltip .item-vanilla > a{color:var(--muted);font-size:.86em;margin-right:4px}
+.item-tooltip .item-mod-label{display:block;font-size:15px;font-weight:700;color:var(--accent);margin:9px 0 1px}
+.item-tooltip .item-recipe-label{margin:10px 0 0;font-size:15px}
+.item-tooltip .recipe{margin-top:6px}
+
+.home-page .module-group{margin:0 0 18px}
+.home-page .module-group h2{font-size:clamp(15px,2.5vw,19px);letter-spacing:normal;margin:0 0 9px}
+.home-page .wiki-reference-card .module-card{grid-column:1/-1}
+
+#crafting .craft-comparison{min-width:0;table-layout:fixed}
+#crafting .craft-comparison th,#crafting .craft-comparison td{padding:8px}
+
+
+
+.comparison-line b{color:var(--ink)}
+
+/* Full-Wiki export belongs to the home header only. */
+header .header-top.home-export-visible{grid-template-columns:172px auto minmax(0,1fr) auto;grid-template-areas:"language export brand project"}
+header #export-wiki{grid-area:export;justify-self:start;box-sizing:border-box;min-width:0;max-width:100%;min-height:36px;padding:5px 10px;border:1px solid #a4b6e0;border-radius:7px;background:transparent;color:#fff;font:600 13px/1.25 system-ui,sans-serif;cursor:pointer;text-align:center}
+header #export-wiki:hover,header #export-wiki:focus-visible{background:#fff;color:#2b3e75}
+@media(max-width:560px){header .header-top.home-export-visible{grid-template-columns:152px minmax(0,1fr) auto;grid-template-rows:minmax(18px,auto) minmax(18px,auto);grid-template-areas:"language export brand" "language export project";gap:2px 8px}header #export-wiki{min-height:34px;padding:4px 6px;font-size:12px;justify-self:start}header .header-top.home-export-visible .project-link{max-width:110px}}
+@media(max-width:350px){header .header-top.home-export-visible{grid-template-columns:132px minmax(0,1fr) auto;gap:2px 5px}header .home-export-visible .language-switch{width:132px}header .home-export-visible .language-switch button{font-size:11px}header #export-wiki{font-size:11px;padding:4px}header .home-export-visible .project-link{max-width:85px}}
+@media print{header #export-wiki{display:none!important}}
+
+#mining figure video{display:block;width:100%;height:auto;border-radius:8px;background:#111}
+
+.gift-entry-icon .gift-fallback{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}.gift-entry-icon:has(img:not([hidden])) .gift-fallback{display:none}
+</style></head><body><header><div class="wrap"><div class="header-top"><div aria-label="Language / 语言" class="language-switch" role="group"><button aria-pressed="true" id="lang-zh" lang="zh-CN" type="button">简体中文</button><button aria-pressed="false" id="lang-en" lang="en" type="button">English</button></div><button type="button" id="export-wiki" hidden="">导出完整 Wiki</button><a class="eyebrow wiki-brand" data-en="Mod Wiki" href="#home">模组 Wiki</a><a class="project-link" data-en="Project repository" href="https://github.com/lei1737524550/terraria-vanilla-plus">项目主页</a></div></div></header><main><noscript><p class="note">JavaScript 已关闭：所有条目将在同一页显示，双语切换与交互图表需要 JavaScript。 JavaScript is disabled; articles remain visible, but language switching and interactive charts require it.</p></noscript><div class="export-tools">
+<button type="button" id="export-html">导出完整 Wiki</button>
+<button type="button" id="replace-page" hidden="">替换本页</button>
+<input id="replacement-file" type="file" accept=".html,.htm,text/html" hidden="">
+<span id="export-status" role="status"></span>
+</div><section class="home-page" id="home"><div class="module-group"><h2 data-en="Vanilla Quality of Life (Multiplayer)">原版优化（联机可用）</h2><div class="module-grid"><a class="module-card" href="#minecart"><span aria-hidden="true" class="module-icon"><img src="assets/items/minecart.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Minecart.png|https://terraria.wiki.gg/wiki/Special:FilePath/Minecart.png|https://terraria.wiki.gg/images/Minecart.png" hidden=""></span><span class="module-info"><strong data-en="Minecart">矿车防误触</strong></span></a><a class="module-card" href="#zoom"><span aria-hidden="true" class="module-icon"><img src="assets/items/zoom.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Binoculars.png|https://terraria.wiki.gg/wiki/Special:FilePath/Binoculars.png|https://terraria.wiki.gg/images/Binoculars.png" hidden=""></span><span class="module-info"><strong data-en="Zoom Range">扩大缩放范围</strong></span></a><a class="module-card" href="#quick-buff"><span aria-hidden="true" class="module-icon"><img src="assets/items/quick-buff.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Archery_Potion.png|assets/items/Archery Potion.png|https://terraria.wiki.gg/wiki/Special:FilePath/Archery_Potion.png|https://terraria.wiki.gg/images/Archery_Potion.png" hidden=""></span><span class="module-info"><strong data-en="Quick Buff">更好的快速喝药</strong></span></a><a class="module-card" href="#crafting"><span aria-hidden="true" class="module-icon"><img src="assets/items/crafting.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Iron_Anvil.png|assets/items/Iron Anvil.png|assets/items/35.png|https://terraria.wiki.gg/wiki/Special:FilePath/Iron_Anvil.png|https://terraria.wiki.gg/images/Iron_Anvil.png" hidden=""></span><span class="module-info"><strong data-en="Crafting Speed">更好的合成速度</strong></span></a><a class="module-card" href="#symmetric-ui"><span aria-hidden="true" class="module-icon"><img src="assets/items/symmetric-ui.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Cell_Phone.png|assets/items/Cell Phone.png|https://terraria.wiki.gg/wiki/Special:FilePath/Cell_Phone.png|https://terraria.wiki.gg/images/Cell_Phone.png" hidden=""></span><span class="module-info"><strong data-en="Symmetric UI">对称UI</strong></span></a><a class="module-card" href="#mc-style"><span aria-hidden="true" class="module-icon"><img src="assets/items/mc-style.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Life_Crystal.png|assets/items/Life Crystal.png|https://terraria.wiki.gg/wiki/Special:FilePath/Life_Crystal.png|https://terraria.wiki.gg/images/Life_Crystal.png" hidden=""></span><span class="module-info"><strong data-en="Hearts &amp; Mana">MC红心魔力</strong></span></a></div></div><div class="module-group"><h2 data-en="Vanilla Enhancements">原版增强</h2><div class="module-grid"><a class="module-card" href="#mining"><span aria-hidden="true" class="module-icon"><img src="assets/items/mining.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Ancient_Chisel.png|assets/items/Ancient Chisel.png|assets/items/4056.png|https://terraria.wiki.gg/wiki/Special:FilePath/Ancient_Chisel.png|https://terraria.wiki.gg/images/Ancient_Chisel.png" hidden=""></span><span class="module-info"><strong data-en="Mining">挖掘增强</strong></span></a><a class="module-card" href="#building"><span aria-hidden="true" class="module-icon"><img src="assets/items/building.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Brick_Layer.png|assets/items/Brick Layer.png|assets/items/2214.png|https://terraria.wiki.gg/wiki/Special:FilePath/Brick_Layer.png|https://terraria.wiki.gg/images/Brick_Layer.png" hidden=""></span><span class="module-info"><strong data-en="Building">建筑增强</strong></span></a><a class="module-card" href="#fishing"><span aria-hidden="true" class="module-icon"><img src="assets/items/fishing.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Fishing_Bobber.png|assets/items/Fishing Bobber.png|assets/items/5139.png|https://terraria.wiki.gg/wiki/Special:FilePath/Fishing_Bobber.png|https://terraria.wiki.gg/images/Fishing_Bobber.png" hidden=""></span><span class="module-info"><strong data-en="Fishing">钓鱼增强</strong></span></a></div></div><div class="module-grid wiki-reference-card"><a class="module-card" href="#recipes"><span aria-hidden="true" class="module-icon"><img src="assets/items/recipes.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/Book.png|https://terraria.wiki.gg/wiki/Special:FilePath/Book.png|https://terraria.wiki.gg/images/Book.png" hidden=""></span><span class="module-info"><strong data-en="Mod Recipes">MOD 配方总表</strong></span></a><a class="module-card" id="gift-simulator-link" href="terra_gift_simulator/index.html"><span aria-hidden="true" class="module-icon gift-entry-icon"><svg class="gift-fallback" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="#17294d" d="M2 4h12v12H2z"/><path fill="#2860c4" d="M3 5h10v10H3z"/><path fill="#4a85ef" d="M3 5h3v10H3z"/><path fill="#aa292d" d="M7 4h3v12H7zM2 8h12v3H2z"/><path fill="#dd4549" d="M4 1h3v3H4zM10 1h3v3h-3zM7 3h3v2H7z"/></svg><img src="assets/items/599.png" alt="" decoding="async" data-home-icon="" data-icon-fallbacks="assets/items/600.png|assets/items/601.png" hidden></span><span class="module-info"><strong data-en="Terra Gift Simulator">泰拉礼盒模拟器</strong></span></a></div></section>
+<section id="minecart"><h2 data-en="MP: Minecart Protection">联机可用：矿车防误触</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Tapping a nearby track launches an iron grappling hook and automatically mounts the minecart upon reaching the track. The Mount button also works.">点击附近的铁轨时，角色会伸出铁制钩爪钩住铁轨，并在抵达铁轨后自动上矿车。也可通过坐骑按钮上矿车。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Disables tap-to-mount on tracks to prevent accidental boarding. The vanilla Mount button still works.">移除点击铁轨自动上矿车的交互，保留原版通过坐骑按钮上矿车的方式，避免误触。</span></p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="zoom"><h2 data-en="MP: Extended Zoom Range">联机可用：扩大缩放范围</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="0.60×–2.00×. The zoom level is not saved and resets to 2.00× each time you re-enter the world.">0.60～2.00 倍。不保存缩放设置，每次重新进入世界时均会重置为 2.00 倍。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="0.50×–2.00×. Saves the last zoom level and restores it when you re-enter the world.">0.50～2.00 倍。自动记录上次的缩放倍率，重新进入世界时恢复。</span></p><p data-en="Zooming out expands the view in both directions, reducing the mobile–PC visibility gap and finger obstruction during three- or four-finger play.">缩小后，横向和纵向都能看到更多场景，弥补手机端相较端游的视野差距，并减轻三指、四指操作时的遮挡。</p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="quick-buff"><h2 data-en="MP: Better Quick Buff">联机可用：更好的快速喝药</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Quick Buff uses eligible buff potions from the inventory or open Void Bag, including unfavorited potions.">快速喝药会使用背包或已打开的虚空袋中符合条件的增益药水，未收藏的也会用。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Uses only favorited buff potions from those sources. The button is grayed out when none are available.">只使用其中已收藏的增益药水。没有可用的收藏药水时，按钮变灰。</span></p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="crafting"><h2 data-en="MP: Better Crafting Speed">联机可用：更好的合成速度</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Tapping the Craft button executes the recipe once. Holding it speeds up repeated crafting, but each trigger still executes the recipe only once.">点击合成键执行一次合成，长按时会逐渐加快合成频率，但每次触发仍只执行一次合成。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Keeps vanilla’s hold-to-accelerate behavior and gradually increases the number of recipe executions per trigger while the button is held, up to 256. If materials or storage space are insufficient, the batch size is repeatedly halved until it fits. As you continue holding, the remaining materials are handled the same way. Crafting stops when even one execution is impossible. Releasing the button resets the acceleration.">沿用原版的长按合成加速机制，并在加速过程中逐步提高单次触发的合成次数，最多 256 次。材料或存放空间不足时，自动将本次合成数量逐次减半，直至满足合成条件；继续长按即可按相同规则处理剩余材料，直到无法再合成。松开合成键后恢复初始状态。</span></p><details><summary data-en="View crafting speed comparison and calculations">查看合成速度对比与计算</summary><h3 data-en="Crafts per trigger">单次触发的合成次数上限</h3><div class="formula">B(t) = 2<sup>k(t)</sup><br><span class="small">k(t) = 0 (t &lt; 2); min(8, ⌊(t−2)/0.5⌋+1) (t ≥ 2)</span></div><div class="tablewrap"><table class="craft-comparison"><thead><tr><th data-en="Hold time">长按时间</th><th scope="col"><a href="https://terraria.wiki.gg/wiki/Game_controls#Crafting_Tab" data-en="Vanilla">原版</a></th><th data-en="Mod">模组</th></tr></thead><tbody><tr><td>0–&lt;2 s</td><td>1</td><td>1</td></tr><tr><td>2 s</td><td>1</td><td>2</td></tr><tr><td>2.5 s</td><td>1</td><td>4</td></tr><tr><td>3 s</td><td>1</td><td>8</td></tr><tr><td>3.5 s</td><td>1</td><td>16</td></tr><tr><td>4 s</td><td>1</td><td>32</td></tr><tr><td>4.5 s</td><td>1</td><td>64</td></tr><tr><td>5 s</td><td>1</td><td>128</td></tr><tr><td>≥ 5.5 s</td><td>1</td><td>256</td></tr></tbody></table></div><div class="chart"><h4 data-en="Batch limit over hold time">长按时间与批量上限</h4><svg aria-label="Batch limit chart" id="craftChart" role="img" viewBox="0 0 640 320"></svg><div class="legend"><span data-en="Batch limit" style="--c:#229b70">批量上限</span><span data-en="Vanilla" style="--c:#8693a7">原版</span></div><div class="controls"><label><span data-en="Hold time">持续长按时间</span><output id="craftTimeOut"></output><input id="craftTime" max="8" min="0" step="0.5" type="range" value="5.5"></label></div><div class="stats" id="craftStats"></div><p class="small" data-en="Counts are recipe executions. A single craft can yield multiple items.">合成次数按配方执行计，每次合成可产出多件。</p></div><h3 data-en="Handling remaining materials">剩余材料处理示例</h3><p data-en="For example, if the current batch limit is 256 but the remaining materials allow only 13 recipe executions and storage is sufficient, consecutive triggers craft 8, then 4, then 1.">例如，当前单次上限为 256 次，剩余材料仅够合成 13 次且存放空间充足时，后续触发将依次合成 8、4、1 次。</p></details><details><summary data-en="View crafting logic">查看合成逻辑</summary><pre><code>def craft_batch(hold_time, n=8, delay=2, interval=0.5):
+    level = 0 if hold_time &lt; delay else min(
+        n, int((hold_time - delay) / interval) + 1)
+    batch = 1 &lt;&lt; level
+    while batch:
+        if can_craft(batch) and can_receive(batch):
+            native_craft(batch)
+            return batch
+        batch &gt;&gt;= 1
+    return 0</code></pre><p class="small" data-en="The pseudocode shows how each crafting trigger selects a batch size. Releasing the button, changing recipes, or leaving the menu resets the timer. Vanilla ingredient, crafting station, storage, and multiplayer synchronization checks still apply. The design caps each batch at 256. Actual behavior depends on the build.">伪代码展示单次触发的批量逻辑。松手、切换配方或退出界面时重置计时。材料、制作站、存放空间和联机同步仍按原版检查。256 是方案中的单次批量上限，实机表现以当前版本为准。</p></details><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="symmetric-ui"><h2 data-en="MP: Symmetric UI">联机可用：对称UI</h2><p data-en="Balances the spacing on both sides of the interface and reduces the sideways shift of the left inventory panel seen on some phones when you tilt the device.">让左右界面的边距更均衡。部分手机在改变握持角度时，左侧背包栏会横向跳动，开启后可减少这种偏移。</p><div class="layout-demo"><div><p class="small" data-en="Before: left margin may drift">整改前：左侧边距可能漂移</p><div class="phone-demo"><i class="left-panel drifting"></i><i class="right-panel"></i><span>↔</span></div></div><div><p class="small" data-en="After: balanced layout">整改后：布局更均衡</p><div class="phone-demo"><i class="left-panel"></i><i class="right-panel"></i></div></div></div><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="mc-style"><h2 data-en="MP: MC Hearts &amp; Mana">联机可用：MC红心魔力</h2><div class="hud-preview" style="width:100%;max-width:620px;box-sizing:border-box;margin:0 auto"><div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:start"><div style="min-width:0"><div style="font-size:13px;margin-bottom:10px" data-en="Health">生命值</div><div aria-hidden="true" class="pixel-group" style="display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;width:100%"><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#e7b943" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#e7b943" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#e7b943" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M1 2H3V1H5V2H7V1H9V2H11V6H10V7H9V8H8V9H7V10H5V9H4V8H3V7H2V6H1Z" fill="#ce4247" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg></div></div><div style="min-width:22px"><div style="font-size:13px;margin-bottom:10px;text-align:center" data-en="Mana">魔力值</div><div aria-hidden="true" class="pixel-group" style="display:grid;grid-template-columns:1fr;gap:6px;width:22px;margin-top:26px"><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#a66d3f" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#667181" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg><svg viewBox="0 0 12 12" style="width:100%;height:auto;display:block;aspect-ratio:1"><path d="M2 1H6V2H8V4H9V7H7V8H5V10H3V9H1V7H2V5H1V3H2Z" fill="#667181" stroke="#222733" stroke-linejoin="miter" stroke-width=".55"></path><path d="M3 3h2v1H3z" fill="#fff" opacity=".6"></path></svg></div></div></div></div><p data-en="Example only." class="small">以上仅为示例</p><div class="article-footer"><a data-en="← Back to mod wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="mining"><h2 data-en="Mining Enhancement">挖掘增强</h2><div class="item-tooltip"><h3 class="item-name" id="mining-topic-1"><span class="sprite" data-id="4056" aria-hidden="true"><img src="assets/items/4056.png" alt="" loading="lazy"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Ancient_Chisel" data-en="Vanilla">原版</a> <span data-en="Accessory and crafting material. Increases mining speed by 25%.">饰品、材料。挖矿速度提高 25%。</span></p><strong class="item-mod-label" data-en="[MOD] Mining Avatar · Vein Mining">[MOD] 身外化身·连锁挖矿</strong><p class="item-effect" data-en="Unlocks avatar vein mining at 45% pickaxe power; each additional 45% grants one more avatar, up to five.">镐力达到 45% 时解锁替身连锁挖矿，每增加 45% 镐力，替身数量上限 +1，最多 5 个。</p><p class="item-effect" data-en="Avatars work independently and restore stamina by eating.">各替身独立作业，通过进食恢复体力。</p><p class="item-effect" data-en="Breaks the vanilla mining speed cap and applies a separate 2× mining speed multiplier.">突破原版挖掘速度上限，提供 2 倍独立挖掘速度乘区。</p><p class="item-effect" data-en="Mod effects work across all three loadouts when equipped in any eligible accessory slot.">装备于三套配装中的任意饰品槽位时，模组效果均可跨配装生效。</p><p class="item-effect" data-en="Enter /c he in chat to show command help.">在聊天框输入 /c he 查看指令帮助。</p><h4 class="item-recipe-label" id="mining-topic-3" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="22"><img alt="" loading="lazy" src="assets/items/22.png"><span>#22</span></span><span data-en="Iron Bar ×5">铁锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="35"><img alt="" loading="lazy" src="assets/items/35.png"><span>#35</span></span><span class="i18n-fragment" data-en=" Iron Anvil →"> 铁砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="704"><img alt="" loading="lazy" src="assets/items/704.png"><span>#704</span></span><span data-en="Lead Bar ×5">铅锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="716"><img alt="" loading="lazy" src="assets/items/716.png"><span>#716</span></span><span class="i18n-fragment" data-en=" Lead Anvil →"> 铅砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div></div><div class="item-tooltip"><h3 class="item-name"><span class="sprite" data-id="5126" aria-hidden="true"><img src="assets/items/5126.png" alt="" loading="lazy"><span>#5126</span></span><span data-en="Hand of Creation">创造之手</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Hand_Of_Creation" data-en="Vanilla">原版</a> <span data-en="Increases block and wall placement speed by 50% and mining speed by 25%. Extends placement, tool, and pickup range and applies paint automatically.">物块与墙壁放置速度提高 50%，挖矿速度提高 25%。增加放置、工具和拾取范围，自动涂漆。</span></p><strong class="item-mod-label" data-en="[MOD] Mining Avatar · Vein Mining">[MOD] 身外化身·连锁挖矿</strong><p class="item-effect" data-en="Unlocks avatar vein mining at 45% pickaxe power; each additional 45% grants one more avatar, up to five.">镐力达到 45% 时解锁替身连锁挖矿，每增加 45% 镐力，替身数量上限 +1，最多 5 个。</p><p class="item-effect" data-en="Avatars work independently and restore stamina by eating.">各替身独立作业，通过进食恢复体力。</p><p class="item-effect" data-en="Breaks the vanilla mining speed cap and applies a separate 2× mining speed multiplier.">突破原版挖掘速度上限，提供 2 倍独立挖掘速度乘区。</p><p class="item-effect" data-en="Mod effects work across all three loadouts when equipped in any eligible accessory slot.">装备于三套配装中的任意饰品槽位时，模组效果均可跨配装生效。</p><p class="item-effect" data-en="Enter /c he in chat to show command help.">在聊天框输入 /c he 查看指令帮助。</p><a class="item-mod-label" href="#building" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</a><p class="item-effect" data-en="Places blocks and background walls at maximum speed and allows placement in midair.">物块与墙壁可按最大速度放置，并支持隔空放置。</p></div>
+<h3 id="mining-demo" data-en="Gameplay demo">演示视频</h3>
+<figure><video controls playsinline preload="none" src="assets/movies/mining_demo.mp4" aria-label="连锁挖矿演示视频" data-en-aria-label="Mining Avatar gameplay demo"></video><figcaption><span data-en="Mining Avatar · Vein Mining · V5.2.15">身外化身·连锁挖矿 · V5.2.15</span> · <a href="assets/movies/demo_mining.mp4" data-en="Open video directly">直接打开视频</a></figcaption></figure>
+<h3 id="mining-avatars" data-en="Avatar mechanics">替身机制</h3>
+<p data-en="With either ability carrier equipped in single-player, manually breaking an enabled block summons an avatar to mine connected blocks. Each avatar retains its original pickaxe, route and stamina, without claiming another avatar’s targets.">装备任意能力载体，在单人模式手动挖掉已启用的物块后，替身会沿相连物块连续挖掘。每个替身保留召唤时的镐子、独立路径与体力，不重复认领其他替身正在处理的目标。</p>
+<div class="tablewrap"><table><thead><tr><th data-en="Pickaxe power">镐力</th><th data-en="Avatar cap">替身上限</th></tr></thead><tbody><tr><td>0–44%</td><td>0</td></tr><tr><td>45–89%</td><td>1</td></tr><tr><td>90–134%</td><td>2</td></tr><tr><td>135–179%</td><td>3</td></tr><tr><td>180–224%</td><td>4</td></tr><tr><td>≥225%</td><td>5</td></tr></tbody></table></div>
+<p data-en="Initial stamina equals pickaxe power, capped at 230; the manually broken starting block counts toward the first quota. Large veins are processed in batches, without the old 225-block total limit. Same-group transformations such as stripping grass do not spend stamina; actual removal does.">初始体力上限等于镐力（最高 230），手动挖掉的起始物块计入首次体力。大矿脉分批处理，不再将 225 格作为整条矿脉的挖掘上限。草皮脱落等同组形态变化不消耗体力，实际挖掉物块才扣除体力。</p>
+<h4 data-en="Food and rest">进食休整</h4>
+<p data-en="When stamina runs out, each avatar rests independently for about 2 seconds (120 ticks), randomly eating food to restore a fraction of its initial stamina capacity.">体力耗尽后，替身独立休整约 2 秒（120 游戏刻），随机进食并按自身初始体力上限恢复。</p>
+<div class="tablewrap"><table><thead><tr><th data-en="Food">食物</th><th data-en="Chance">概率</th><th data-en="Recovery">恢复量</th></tr></thead><tbody>
+<tr><td><span class="item"><span class="sprite" data-id="4015"><img src="assets/items/4015.png" alt="" loading="lazy"><span>#4015</span></span><span data-en="Burger">汉堡</span></span></td><td>30%</td><td>100%</td></tr>
+<tr><td><span class="item"><span class="sprite" data-id="5042"><img src="assets/items/5042.png" alt="" loading="lazy"><span>#5042</span></span><span data-en="Coffee">咖啡</span></span></td><td>50%</td><td>50%</td></tr>
+<tr><td><span class="item"><span class="sprite" data-id="4009"><img src="assets/items/4009.png" alt="" loading="lazy"><span>#4009</span></span><span data-en="Apple">苹果</span></span></td><td>20%</td><td>20%</td></tr>
+</tbody></table></div>
+<h4 data-en="Whip motivation and recall">鞭策与归位</h4>
+<p data-en="Hitting an avatar with a whip grants 2× movement speed for 3 seconds and prevents stamina consumption for 30 seconds. Effects are independent; an active eating animation finishes first. Avatars return to the player with a recall sound when finished, or all can be recalled early with /c st.">鞭子命中替身可触发 3 秒移动速度 ×2、30 秒不消耗体力的鞭策状态；效果独立计算，正在进食时会先完成进食动作。任务结束后替身返回本体并播放归位音效，也可用 /c st 提前召回全部替身。</p>
+<h3 id="mining-algorithm" data-en="Vein mining algorithm and special tiles">连锁挖矿算法与特殊物块</h3>
+<p data-en="Implementation baseline: V5.2.15. The pipeline is bounded discovery → freeze batch coordinates → plan mining order → move and mine across updates → refill from the saved frontier → return. Ordinary horizontal jobs use BFS and iterative DFS; vertical jobs and falling blocks use separate priority planners. The pseudocode describes the implementation, omitting native interfaces, memory management and rendering; it is not an executable patch.">实现基线：V5.2.15。整体采用「有界矿脉发现 → 冻结本批次坐标 → 规划挖掘顺序 → 跨帧移动与挖掘 → 边界续批 → 归位」的流程。普通横向任务采用 BFS + 非递归 DFS；纵向任务与重力物块采用不同的优先级规划。以下伪代码用于解释实际源码，省略原生接口、内存管理和渲染细节，并非可直接运行的补丁。</p>
+<div class="flow">
+<div class="tile">
+<h4 data-en="Discover">发现</h4>
+<p data-en="Find adjacent tiles in the same group.">从起点搜索同组相邻物块。</p>
+</div>
+<div class="tile">
+<h4 data-en="Plan">规划</h4>
+<p data-en="Freeze membership and build a unique mining order.">冻结范围，生成唯一挖掘顺序。</p>
+</div>
+<div class="tile">
+<h4 data-en="Execute">执行</h4>
+<p data-en="Move continuously and invoke vanilla mining on arrival.">连续移动，抵达后调用原版挖掘。</p>
+</div>
+<div class="tile">
+<h4 data-en="Refill / Return">续批 / 归位</h4>
+<p data-en="Continue from the frontier, or return when finished.">有边界则继续，无任务则返回本体。</p>
+</div>
+</div>
+<h4 data-en="1. Trigger, tile groups and job snapshot">1. 触发、物块分组与任务快照</h4>
+<p data-en="A fixed Tile ID → Item ID mapping identifies groups. The enabled list controls whether new jobs may start; it does not merge all enabled materials into one vein. Dirt (item 2) maps to tiles 0, 2, 23, 109 and 199; stone (item 3) includes ordinary stone and 11 moss variants. Gemstone stone blocks remain separate groups regardless of their gem drops.">使用固定映射 Tile ID → Item ID 识别物块组，启用列表只决定是否允许新建任务；不是把所有已启用物块混成一个矿脉。例如土块 Item 2 对应 Tile 0、2、23、109、199；石块 Item 3 包含普通石块及 11 种苔藓形态。不同宝石石块是不同组，即使掉落的是宝石本身，也不会按掉落物混组。</p>
+<p data-en="Vanilla mining executes first. A new job starts only after the target actually disappears and equipment, single-player, local-player, pickaxe-power and slot checks pass. Manually mining a claimed target is allowed but does not summon a duplicate. Each job snapshots power, tool, mining interval, group and root; later tool or enabled-group changes do not rewrite existing jobs.">原版挖掘先执行；只有目标真正消失且满足装备、单人、本地玩家、镐力及槽位条件，才创建新任务。起点若已被其他替身认领，仍允许手动挖掘，但不重复召唤。召唤时固定镐力、工具快照、挖掘间隔、物块组和起始坐标；后续切换镐子或修改启用组不会重写已有任务。</p>
+<pre data-en="P = pickaxe power
+maxAvatars = min(5, floor(P / 45))
+N = min(P, 230)              // batch capacity and stamina cap
+
+vanillaPick(root)
+if rootStillActive or not eligible: return
+if claimed(root) or noAvailableSlot: return
+job = createJob(toolSnapshot, P, group, root)
+job.stamina = N - 1          // manually removed root counts
+job.batch = [root]
+job.head = 1                 // skip the removed root in batch 1
+discoverNeighbors(job)">P = 镐力
+替身上限 = min(5, floor(P / 45))
+N = min(P, 230)              // 单批坐标容量、初始体力上限
+
+原版挖掘(起点)
+if 起点仍存在 or 不满足召唤条件: return
+if 起点已认领 or 无可用槽位: return
+job = 创建独立任务(工具快照, P, 物块组, 起点)
+job.体力 = N - 1              // 手动挖掉的起点已计入
+job.批次 = [起点]
+job.挖掘头 = 1                // 第一批跳过已挖起点
+发现相邻物块(job)</pre>
+<h4 data-en="2. Bounded BFS and persistent frontier">2. 有界 BFS 与持久边界队列</h4>
+<p data-en="Ordinary jobs use eight-neighbor connectivity, including diagonals. Coordinates are encoded as q = y × world width + x. Discovery rejects out-of-bounds, different-group, already-selected, other-worker-claimed and blocked coordinates. Valid neighbors enter the batch until N is reached; further neighbors are saved in a frontier. At most 16 BFS nodes are expanded per update. A discovered node removed externally may still serve as a known connection for expansion.">普通任务以八方向相邻（含对角线）作为连通条件。坐标编码为 q = y × 地图宽度 + x。发现时排除越界、不同组、已选中、其他替身已认领或已拒绝的目标；先进入本批次，达到 N 后仍将有效邻居保存在边界队列中。每次更新最多展开 16 个 BFS 节点；已发现的节点即使被外部挖掉，仍可作为已知连接继续搜索。</p>
+<pre data-en="Each update, expand at most 16 discovered nodes:
+    q = batch[scan++]
+    for v in eightNeighbors(q):
+        if invalid / differentGroup / selected / claimed / blocked: continue
+        if batch.size &lt; N:
+            remove v from frontier if present
+            batch.append(v)
+        else:
+            frontier.addUnique(v)
+
+if scan == batch.size:
+    freeze batch membership and start planning">每次更新，最多展开 16 个已发现节点：
+    q = batch[scan++]
+    for v in 八方向邻居(q):
+        if 越界 / 不同组 / 已选 / 已认领 / 已拒绝: continue
+        if batch.size &lt; N:
+            从 frontier 移除 v（若存在）
+            batch.append(v)
+        else:
+            frontier.addUnique(v)
+
+if scan == batch.size:
+    冻结本批次坐标，开始规划顺序</pre>
+<p data-en="230 is a per-batch limit, not a total vein limit. Once a batch finishes, ordinary jobs choose the frontier seed nearest the avatar and begin another connected search; priority jobs resume their own frontier ordering. The first tile of subsequent batches is still unmined and must be executed normally. Refilling does not restore stamina. Frontier and blocked lists grow on demand, bounded by world size and a safety limit of 1,048,576 coordinates per list.">230 是单批次的上限，不是整条矿脉的总挖掘上限。批次完成后，普通任务从边界队列选择距离当前替身最近的种子，再开始下一轮连通搜索；优先级任务则继续使用各自的边界排序规则。后续批次的首块尚未挖掘，必须正常进入执行队列。续批本身不会补充体力。边界与拒绝列表按需扩容，单个列表受地图大小和 1,048,576 个坐标的安全限制。</p>
+<h4 data-en="3. Iterative DFS and vertical priority planning">3. 非递归 DFS 与纵向优先级规划</h4>
+<p data-en="Ordinary jobs plan only over frozen coordinates without reading the world. DFS uses an explicit stack, visited bitset, first-visit order and logical backtracking route. Candidate score is 16(dx²+dy²) − 2(dx·lastDx + dy·lastDy) − I(exact same direction); lower scores win, with original coordinate index breaking ties. This favors close orthogonal neighbors and direction continuity. Backtracking never creates another mining task; the avatar flies directly to the next first-visit target. Planning runs at most 16 steps per update.">普通任务只对冻结的坐标集合规划，不再读取地图。DFS 使用显式栈、已访问位图、首次访问顺序和逻辑回退路径。候选评分为 16(dx²+dy²) − 2(dx·lastDx + dy·lastDy) − I(方向完全相同)，分数较低者优先，同分沿用原坐标索引顺序。因此优先正交近邻，其次倾向延续方向。逻辑回退不生成第二次挖掘任务，替身实际移动时直接飞往下一首次访问目标。每次更新最多执行 16 步规划。</p>
+<pre data-en="stack = [0]; visited = {0}; order = [0]; route = [0]
+while unvisited batch nodes remain (max 16 steps/update):
+    u = stack.top()
+    candidates = unvisited adjacent nodes in batch
+    if candidates not empty:
+        v = candidate with lowest score
+        visited.add(v); order.append(v)
+        stack.push(v); route.append(v)
+    else:
+        stack.pop()
+        route.append(stack.top())  // logical backtracking only
+
+Execute only first-visit targets in order">stack = [0]; visited = {0}; order = [0]; route = [0]
+while 仍有未访问的本批节点（每更新最多 16 步）:
+    u = stack.top()
+    candidates = 本批未访问且与 u 相邻的坐标
+    if candidates 非空:
+        v = 评分最小的候选
+        visited.add(v); order.append(v)
+        stack.push(v); route.append(v)
+    else:
+        stack.pop()
+        route.append(stack.top())  // 仅逻辑回退
+
+执行只使用 order 中的首次访问目标</pre>
+<p data-en="If the first manually mined tile is farther vertically than horizontally from the player center (excluding fossils and falling blocks), the job locks an upward or downward direction. It uses bounded priority discovery and ordering instead of ordinary DFS: rows closest to the original root come first, with the initial direction favored on ties, then distance and direction continuity. Later player movement does not change this direction.">若首次手动挖掘点与玩家中心的纵向距离大于横向距离（且不是沙漠化石或重力物块），固定向上或向下的任务方向。此时使用有界优先级发现与顺序规划，而不是普通 DFS：优先距离原始起点最近的行，同距时优先初始方向一侧，再按距离与方向连续性排序。方向不会随本体后续移动而改变。</p>
+<h4 data-en="4. Cross-update mining queue and independent workers">4. 跨帧挖掘队列与独立作业</h4>
+<p data-en="Extra mining starts only after discovery and planning finish. Each update validates the job, world and target, then advances continuous avatar coordinates. It prefers a clear stance beside the tile (including a 2×3 opening), not physical collision pathfinding. Travel accelerates and brakes; travel overlaps swing cooldown. Vanilla PickTile is called only upon arrival with cooldown elapsed. Each update skips at most 16 invalid targets and invokes mining at most once per worker.">搜索与规划全部完成后才开始额外挖掘。每次游戏更新先检查任务、地图和目标有效性，再推进替身连续坐标；尝试选择目标左右侧较空的站位（包括 2×3 开口），并非实体碰撞寻路。移动速度有加速及刹车限制，移动与挥镐冷却可重叠；只有抵达站位且冷却结束，才能调用原版 PickTile。每次更新最多跳过 16 个失效目标，实际挖掘调用至多一次（每替身）。</p>
+<pre data-en="For each avatar, on each game update:
+    if world / equipment / player invalid: clear job; return
+    if returning: move toward live player position; return
+    if resting: advance food timer; return
+    if discovery or planning incomplete: advance bounded steps; return
+    skip vanished, different-group or unsafe falling targets
+    if batch finished: refill frontier or return; return
+    if stamina exhausted: start resting; return
+    move continuously to stance; update swing cooldown
+    if not arrived or cooldown pending: return
+    if vanilla denies mining or initial effective damage is insufficient:
+        add to blocked list; advance target; return
+    call vanilla PickTile(target, snapshotPower)
+    if target removed:
+        if not motivated: stamina -= 1
+        advance target
+    else if target changed to a different group:
+        skip without stamina cost
+    else:
+        keep target and wait for next swing
+        if attempts reach 128: block and skip">每个替身，每次游戏更新：
+    if 世界 / 装备 / 玩家状态失效: 清理任务; return
+    if 正在归位: 移向本体实时位置; return
+    if 正在休整: 更新进食计时; return
+    if 尚未完成发现或规划: 推进有限步骤; return
+    跳过已消失、异组或不安全的重力目标
+    if 本批已结束: 从边界续批或归位; return
+    if 体力耗尽: 开始休整; return
+    连续移动至目标站位；更新挥镐冷却
+    if 未抵达 or 冷却未结束: return
+    if 原版禁止挖掘 or 初始有效伤害不足:
+        加入拒绝列表; 转到下一个目标; return
+    调用原版 PickTile(目标, 快照镐力)
+    if 目标已消失:
+        if 非鞭策状态: 体力 -= 1
+        前进到下一目标
+    else if 目标变为不同组:
+        跳过，不扣体力
+    else:
+        保留当前目标，等待下次挥镐
+        if 连续尝试达到 128 次: 标记拒绝并跳过</pre>
+<p data-en="Workers share a world but retain separate coordinates, tools, timers, stamina, blocked lists, meals and motivation state. Active jobs avoid duplicate claims; falling-block jobs also check column ownership. If the player removes a saved boundary tile, its valid neighbors are recorded to preserve later connected branches where possible. Only the original drop call for the currently mined target is redirected near the player; the mod neither creates additional drops nor scans or steals unrelated world items.">所有替身共享地图，但分别保存坐标、工具、计时、体力、拒绝列表、食物及鞭策状态。活动任务之间避免重复认领；同类重力任务还检查列归属。若玩家手动挖掉已保存的边界物块，会补记其有效邻居以尽量保留后续连通分支。原版目标掉落调用仅在指定目标实际挖掘时重定向到本体附近，不额外生成掉落物，也不扫描或吸走其他地面物品。</p>
+<h4 data-en="5. Desert fossil: initial crumble-gap bridging">5. 沙漠化石：首次碎裂缺口桥接</h4>
+<p data-en="Desert fossil (item 3347 / tile 404) can crumble nearby fossils during vanilla mining. Searching only the eight neighbors after breaking the root may miss the rest of the deposit across a crumble gap. The initial root therefore receives a one-time radius-2 outer-ring seeding: scan its eight neighbors, then the 16 outer positions of a 5×5 area, accepting only surviving fossils in the same group.">沙漠化石 Item 3347 / Tile 404 在原版挖掘时可能连带碎裂邻近化石。若仅在挖完起点后搜索八邻域，碎裂形成的空隙可能使后续矿脉无法发现。为此，首次起点采用一次性半径 2 的外环补种：先搜索八邻域，再检查 5×5 范围最外一圈的 16 个坐标，仅接受仍存在的同组化石。</p>
+<pre data-en="R = first manually removed fossil; 1 = normal neighbors; 2 = outer ring
+2 2 2 2 2
+2 1 1 1 2
+2 1 R 1 2
+2 1 1 1 2
+2 2 2 2 2
+
+if root is desert fossil and actually removed:
+    seeds = eightNeighbors(root) + outerRing(root, radius=2)
+    add only live coordinates of the same group
+All later BFS expansions use eight neighbors
+DFS allows radius-2 edges only from the first batch root
+Every other node uses eight-neighbor edges">R = 首次手动挖掉的化石；1 = 普通邻域；2 = 外环
+2 2 2 2 2
+2 1 1 1 2
+2 1 R 1 2
+2 1 1 1 2
+2 2 2 2 2
+
+if 起点是沙漠化石且已实际消失:
+    seeds = 八邻域(起点) + 外环(起点, 半径=2)
+    仅加入仍存在且同组的坐标
+后续 BFS 一律使用八邻域
+DFS 仅允许第一批起点连接半径 2 的候选
+其他节点仍只允许八邻接</pre>
+<p data-en="This exception applies only to the initial root; it does not expand the search on every swing or guarantee drops from crumbled fossils. If later crumbling invalidates planned tiles, skip those targets and preserve remaining valid work; collateral crumbled tiles are not separately charged against stamina.">该特例只用于首次起点，不会在每次挥镐时扩大范围，也不会保证碎裂的化石都产生掉落物。后续碎裂造成已规划目标失效时，直接跳过失效目标，保留其余有效任务；不把碎裂的旁边物块额外计入体力消耗。</p>
+<h4 data-en="6. Falling blocks: column priority, top-down mining">6. 重力物块：列优先、自顶向下挖掘</h4>
+<p data-en="Mining falling blocks from below can trigger vanilla falling physics and invalidate frozen coordinates. The implementation climbs contiguous same-group columns, discovers by column priority and executes top-down; vanilla gravity is not disabled. The whitelist contains six falling materials:">重力物块如果从底部挖，会触发原版下落，使冻结坐标失效。实现采用同组连续列上探、列优先发现和自顶向下执行，不禁用原版重力。白名单中的六种重力物块如下：</p>
+<div class="tablewrap"><table><thead><tr>
+<th data-en="Block">物块</th>
+<th data-en="Item ID">Item ID</th>
+<th data-en="Tile ID">Tile ID</th>
+</tr></thead><tbody>
+<tr>
+<td data-en="Sand Block">沙块</td>
+<td data-en="169">169</td>
+<td data-en="53">53</td>
+</tr>
+<tr>
+<td data-en="Ebonsand Block">黑檀沙块</td>
+<td data-en="370">370</td>
+<td data-en="112">112</td>
+</tr>
+<tr>
+<td data-en="Pearlsand Block">珍珠沙块</td>
+<td data-en="408">408</td>
+<td data-en="116">116</td>
+</tr>
+<tr>
+<td data-en="Silt Block">泥沙块</td>
+<td data-en="424">424</td>
+<td data-en="123">123</td>
+</tr>
+<tr>
+<td data-en="Slush Block">雪泥块</td>
+<td data-en="1103">1103</td>
+<td data-en="224">224</td>
+</tr>
+<tr>
+<td data-en="Crimsand Block">猩红沙块</td>
+<td data-en="1246">1246</td>
+<td data-en="234">234</td>
+</tr>
+</tbody></table></div>
+<p data-en="When manually targeting the middle or bottom of a same-group falling column, climb to its top and redirect the vanilla mining call there (if the top cannot be killed, the redirected hit is not issued). With group and equipment eligibility, redirection can apply before the 45% summon threshold. Discovery prioritizes column distance from the root, with higher coordinates favored on ties; climb candidate columns one tile at a time before consuming batch capacity. Climbing during discovery also spans updates.">手动点击同组重力列的中下部时，先沿连续同组物块向上找到顶部，再将本次原版挖掘重定向到顶部（顶部不可挖则不执行这次重定向挖掘）。这一重定向在符合启用、装备等条件时可先于 45% 的召唤门槛生效。发现阶段按距原始起点的横向列距离排序，优先近列、同距优先较高坐标；每个候选先逐格上探，未到顶部时不消耗本批次坐标容量。上探本身也分帧推进。</p>
+<pre data-en="Manual mining:
+    while tile above exists and belongs to same group: y -= 1
+    vanillaPick(topOfColumn)
+
+Discovery (max 16 steps per update):
+    select frontier candidate nearest root column, not owned by another job
+    climb contiguous same-group tiles to the top
+    if candidate valid: add to batch; record neighboring frontier
+
+Planning:
+    record nearest higher selected tile in each column as predecessor
+    select only targets with visited predecessor or no predecessor
+    favor near columns, then current column, then distance and direction
+
+Before actual mining:
+    if same-group tile still above: skip / mark blocked
+    else: move and invoke vanilla mining normally">手动挖掘：
+    while 上方物块存在且属于同组: y -= 1
+    原版挖掘(列顶部)
+
+发现阶段（每更新最多 16 个步骤）：
+    从边界选取距起始列最近且未被其他任务占用的候选
+    沿连续同组物块向上探索，直到顶部
+    若候选有效: 加入本批次；记录相邻边界
+
+规划阶段：
+    为每个目标记录同列最近的较高目标作为前驱
+    仅从前驱已访问或无前驱的候选中选择
+    优先近列；同距优先当前列；再比较距离和方向
+
+实际挖掘前：
+    if 上方仍有同组物块: 跳过 / 标记拒绝
+    else: 正常移动并调用原版挖掘</pre>
+<p data-en="For example, clicking the bottom of a five-tile same-group sand column first mines its top, then the avatar works downward; it does not remove the support first. If capacity runs out, remaining targets stay for later batches. Falling-block workers avoid columns already claimed by another falling job. Sand, silt and slush remain different groups: climbing never crosses groups, and mixed-material falling structures or external edits are not guaranteed to stay stationary.">例如同组沙柱高五格，玩家点击底部时先挖顶格，替身再依次挖剩余上层；不会先拆掉支撑。批次容量不足时，余下目标留给下一批。多个重力替身避免同时处理已被另一重力任务认领的列。不同材质的沙、泥沙或雪泥仍是不同组：算法不会跨组上探，也不保证混合重力结构或外部施工时完全没有下落。</p>
+<h4 data-en="7. Grass, no-drop tiles and error handling">7. 草皮、无掉落与异常保护</h4>
+<div class="tablewrap"><table><thead><tr>
+<th data-en="Case">情况</th>
+<th data-en="Handling">处理</th>
+</tr></thead><tbody>
+<tr>
+<td data-en="Grass variants on dirt, mud and ash">普通草、腐化草、猩红草、神圣草；丛林、蘑菇等泥块草皮；灰烬草</td>
+<td data-en="Use the fixed item group. Preflight uses vanilla damage before transformation suppression; stripping grass within the same group retains the target without spending stamina.">按固定 Item 组识别。预检使用未被形态转换屏蔽的原版伤害值；草皮脱落且仍是同组时，保留目标继续挖掘，不扣体力。</td>
+</tr>
+<tr>
+<td data-en="Moss-covered stone">苔藓石块</td>
+<td data-en="Same group as stone; same-group transformations retain the target.">与普通石块同组；同组转换保留目标。</td>
+</tr>
+<tr>
+<td data-en="Hive, fossil and other potentially no-drop blocks">蜂巢、沙漠化石等可能无掉落物的方块</td>
+<td data-en="Success depends on actual tile removal, not receiving an item.">以目标物块是否实际消失判断成功，而不是要求背包新增物品。</td>
+</tr>
+<tr>
+<td data-en="Gemstone stone blocks">宝石石块</td>
+<td data-en="Manage by stone-block item ID, mine by tile ID; vanilla drops stay unchanged.">按石块的 Item ID 管理，按 Tile ID 实际挖掘；原版掉落不改写。</td>
+</tr>
+<tr>
+<td data-en="Externally removed or changed-group targets">目标被玩家、其他事件挖掉或变成异组</td>
+<td data-en="Revalidate and skip; tiles not removed by this worker do not cost stamina.">挖掘前复检并跳过；本替身未实际挖掉的物块不扣体力。</td>
+</tr>
+<tr>
+<td data-en="Protected, insufficient damage or stalled">不可挖、伤害不足或长时间无进展</td>
+<td data-en="A denied preflight or 128 unsuccessful attempts adds the coordinate to the blocked list to prevent endless retries.">原版权限检查失败或连续 128 次尝试未完成，加入拒绝列表，避免后续批次无限重试。</td>
+</tr>
+</tbody></table></div>
+<h4 data-en="8. Stop conditions, performance bounds and validation">8. 停止条件、性能边界与验证</h4>
+<p data-en="When candidates run out or /c st is received, mining stops and return begins. The avatar tracks the live player position, plays a return sound within 8 pixels, and has an 1,800-tick timeout. World exit, lost equipment eligibility or internal errors clear jobs directly. Stamina is independent; 120-tick rest, random recovery and motivation do not change vein grouping.">任务无剩余候选或收到 /c st 时，停止挖掘并进入归位；归位追踪本体实时坐标，进入 8 像素范围时播放归位音效，最多等待 1,800 游戏刻。退出世界、装备条件失效或内部异常则走直接清理路径。体力为独立计数器，120 游戏刻休整、随机恢复与鞭策均不改变矿脉分组。</p>
+<p data-en="Fixed batch capacity N≤230; the logical DFS route contains at most 2N−1 (459) indices. Discovery, planning and invalid-target handling have separate per-update step budgets rather than mining an entire region at once. Selection checks, frontier deduplication and candidate ranking use linear scans, so the implementation as a whole is not simply O(V+E) and does not guarantee fixed millisecond cost; large frontiers can increase overhead.">固定单批容量 N≤230，DFS 逻辑路径最多 2N−1（459）个索引。每次更新的发现、规划和失效目标处理分别有步骤预算，而不是一次性挖完整片地形。当前实现的选中检查、边界去重和候选排序包含线性扫描，不能把整套实现简单宣称为 O(V+E) 或保证固定毫秒耗时；较大边界仍可能增加开销。</p>
+<p data-en="The archived QUEUE_TEST_RESULTS.txt records passes for initial fossil collapse bridging, a 1,600-tile falling deposit across batches, uneven columns, adjacent worker column deduplication and nine grass transformations. These are historical host simulation results, not device verification of every complex map or mixed material.">封存包中的 QUEUE_TEST_RESULTS.txt 记录了首次化石碎裂桥接、1600 格重力矿脉分批处理、不等高重力列、相邻替身列去重及九种草皮转换的通过结果。这些是历史主机模拟记录，不等同于所有复杂地图和混合材质的真机实测。</p>
+<p class="small" data-en="Source: V5.2.15 / queue.c (root_hook, discover, priority_discover, plan_step, plan_priority, motion_tick, tick, finish_batch, recall_all, redirect_drop); mining_group_whitelist.c (fixed mappings and falling classification); QUEUE_TEST_RESULTS.txt (historical tests).">源码依据：V5.2.15 / queue.c（root_hook、discover、priority_discover、plan_step、plan_priority、motion_tick、tick、finish_batch、recall_all、redirect_drop）；mining_group_whitelist.c（固定映射与重力分类）；QUEUE_TEST_RESULTS.txt（历史测试）。</p>
+<h3 id="mining-commands" data-en="Custom block groups">自定义连锁物块组</h3>
+<p data-en="Supports 80 block items (102 Tile ID mappings), with 30 enabled by default. Manage by Item ID or the localized item name. Settings persist across characters, worlds and restarts; changes apply to newly summoned avatars.">支持 80 种物块（102 个 Tile ID 映射），默认启用 30 种。以 Item ID 或当前游戏语言的物品名称管理；配置跨角色、地图和重启保留，修改仅影响新召唤的替身。</p>
+<div class="tablewrap"><table><thead><tr><th data-en="Command">指令</th><th data-en="Action">功能</th></tr></thead><tbody>
+<tr><td><code data-en="/c he">/c he</code></td><td data-en="Show command help">查看指令帮助</td></tr>
+<tr><td><code data-en="/c pr">/c pr</code></td><td data-en="List all enabled and disabled blocks">分类打印全部已启用及未启用的物块</td></tr>
+<tr><td><code data-en="/c ad &lt;ID or Name…&gt;">/c ad &lt;ID或名称…&gt;</code></td><td data-en="Add one or more blocks">添加一个或多个物块</td></tr>
+<tr><td><code data-en="/c rm &lt;ID or Name…&gt;">/c rm &lt;ID或名称…&gt;</code></td><td data-en="Remove one or more blocks">移除一个或多个物块</td></tr>
+<tr><td><code data-en="/c st">/c st</code></td><td data-en="Stop work and recall all avatars">终止所有替身的工作并召回</td></tr>
+</tbody></table></div>
+<p data-en="Separate numeric IDs by spaces; separate names or mixed arguments with English or Chinese commas. Spaces inside English item names are preserved.">纯 ID 可用空格分隔，物品名称及混合参数可用中英文逗号分隔；英文名称内部可保留空格。</p>
+<pre><code data-en="/c ad 2 3 1127
+/c ad Dirt Block,Stone Block,Hive
+/c rm 2,Stone Block
+/c pr
+/c st">/c ad 2 3 1127
+/c ad 土块,石块,蜂巢
+/c rm 2,石块
+/c pr
+/c st</code></pre>
+<p data-en="Blocks in the same group can chain across variants (such as dirt and grass-covered dirt), while different item groups remain separate. Exposed gems and gemspark blocks are excluded. /c pr lists all supported blocks by ascending ID with vanilla icons. An empty enabled group prevents new chain-mining jobs.">同组物块可以跨形态连锁（如土块和各类草皮），不同物品组互不连锁。裸露宝石与晶莹宝石块不包含在支持范围内。/c pr 会按 ID 升序列出全部支持物块，含原版图标；空组不会触发新的连锁任务。</p>
+<details id="mining-topic-2"><summary data-en="Mining speed chart and calculations">挖掘速度图表与计算</summary><p data-en="Let x be the total active vanilla mining bonus before the cap (25% = 0.25), and T₀ the base mining interval. Vanilla converts bonuses into interval reduction:">令 x 为原版已生效、尚未封顶的累计挖掘加成（25% 写作 0.25）；T₀ 为基础挖掘间隔。原版把加成转换为间隔缩减：</p><div class="formula">F₀(x) = 1 / [1 − min(x, 0.7)]</div><p data-en="Ignoring integer tick rounding, the vanilla maximum multiplier is 1/0.3 ≈ 3.33. Simply removing the cap creates a singularity at x=1. The new model uses the inverse hyperbolic sine function:">不考虑游戏刻取整时，原版最高倍率为 1/0.3 ≈ 3.33。直接移除上限会在 x=1 产生奇点。新模型使用反双曲正弦函数：</p><div class="formula">arsinh(z) = ln(z + √(z² + 1))</div><div class="formula">G(x) = 10/3 + 7 arsinh[12.7(x − 0.7)] / [3 arsinh(8.89)]</div><div class="formula">F(x) = 2 G(x) = 20/3 + 14 arsinh(12.7x − 8.89) / [3 arsinh(8.89)]</div><p data-en="12.7 is the current implementation parameter. The slope peaks at 70%; growth accelerates before that point and marginal returns gradually decline afterward. There is no abrupt formula switch or hard cap. The new curve also changes some values below 70%, and the independent ×2 multiplier applies only once. Equipping both ability carriers does not produce ×4.">12.7 是当前实现参数。70% 处斜率最大，之前加速增长、之后边际收益逐步下降；不是突然切换公式，也不是硬封顶。新曲线本身改变 70% 以前的部分数值，独立的 ×2 在此基础上只应用一次。两件载体同时装备不会变成 ×4。</p><div class="formula">F′(x) = 14 × 12.7 / [3 arsinh(8.89) √(1 + 12.7²(x − 0.7)²)]</div><div class="chart"><h4 data-en="Mining frequency multiplier">挖掘频率倍率</h4><div class="legend"><span data-en="Vanilla hard cap" style="--c:#8693a7">原版硬上限</span><span data-en="New curve only" style="--c:#3182ce">仅新曲线</span><span data-en="Mod curve (including ×2)" style="--c:#229b70">实际模组曲线（含×2）</span></div><svg aria-label="挖掘加成与理论频率曲线" data-en-aria-label="Mining bonuses and theoretical frequency curves" id="miningChart" role="img" viewBox="0 0 640 315"></svg><div class="controls"><label><span class="i18n-fragment" data-en="Total vanilla bonus ">原版累计加成 </span><output id="mineXOut">70%</output><input id="mineX" max="150" min="0" step="1" type="range" value="70"></label><label><span class="i18n-fragment" data-en="Base mining interval ">基础挖掘间隔 </span><output id="mineTOut">15 tick</output><input id="mineT" max="40" min="1" type="range" value="15"></label></div><div class="stats" id="mineStats"></div><p class="small" data-en="Frequencies are relative to the same tool without bonuses. The timing example uses integer truncation with a minimum of 1 tick. Not every tick necessarily destroys a tile. Extra vein-mining yield is excluded.">频率均相对相同工具无增益状态；实际计时示例按整数截断并至少保留 1 tick。并非每 tick 必定破坏一格。连锁挖掘的额外产量未计入。</p></div><details><summary data-en="Expand full theoretical value table">展开完整理论数值表</summary><div class="tablewrap"><table><thead><tr><th data-en="Total vanilla bonus x">原版累计加成 x</th><th data-en="Vanilla F₀">原版 F₀</th><th data-en="New curve G">新曲线 G</th><th data-en="New curve ×2">新曲线 ×2</th></tr></thead><tbody><tr><td>0%</td><td>1.000×</td><td>1.000×</td><td>2.000×</td></tr><tr><td>10%</td><td>1.111×</td><td>1.124×</td><td>2.248×</td></tr><tr><td>25%</td><td>1.333×</td><td>1.354×</td><td>2.708×</td></tr><tr><td>50%</td><td>2.000×</td><td>1.987×</td><td>3.975×</td></tr><tr><td>60%</td><td>2.500×</td><td>2.475×</td><td>4.950×</td></tr><tr><td>70%</td><td>3.333×</td><td>3.333×</td><td>6.667×</td></tr><tr><td>80%</td><td>3.333×</td><td>4.192×</td><td>8.384×</td></tr><tr><td>90%</td><td>3.333×</td><td>4.679×</td><td>9.359×</td></tr><tr><td>100%</td><td>3.333×</td><td>4.992×</td><td>9.983×</td></tr><tr><td>120%</td><td>3.333×</td><td>5.397×</td><td>10.793×</td></tr><tr><td>150%</td><td>3.333×</td><td>5.774×</td><td>11.548×</td></tr></tbody></table></div></details></details><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a><a data-en="Mod recipe index →" href="#recipes">查看MOD 配方总表 →</a></div></section>
+<section id="building"><h2 data-en="Building Enhancement">建筑增强</h2><h3 data-en="Traveling Merchant Arrival Guarantee">旅商来访保底</h3><p data-en="With Building Enhancement enabled, if the Traveling Merchant does not visit on six eligible in-game days in a row, he is guaranteed to visit on the seventh eligible day. A visit resets the count.">开启建筑增强后，连续 6 个符合原版来访条件的游戏日里，旅商都未出现，第 7 个符合条件的游戏日必定来访。旅商来访后，计数清零。</p><div class="item-tooltip"><h3 class="item-name"><span class="sprite" data-id="2214" aria-hidden="true"><img src="assets/items/2214.png" alt="" loading="lazy"><span>#2214</span></span><span data-en="Brick Layer">砌砖刀</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Brick_Layer" data-en="Vanilla">原版</a> <span data-en="Increases block placement speed by 50%.">物块放置速度提高 50%。</span></p><strong class="item-mod-label" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</strong><p class="item-effect" data-en="Places blocks at maximum speed and allows block placement in midair.">物块可按最大速度放置，并支持隔空放置。</p></div><div class="item-tooltip"><h3 class="item-name"><span class="sprite" data-id="2217" aria-hidden="true"><img src="assets/items/2217.png" alt="" loading="lazy"><span>#2217</span></span><span data-en="Portable Cement Mixer">便携式水泥搅拌机</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Portable_Cement_Mixer" data-en="Vanilla">原版</a> <span data-en="Increases background wall placement speed by 50%.">墙壁放置速度提高 50%。</span></p><strong class="item-mod-label" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</strong><p class="item-effect" data-en="Places background walls at maximum speed and allows wall placement in midair.">墙壁可按最大速度放置，并支持隔空放置。</p></div><div class="item-tooltip"><h3 class="item-name"><span class="sprite" data-id="3061" aria-hidden="true"><img src="assets/items/3061.png" alt="" loading="lazy"><span>#3061</span></span><span data-en="Architect Gizmo Pack">建筑师发明背包</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Architect_Gizmo_Pack" data-en="Vanilla">原版</a> <span data-en="Increases block and wall placement speed by 50%, extends placement and tool range, and applies paint automatically.">物块与墙壁放置速度提高 50%，增加放置和工具范围，自动涂漆。</span></p><strong class="item-mod-label" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</strong><p class="item-effect" data-en="Places blocks and background walls at maximum speed and allows placement in midair.">物块与墙壁可按最大速度放置，并支持隔空放置。</p></div><div class="item-tooltip"><h3 class="item-name"><span class="sprite" data-id="5126" aria-hidden="true"><img src="assets/items/5126.png" alt="" loading="lazy"><span>#5126</span></span><span data-en="Hand of Creation">创造之手</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Hand_Of_Creation" data-en="Vanilla">原版</a> <span data-en="Increases block and wall placement speed by 50% and mining speed by 25%. Extends placement, tool, and pickup range and applies paint automatically.">物块与墙壁放置速度提高 50%，挖矿速度提高 25%。增加放置、工具和拾取范围，自动涂漆。</span></p><a class="item-mod-label" href="#mining" data-en="[MOD] Mining Enhancement">[MOD] 挖掘增强</a><p class="item-effect" data-en="Mines connected ore in a chain. The cap equals pickaxe power, up to 225 blocks.">连锁挖掘相连矿石，数量上限等于镐力，最多 225 格。</p><p class="item-effect" data-en="Breaks the mining speed cap and applies a separate 1.5× mining speed multiplier.">突破挖掘速度上限，提供 1.5 倍独立挖掘速度乘区。</p><strong class="item-mod-label" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</strong><p class="item-effect" data-en="Places blocks and background walls at maximum speed and allows placement in midair.">物块与墙壁可按最大速度放置，并支持隔空放置。</p></div><div class="item-tooltip"><h3 class="item-name" id="building-topic-3"><span class="sprite" data-id="5343" aria-hidden="true"><img src="assets/items/5343.png" alt="" loading="lazy"><span>#5343</span></span><span data-en="Peddler’s Satchel">商贩背包</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Peddler%27s_Satchel" data-en="Vanilla">原版</a> <span data-en="Use once per world to permanently add one item slot to the Traveling Merchant’s stock.">每个世界可用一次，永久增加旅商 1 个商品栏位。</span></p><strong class="item-mod-label" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</strong><p class="item-effect" data-en="Raises the extra stock from +1 to +4 slots in total.">额外商品栏位从 +1 提升至总计 +4。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="225"><img alt="" loading="lazy" src="assets/items/225.png"><span>#225</span></span><span data-en="Silk ×10">丝绸 ×10</span></span><span class="station">→ <span class="sprite" data-id="332"><img alt="" loading="lazy" src="assets/items/332.png"><span>#332</span></span><span class="i18n-fragment" data-en=" Loom →"> 织布机 →</span></span><span class="item"><span class="sprite" data-id="5343"><img alt="" loading="lazy" src="assets/items/5343.png"><span>#5343</span></span><span data-en="Peddler's Satchel">商贩背包</span></span></div></div><details id="building-topic-1"><summary data-en="Placement speed and midair placement details">放置速度与隔空放置细节</summary><p data-en="In a simplified model, vanilla placement bonuses yield linear frequency gains: let y be the relevant block or wall placement bonus and T₀ the item's base interval. Then T ≈ T₀/(1+y), giving a frequency multiplier of about 1+y. The vanilla Brick Layer and Portable Cement Mixer each grant 50% speed for their respective placement category. Actual behavior also involves animations, integer truncation, and other restrictions.">原版放置的速度加成在简化模型中是线性频率收益：设 y 为对应物块或墙壁放置加成，T₀ 为该物品基础计时，则 T ≈ T₀/(1+y)，频率倍率约为 1+y。砌砖刀、水泥搅拌机在原版各提供对应类别 50% 放置速度增益。实际流程另有动画、整数截断及其他限制。</p><div class="formula">F<sub>place</sub>(y) ≈ 1+y　　T<sub>mod</sub><span class="i18n-fragment" data-en="= 1 tick (target placement interval)"> = 1 tick（目标放置计时）</span></div><p data-en="The mod retains vanilla item use and material consumption, reducing the relevant placement timer to its minimum. It does not give every placeable item the same fixed multiplier; the theoretical gain depends on its base interval. Resource quantities, placement range, and layout still matter.">模组复用原版物品使用及材料消耗流程，将对应的放置计时压到最小值。它不是给所有放置物品统一乘一个固定的倍数；理论倍率随基础间隔而变。建筑资源数量、放置范围与布局设计仍有意义。</p><div class="chart"><h4 data-en="Vanilla mining vs. placement returns">原版挖掘与放置收益对照</h4><div class="legend"><span data-en="Vanilla mining" style="--c:#8693a7">原版挖掘</span><span data-en="Vanilla placement" style="--c:#3182ce">原版放置</span><span data-en="Mod placement (timer limit)" style="--c:#229b70">模组放置（计时上限）</span></div><svg aria-label="原版放置与挖掘收益、模组放置计时对比" data-en-aria-label="Vanilla placement and mining returns versus mod placement timing" id="placeChart" role="img" viewBox="0 0 640 315"></svg><div class="controls"><label><span class="i18n-fragment" data-en="Base placement interval ">基础放置间隔 </span><output id="placeTOut">10 tick</output><input id="placeT" max="25" min="1" type="range" value="10"></label></div><div class="stats" id="placeStats"></div><p class="small" data-en="The horizontal axis refers to bonuses in each respective category, not to mining bonuses affecting placement. The horizontal line represents the simplified timer limit T₀/1, not measured throughput for every material.">横轴为各自类别的加成，不代表挖掘加成会提高放置速度。水平线为简化计时极限 T₀/1，非所有材料的实测吞吐量。</p></div><h3 data-en="Midair placement" id="building-topic-2">隔空放置</h3><div class="grid"><div class="tile"><h4 data-en="Blocks, platforms, and minecart tracks">物块、平台、铁轨</h4><p data-en="During the support check, treat the target tile as if it has a background wall; do not actually create a wall.">检查依附条件时，视为目标格已有背景墙；不真正生成墙壁。</p><svg aria-label="虚拟背景墙示意" data-en-aria-label="Virtual background wall illustration" viewBox="0 0 180 100" width="100%"><rect fill="none" height="84" stroke="#8494b4" stroke-dasharray="3 3" width="164" x="8" y="8"></rect><rect fill="#8b9cbf" fill-opacity=".35" height="46" stroke="#8293b3" stroke-dasharray="4 3" width="46" x="67" y="27"></rect><rect fill="#a17b55" height="34" stroke="#6d4d32" width="34" x="73" y="33"></rect><path d="M73 50H107M90 33V50M83 50V67" stroke="#6d4d32" stroke-width="2"></path></svg></div><div class="tile"><h4 data-en="Background walls">背景墙</h4><p data-en="During the support check, treat the target tile as if it contains a block; do not actually create a block.">检查依附条件时，视为目标格有物块；不真正生成方块。</p><svg aria-label="虚拟物块示意" data-en-aria-label="Virtual block illustration" viewBox="0 0 180 100" width="100%"><rect fill="none" height="84" stroke="#8494b4" stroke-dasharray="3 3" width="164" x="8" y="8"></rect><rect fill="#8b9cbf" height="46" width="46" x="67" y="27"></rect><path d="M67 42H113M67 58H113M90 27V42M80 42V58M96 58V73" stroke="#51658b" stroke-width="2"></path><rect fill="none" height="46" stroke="#ad8b50" stroke-dasharray="4 3" stroke-width="2" width="46" x="67" y="27"></rect></svg></div></div><p data-en="Sand should still obey gravity and may cause damage under vanilla rules when falling. Furniture does not gain floor support merely from a virtual wall. Independent platform and track placement was added in a later experimental patch; device testing determines edge-case behavior. Range, collision, normal material consumption, and vanilla connection rules are preserved.">砂块仍应受重力影响，下落甚至可形成原版允许的伤害；家具不会因为虚拟墙壁而凭空获得地面支撑。平台与铁轨的独立放置已在后续实验补丁中追加适配，具体边缘情况以真机为准。保留距离、碰撞、正常材料消耗和原版连接规则。</p><h4 data-en="Placement enhancement · pseudocode">放置增强 · 逻辑伪代码</h4><p data-en="Only virtualize attachment checks; do not alter real walls or tiles, or bypass unrelated vanilla validity checks. The following is behavioral pseudocode, not the actual ARM64 patch source.">只虚拟化依附条件，不修改世界中的真实墙壁、物块，也不绕过其他原版合法性检查。以下是行为层伪代码，不是实际 ARM64 补丁源码。</p><pre><code>def try_place(item, target, player):
+    ability = equipped_mod_abilities(player)
+    kind = vanilla_placement_kind(item)
+    boosted = (
+        mod_enabled("building")
+        and ability.allows(kind)
+        and kind in ("block", "platform", "rail", "wall")
+    )
+    if not boosted:
+        return vanilla_place(item, target)
+
+    # Only the attachment test is virtualized.
+    anchor = vanilla_anchor_check(item, target)
+    if kind in ("block", "platform", "rail"):
+        anchor = anchor or virtual_wall_support(target)
+    elif kind == "wall":
+        anchor = anchor or virtual_block_support(target)
+
+    if not anchor or not vanilla_other_checks(item, target):
+        return False
+    return vanilla_place_and_consume(
+        item, target, interval_ticks=1,
+        attachment_override=anchor
+    )</code></pre><p class="small" data-en="Furniture requiring real ground support is outside this virtual-attachment scope. Sand gravity, material use, reach, collisions and other vanilla rules remain intact. Exact coverage depends on the game version.">家具等需要真实地面支撑的物品不属于该虚拟依附范围；砂块重力、材料扣除、放置距离、碰撞和其他原版规则仍保留。具体适配以游戏版本为准。</p></details><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a><a data-en="Mod recipe index →" href="#recipes">查看MOD 配方总表 →</a></div></section>
+<section id="fishing"><h2 data-en="Fishing Enhancement">钓鱼增强</h2><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-1"><span class="sprite" data-id="5139" aria-hidden="true"><img src="assets/items/5139.png" alt="" loading="lazy"><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Fishing_Bobbers" data-en="Vanilla">原版</a> <span data-en="Grants +10 Fishing Power and changes the bobber’s appearance.">渔力 +10，改变鱼漂外观。</span></p><strong class="item-mod-label" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</strong><p class="item-effect" data-en="With a Fishing Bobber or one of its upgrades equipped, you can refresh the next Angler quest after turning in the current one, without waiting for the next day.">装备钓鱼浮标或其上位浮标时，提交当前渔夫任务后即可刷新下一项任务，不必等到第二天。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="3191"><img alt="" loading="lazy" src="assets/items/3191.png"><span>#3191</span></span><span data-en="Enchanted Nightcrawler ×5">附魔夜行者 ×5</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="2309"><img alt="" loading="lazy" src="assets/items/2309.png"><span>#2309</span></span><span data-en="Specular Fish ×5">镜面鱼 ×5</span></span><span class="station">→ <span class="sprite" data-id="345"><img alt="" loading="lazy" src="assets/items/345.png"><span>#345</span></span><span class="i18n-fragment" data-en=" Cooking Pot →"> 烹饪锅 →</span></span><span class="item"><span class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-2"><span class="sprite" data-id="2367" aria-hidden="true"><img src="assets/items/2367.png" alt="" loading="lazy"><span>#2367</span></span><span data-en="Angler Hat / Captain Hat">渔夫帽 / 船长帽</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Fishing_gear" data-en="Vanilla">原版</a> <span data-en="Each hat grants +5 Fishing Power when equipped.">每顶帽子装备时提供 +5 渔力。</span></p><strong class="item-mod-label" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</strong><p class="item-effect" data-en="Bite progress increases by four times the vanilla amount on each update.">每次更新时，上钩进度增加量为原版的 4 倍。</p></div><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-3"><span class="sprite" data-id="3120" aria-hidden="true"><img src="assets/items/3120.png" alt="" loading="lazy"><span>#3120</span></span><span data-en="Fisherman’s Pocket Guide and upgrades">渔民袖珍宝典及上位信息饰品</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Fisherman%27s_Pocket_Guide" data-en="Vanilla">原版</a> <span data-en="Displays current Fishing Power.">显示当前渔力。</span></p><strong class="item-mod-label" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</strong><p class="item-effect" data-en="Also displays the pond’s effective tile count and the current quest fish. Works from your inventory.">额外显示有效水体格数和当前任务鱼。放在背包即可生效。</p></div><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-4"><span class="sprite" data-id="1131" aria-hidden="true"><img src="assets/items/1131.png" alt="" loading="lazy"><span>#1131</span></span><span data-en="Storm Gravity Globe">风暴重力球</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Gravity_Globe" data-en="Vanilla">原版</a> <span data-en="Equipping the vanilla Gravity Globe lets you reverse your gravity.">装备原版重力球可反转自身重力。</span></p><strong class="item-mod-label" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</strong><p class="item-effect" data-en="Consume one to trigger rain and a sandstorm. In Snow biomes, the rain becomes a blizzard.">消耗 1 个可引发降雨和沙尘暴。雪原中的降雨表现为暴雪。</p><p class="item-effect" data-en="Still reverses gravity when equipped. Each recipe yields five. Shimmer cannot decraft it.">装备时保留重力反转能力。配方每次产出 5 个，禁止微光分解。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div></div><details><summary data-en="Bite progress chart">上钩进度图表</summary><div class="chart"><h4 data-en="Bite progress: four times the slope under identical conditions">等待进度：相同条件下的四倍斜率</h4><div class="legend"><span data-en="Vanilla progress" style="--c:#8693a7">原版进度</span><span data-en="Mod progress" style="--c:#229b70">模组进度</span></div><svg aria-label="上钩进度与等待时间对比" data-en-aria-label="Bite progress versus waiting time" id="fishChart" role="img" viewBox="0 0 640 315"></svg><div class="controls"><label><span class="i18n-fragment" data-en="Assumed vanilla time to reach threshold ">假设原版达到阈值所需时间 </span><output data-en="20 seconds" id="fishTOut">20 秒</output><input id="fishT" max="60" min="4" type="range" value="20"></label></div><div class="stats" id="fishStats"></div><p class="small" data-en="The chart illustrates a constant average progress rate, not the full vanilla stochastic function. Actual waiting also depends on fishing power, bait, environment, updates, and random retries.">图中使用恒定平均进度的示意模型，不是原版完整随机函数。实际等待还取决于渔力、鱼饵、环境、更新与随机重试。</p></div></details><details><summary data-en="Fishing info example">钓鱼信息栏示例</summary><div class="grid"><div><p class="small" data-en="Fishing · Example">正在钓鱼 · 示意</p><div class="hud"><span class="i18n-fragment" data-en="Fishing power: 125 (−20%) ">渔力：125（-20%）</span><br><span class="i18n-fragment" data-en="Effective liquid: 240 tiles">有效水体：240 格</span><br><span class="i18n-fragment" data-en=" Quest fish: Batfish (Underground, Cavern)">任务鱼：蝙蝠鱼（地下、洞穴）</span></div></div><div><p class="small" data-en="No cast · Example">未抛竿 · 示意</p><div class="hud"><span class="i18n-fragment" data-en="Fishing power: 125 ">渔力：125</span><br><span class="i18n-fragment" data-en="Effective liquid: —">有效水体：—</span><br><span class="i18n-fragment" data-en=" Quest fish: Batfish (Underground, Cavern)">任务鱼：蝙蝠鱼（地下、洞穴）</span></div></div></div></details><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a><a data-en="Mod recipe index →" href="#recipes">查看MOD 配方总表 →</a></div></section>
+<section id="recipes"><h2 data-en="Mod Recipe Index">MOD 配方总表</h2><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-1"><span class="sprite" data-id="4056" aria-hidden="true"><img src="assets/items/4056.png" alt="" loading="lazy"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Ancient_Chisel" data-en="Vanilla">原版</a> <span data-en="Accessory and crafting material. Increases mining speed by 25%.">饰品、材料。挖矿速度提高 25%。</span></p><a class="item-mod-label" href="#mining" data-en="[MOD] Mining Enhancement">[MOD] 挖掘增强</a><p class="item-effect" data-en="Mines connected ore in a chain. The cap equals pickaxe power, up to 225 blocks.">连锁挖掘相连矿石，数量上限等于镐力，最多 225 格。</p><p class="item-effect" data-en="Breaks the mining speed cap and applies a separate 1.5× mining speed multiplier.">突破挖掘速度上限，提供 1.5 倍独立挖掘速度乘区。</p><p class="item-effect" data-en="Mod effects work in eligible equipment slots across all three loadouts.">模组效果可在三套配装的有效装备槽位生效。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="22"><img alt="" loading="lazy" src="assets/items/22.png"><span>#22</span></span><span data-en="Iron Bar ×5">铁锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="35"><img alt="" loading="lazy" src="assets/items/35.png"><span>#35</span></span><span class="i18n-fragment" data-en=" Iron Anvil →"> 铁砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="704"><img alt="" loading="lazy" src="assets/items/704.png"><span>#704</span></span><span data-en="Lead Bar ×5">铅锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="716"><img alt="" loading="lazy" src="assets/items/716.png"><span>#716</span></span><span class="i18n-fragment" data-en=" Lead Anvil →"> 铅砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-2"><span class="sprite" data-id="5343" aria-hidden="true"><img src="assets/items/5343.png" alt="" loading="lazy"><span>#5343</span></span><span data-en="Peddler’s Satchel">商贩背包</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Peddler%27s_Satchel" data-en="Vanilla">原版</a> <span data-en="Use once per world to permanently add one item slot to the Traveling Merchant’s stock.">每个世界可用一次，永久增加旅商 1 个商品栏位。</span></p><a class="item-mod-label" href="#building" data-en="[MOD] Building Enhancement">[MOD] 建筑增强</a><p class="item-effect" data-en="Raises the extra stock from +1 to +4 slots in total.">额外商品栏位从 +1 提升至总计 +4。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="225"><img alt="" loading="lazy" src="assets/items/225.png"><span>#225</span></span><span data-en="Silk ×10">丝绸 ×10</span></span><span class="station">→ <span class="sprite" data-id="332"><img alt="" loading="lazy" src="assets/items/332.png"><span>#332</span></span><span class="i18n-fragment" data-en=" Loom →"> 织布机 →</span></span><span class="item"><span class="sprite" data-id="5343"><img alt="" loading="lazy" src="assets/items/5343.png"><span>#5343</span></span><span data-en="Peddler's Satchel">商贩背包</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-3"><span class="sprite" data-id="5139" aria-hidden="true"><img src="assets/items/5139.png" alt="" loading="lazy"><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Fishing_Bobbers" data-en="Vanilla">原版</a> <span data-en="Grants +10 Fishing Power and changes the bobber’s appearance.">渔力 +10，改变鱼漂外观。</span></p><a class="item-mod-label" href="#fishing" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</a><p class="item-effect" data-en="With a Fishing Bobber or one of its upgrades equipped, you can refresh the next Angler quest after turning in the current one, without waiting for the next day.">装备钓鱼浮标或其上位浮标时，提交当前渔夫任务后即可刷新下一项任务，不必等到第二天。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="3191"><img alt="" loading="lazy" src="assets/items/3191.png"><span>#3191</span></span><span data-en="Enchanted Nightcrawler ×5">附魔夜行者 ×5</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="2309"><img alt="" loading="lazy" src="assets/items/2309.png"><span>#2309</span></span><span data-en="Specular Fish ×5">镜面鱼 ×5</span></span><span class="station">→ <span class="sprite" data-id="345"><img alt="" loading="lazy" src="assets/items/345.png"><span>#345</span></span><span class="i18n-fragment" data-en=" Cooking Pot →"> 烹饪锅 →</span></span><span class="item"><span class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-4"><span class="sprite" data-id="1131" aria-hidden="true"><img src="assets/items/1131.png" alt="" loading="lazy"><span>#1131</span></span><span data-en="Storm Gravity Globe">风暴重力球</span></h3><p class="item-vanilla"><a href="https://terraria.wiki.gg/wiki/Gravity_Globe" data-en="Vanilla">原版</a> <span data-en="Equipping the vanilla Gravity Globe lets you reverse your gravity.">装备原版重力球可反转自身重力。</span></p><a class="item-mod-label" href="#fishing" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</a><p class="item-effect" data-en="Consume one to trigger rain and a sandstorm. In Snow biomes, the rain becomes a blizzard.">消耗 1 个可引发降雨和沙尘暴。雪原中的降雨表现为暴雪。</p><p class="item-effect" data-en="Still reverses gravity when equipped. Each recipe yields five. Shimmer cannot decraft it.">装备时保留重力反转能力。配方每次产出 5 个，禁止微光分解。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div></div><h3 id="language" data-en="Fonts">字体</h3><p data-en="Chinese uses Source Han Sans CN Medium. English and numerals use DejaVu Sans Bold. Character spacing and vertical alignment have been adjusted.">中文使用思源黑体 CN Medium，英文和数字使用 DejaVu Sans Bold。调整了字符间距和中英文垂直对齐。</p><p data-en="Official Simplified Chinese is the default. You can switch to the Yagong translation.">默认使用官方简体中文，可切换为亚共汉化。</p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section>
+</main><script>
+/* Retain image elements; leave unavailable homepage icons blank. */
+(()=>{
+ const isIcon=img=>img instanceof HTMLImageElement && img.hasAttribute('data-home-icon');
+ function update(img){
+  if(!(img instanceof HTMLImageElement))return;
+  if(isIcon(img)){
+   if(img.naturalWidth>0){img.hidden=false;return;}
+   img.hidden=true;
+   const candidates=(img.dataset.iconFallbacks||'').split('|').filter(Boolean);
+   let n=Number(img.dataset.iconAttempt||0);
+   if(n<candidates.length){img.dataset.iconAttempt=String(n+1);img.src=candidates[n];}
+  }else if(img.getAttribute('src')?.startsWith('assets/items/')){
+   img.hidden=!(img.naturalWidth>0);
+  }
+ }
+ document.addEventListener('DOMContentLoaded',()=>{
+  document.addEventListener('load',e=>update(e.target),true);
+  document.addEventListener('error',e=>update(e.target),true);
+  for(const img of document.querySelectorAll('img'))if(img.complete)update(img);
+ });
+})();
+</script><script>// Keep an untranslated copy for lossless exports after switching languages.
+const exportSource = document.documentElement.cloneNode(true);
+const articleId = document.documentElement.dataset.article || '';
+let replacementPending = false;
+
+function exportHtml() {
+ const output = exportSource.cloneNode(true);
+ const current = activePage.id;
+ const wholeWiki = current === 'home';
+ if (!wholeWiki) {
+  output.dataset.article = current;
+  for (const section of output.querySelectorAll('main > section')) {
+   if (section.id !== current) section.remove();
+  }
+  const title = output.querySelector('main > section h2');
+  if (title) {
+   const tabTitle = output.querySelector('title');
+   tabTitle.textContent = title.textContent + ' · Terraria Vanilla+ Wiki';
+   tabTitle.dataset.en = (title.dataset.en || title.textContent) + ' · Terraria Vanilla+ Wiki';
+  }
+ }
+ output.dataset.defaultLang = currentLang;
+ const filename = wholeWiki ? 'index.html' : current + '.html';
+ const file = new Blob(['<!DOCTYPE html>\n', output.outerHTML], {type:'text/html;charset=utf-8'});
+ const url = URL.createObjectURL(file);
+ const link = document.createElement('a');
+ link.href = url;
+ link.download = filename;
+ document.body.append(link);
+ link.click();
+ link.remove();
+ setTimeout(() => URL.revokeObjectURL(url), 30000);
+}
+
+function refreshExportTools() {
+ const home = activePage?.id === 'home';
+ $('export-wiki').hidden = !home;
+ $('export-wiki').textContent = tr('导出完整 Wiki','Export full Wiki');
+ document.querySelector('header .header-top').classList.toggle('home-export-visible', home);
+ $('export-html').hidden = home;
+ $('export-html').textContent = tr('导出本页 HTML','Export this page');
+ document.querySelector('.export-tools').hidden = home && !replacementPending;
+ $('replace-page').hidden = home || Boolean(articleId);
+ $('export-status').textContent = replacementPending
+  ? tr('已有条目替换。返回首页导出完整 Wiki 即可保存。','A page was replaced. Export the full Wiki from Home to save your changes.')
+  : '';
+}
+
+function readReplacement(source, id) {
+ // Parse inside an inert template and bring in only the article markup.
+ const template = document.createElement('template');
+ template.innerHTML = source;
+ const sections = template.content.querySelectorAll('main > section');
+ if (sections.length !== 1 || sections[0].id !== id || !sections[0].querySelector('h2')) {
+  throw new Error(tr('请选择从本页导出的 HTML，条目 ID 必须一致。','Choose an HTML export of this page with the same section ID.'));
+ }
+ const section = sections[0];
+ const tags = new Set('section h2 h3 h4 h5 h6 p div span a strong em i b small s u sub sup ul ol li dl dt dd blockquote hr br table caption thead tbody tfoot tr th td figure figcaption img video source details summary pre code label output input svg rect path line circle text g'.split(' '));
+ const attrs = new Set('id class lang role alt width height loading decoding data-id data-en data-en-alt data-en-aria-label data-en-placeholder aria-hidden aria-label for placeholder type value min max step open scope colspan rowspan viewBox viewbox d x y x1 y1 x2 y2 cx cy r fill stroke stroke-width stroke-linejoin stroke-linecap stroke-dasharray opacity fill-opacity transform text-anchor'.split(' '));
+ for (const el of [section, ...section.querySelectorAll('*')]) {
+  if (!tags.has(el.localName) || (el.localName === 'input' && el.getAttribute('type') !== 'range')) {
+   el.remove();
+   continue;
+  }
+  for (const {name,value} of [...el.attributes]) {
+   const goodLink = name === 'href' && el.localName === 'a' &&
+    /^(#[\w.-]+|https?:\/\/[^\s]+|assets\/movies\/[\w.-]+\.mp4|terra_gift_simulator\/index\.html)$/i.test(value);
+   const goodImage = name === 'src' && el.localName === 'img' &&
+    /^(assets\/items\/[\w.-]+\.png|data:image\/(?:webp|png|jpeg|gif);base64,[a-z\d+/=]+)$/i.test(value);
+   const goodVideo = (el.localName === 'video' || el.localName === 'source') && ((name === 'src' && /^assets\/movies\/[\w.-]+\.mp4$/i.test(value)) || (el.localName === 'video' && ['controls','playsinline'].includes(name)) || (el.localName === 'video' && name === 'preload' && ['none','metadata'].includes(value)));
+   const legendColor = name === 'style' && /^--c:#[a-f\d]{6}$/i.test(value);
+   if (!attrs.has(name) && !goodLink && !goodImage && !goodVideo && !legendColor) el.removeAttribute(name);
+   if ((name === 'fill' || name === 'stroke') && !/^(?:none|currentcolor|[a-z]+|#[a-f\d]{3,8})$/i.test(value)) el.removeAttribute(name);
+  }
+ }
+ const otherIds = new Set([...document.querySelectorAll('[id]')].filter(el => !activePage.contains(el)).map(el => el.id));
+ for (const el of [section, ...section.querySelectorAll('[id]')]) {
+  if (!/^[\w.-]+$/.test(el.id) || otherIds.has(el.id)) {
+   throw new Error(tr('条目含重复或无效的 ID。','This page contains a duplicate or invalid ID.'));
+  }
+  otherIds.add(el.id);
+ }
+ return section;
+}
+
+async function replaceArticle(file) {
+ const previous = activePage;
+ if (articleId || !file || previous.id === 'home') return;
+ try {
+  const source = await file.text();
+  if (previous !== activePage) return;
+  const imported = readReplacement(source, previous.id);
+  const stored = exportSource.querySelector('main > section#' + previous.id);
+  stored.replaceWith(imported.cloneNode(true));
+  const live = document.importNode(imported, true);
+  previous.replaceWith(live);
+  // Unchanged nodes may already be displayed in English. Keep their original translations.
+  collectTranslations(live, previous);
+  setLanguage(currentLang, false);
+  replacementPending = true;
+  route({initial:true});
+ } catch (error) {
+  $('export-status').textContent = error.message;
+ }
+}
+
+const langKey='terraria-vanilla-plus-language';
+let currentLang=document.documentElement.dataset.defaultLang==='en'?'en':'zh-CN';
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+try { const saved=localStorage.getItem(langKey); if(saved) currentLang=saved==='en'?'en':'zh-CN'; } catch(e) {}
+if(requestedLanguage==='en') currentLang='en';
+if(requestedLanguage==='zh'||requestedLanguage==='zh-CN') currentLang='zh-CN';
+const tr=(zh,en)=>currentLang==='en'?en:zh;
+let translatedText=[];
+let translatedAttrs=[];
+function collectTranslations(root=document, old=null) {
+ if (old) {
+  translatedText=translatedText.filter(item=>!old.contains(item.el));
+  translatedAttrs=translatedAttrs.filter(item=>!old.contains(item.el));
+ }
+ for (const el of root.querySelectorAll('[data-en]')) {
+  if (!el.childElementCount) translatedText.push({el,zh:el.textContent,en:el.dataset.en});
+ }
+ for (const attr of ['alt','aria-label','placeholder']) {
+  for (const el of root.querySelectorAll('[data-en-'+attr+']')) {
+   translatedAttrs.push({el,attr,zh:el.getAttribute(attr),en:el.getAttribute('data-en-'+attr)});
+  }
+ }
+}
+collectTranslations();
+function setLanguage(lang,remember=true){
+ currentLang=lang==='en'?'en':'zh-CN';
+ document.documentElement.lang=currentLang;
+ for(const item of translatedText) item.el.textContent=tr(item.zh,item.en);
+ for(const item of translatedAttrs) item.el.setAttribute(item.attr,tr(item.zh,item.en));
+ document.getElementById('lang-zh').setAttribute('aria-pressed',String(currentLang!=='en'));
+ document.getElementById('lang-en').setAttribute('aria-pressed',String(currentLang==='en'));
+ if(remember){try{localStorage.setItem(langKey,currentLang)}catch(e){}; if(requestedLanguage){try{const u=new URL(location.href);u.searchParams.set('lang',currentLang==='en'?'en':'zh');history.replaceState(null,'',u)}catch(e){}}}
+ for (const {required,render} of charts) if (required.every(id=>$(id))) render();
+ refreshExportTools();
+}
+
+const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+const v=x=>1/(1-Math.min(x,.7)), g=x=>10/3+7*Math.asinh(12.7*(x-.7))/(3*Math.asinh(8.89)), m=x=>2*g(x), fmt=x=>x.toFixed(2)+'×';
+function node(tag,attrs,txt){const e=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(txt!==undefined)e.textContent=txt;return e}
+function graph(id,xmax,ymax,xTicks,yTicks,lines,marks,xf,yf,xlabel,ylabel){const s=$(id);s.textContent='';const L=54,R=622,T=20,B=264,X=x=>L+(R-L)*x/xmax,Y=y=>B-(B-T)*y/ymax;function add(t,a,c){s.append(node(t,a,c))}for(const y of yTicks){add('line',{x1:L,x2:R,y1:Y(y),y2:Y(y),class:'gridline'});add('text',{x:L-8,y:Y(y)+4,'text-anchor':'end'},yf(y))}for(const x of xTicks){add('line',{x1:X(x),x2:X(x),y1:T,y2:B,class:'gridline'});add('text',{x:X(x),y:B+18,'text-anchor':'middle'},xf(x))}add('path',{d:`M${L},${T}V${B}H${R}`,class:'axis',fill:'none'});add('text',{x:(L+R)/2,y:305,'text-anchor':'middle'},xlabel);add('text',{x:L,y:12},ylabel);for(const line of lines){let d='';for(let i=0;i<=180;i++){let x=xmax*i/180,y=line.fn(x);d+=(i?' L':'M')+X(x).toFixed(2)+','+Y(y).toFixed(2)}add('path',{d,fill:'none',stroke:line.color,'stroke-width':2.7,'stroke-linejoin':'round','stroke-linecap':'round',...(line.dash?{'stroke-dasharray':'6 4'}:{})})}for(const mark of marks){add('line',{x1:X(mark.x),x2:X(mark.x),y1:T,y2:B,stroke:mark.color||'#b68b50','stroke-dasharray':'4 5'});if(mark.label)add('text',{x:X(mark.x)+5,y:T+13},mark.label);if(mark.y!==undefined)add('circle',{cx:X(mark.x),cy:Y(mark.y),r:4.3,fill:mark.color||'#229b70',stroke:'white','stroke-width':1})}}
+function stats(id,rows){const container=$(id);container.textContent='';container.append(...rows.map(([label,value])=>{let d=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=value;s.textContent=label;d.append(b,s);return d}))}
+function mine(){let x=+$('mineX').value/100,t=+$('mineT').value;$('mineXOut').textContent=Math.round(x*100)+'%';$('mineTOut').textContent=t+' tick';graph('miningChart',1.5,12,[0,.25,.5,.7,1,1.25,1.5],[0,2,4,6,8,10,12],[{fn:v,color:'#8693a7',dash:true},{fn:g,color:'#3182ce'},{fn:m,color:'#229b70'}],[{x:.7,label:tr("70% 拐点","70% inflection")},{x,y:m(x),color:'#229b70'}],x=>Math.round(x*100)+'%',y=>y+'×',tr("原版累计挖掘加成","Total vanilla mining bonus"),tr("频率倍率","Frequency multiplier"));stats('mineStats',[[tr("原版理论倍率","Vanilla theoretical multiplier"),fmt(v(x))],[tr("仅新曲线","New curve only"),fmt(g(x))],[tr("模组理论倍率","Mod theoretical multiplier"),fmt(m(x))],[tr("原版 / 模组计时","Vanilla / mod interval"),Math.max(1,Math.floor(t/v(x)))+' / '+Math.max(1,Math.floor(t/m(x)))+' tick']])}
+function place(){let t=+$('placeT').value;$('placeTOut').textContent=t+' tick';let max=Math.max(4,Math.ceil(t/5)*5);graph('placeChart',1.5,max,[0,.25,.5,.7,1,1.25,1.5],Array.from({length:6},(_,i)=>max*i/5),[{fn:v,color:'#8693a7',dash:true},{fn:x=>1+x,color:'#3182ce'},{fn:x=>t,color:'#229b70'}],[{x:.7,label:tr("挖掘封顶","Mining cap")}],x=>Math.round(x*100)+'%',y=>Number(y.toFixed(1))+'×',tr("各自类别的累计加成","Bonus in each category"),tr("频率倍率","Frequency multiplier"));stats('placeStats',[[tr("原版 +50%（理论）","Vanilla +50% (theory)"),'1.50×'],[tr("模组计时目标","Mod interval target"),'1 tick'],[tr("模组计时倍率（理论）","Mod timer multiplier (theory)"),fmt(t)]])}
+function fish(){let t=+$('fishT').value;$('fishTOut').textContent=t+tr(" 秒"," s");graph('fishChart',t,660,[0,t/4,t/2,t*3/4,t],[0,165,330,495,660],[{fn:x=>Math.min(660,660*x/t),color:'#8693a7'},{fn:x=>Math.min(660,2640*x/t),color:'#229b70'}],[{x:t/4,y:660,color:'#229b70'}],x=>Number(x.toFixed(2))+'s',y=>y,tr("等待时间（秒）","Waiting time (seconds)"),tr("上钩进度","Bite progress"));stats('fishStats',[[tr("原版示意","Vanilla example"),t+tr(" 秒"," s")],[tr("模组示意","Mod example"),Number((t/4).toFixed(2))+tr(" 秒"," s")],[tr("理想等待缩减","Ideal waiting reduction"),'75%']])}
+function craftGraph(){
+ const t=+$('craftTime').value,limit=x=>2**(x<2?0:Math.min(8,Math.floor((x-2)/.5)+1));
+ $('craftTimeOut').textContent=t.toFixed(1)+' s';
+ graph('craftChart',8,256,[0,2,4,6,8],[0,64,128,192,256],[{fn:x=>1,color:'#8693a7',dash:true},{fn:limit,color:'#229b70'}],[{x:t,y:limit(t),color:'#229b70'}],x=>x+'s',y=>y,tr('长按时间','Hold time'),tr('批量上限','Batch limit'));
+ stats('craftStats',[[tr('原版单次上限','Vanilla crafts per trigger'),'1'],[tr('模组单次上限','Mod crafts per trigger'),String(limit(t))]]);
+}
+const charts = [
+ {input:['mineX','mineT'], required:['mineX','mineT','mineXOut','mineTOut','miningChart','mineStats'], render:mine},
+ {input:['placeT'], required:['placeT','placeTOut','placeChart','placeStats'], render:place},
+ {input:['fishT'], required:['fishT','fishTOut','fishChart','fishStats'], render:fish},
+ {input:['craftTime'], required:['craftTime','craftTimeOut','craftChart','craftStats'], render:craftGraph}
+];
+document.addEventListener('input',event=>{
+ const chart=charts.find(item=>item.input.includes(event.target.id));
+ if(chart?.required.every(id=>$(id))) chart.render();
+});
+document.getElementById('lang-zh').addEventListener('click',()=>setLanguage('zh-CN'));
+document.getElementById('lang-en').addEventListener('click',()=>setLanguage('en'));
+
+// Keep per-view scroll positions; accept numeric offsets from older releases.
+const scrollCacheKey='terraria-vanilla-plus-scroll-v1'+(articleId?'#'+articleId:'');
+let scrollCache=Object.create(null);
+try{const saved=JSON.parse(sessionStorage.getItem(scrollCacheKey)||'{}');if(saved&&typeof saved==='object')for(const [k,v] of Object.entries(saved)){if(Number.isFinite(v)&&v>=0)scrollCache[k]={y:v};else if(v&&Number.isFinite(v.y)&&v.y>=0)scrollCache[k]=v;}}catch(e){}
+try{history.scrollRestoration='manual'}catch(e){}
+let activePage=null,activeHash=null,restoring=false,routeVersion=0;
+function captureScroll(){
+ const entry={y:Math.max(0,window.scrollY),lang:currentLang,width:window.innerWidth};
+ if(activePage?.id==='home'&&entry.y>0){
+  const cards=Array.from(activePage.querySelectorAll('.module-card'));
+  const i=cards.findIndex(card=>card.getBoundingClientRect().bottom>0);
+  if(i>=0){entry.card=cards[i].getAttribute('href');entry.index=i;entry.offset=cards[i].getBoundingClientRect().top;}
+ }
+ return entry;
+}
+function saveScroll(){
+ if(!activePage||restoring||location.hash!==activeHash)return;
+ scrollCache[activePage.id]=captureScroll();
+ try{sessionStorage.setItem(scrollCacheKey,JSON.stringify(scrollCache))}catch(e){}
+}
+function restorePosition(page,entry){
+ let y=entry?.y||0;
+ if(page.id==='home'&&entry?.card&&(entry.lang!==currentLang||entry.width!==window.innerWidth)){
+  const cards=Array.from(page.querySelectorAll('.module-card'));
+  const card=cards[entry.index]?.getAttribute('href')===entry.card?cards[entry.index]:cards.find(c=>c.getAttribute('href')===entry.card);
+  if(card)y=window.scrollY+card.getBoundingClientRect().top-entry.offset;
+ }
+ window.scrollTo({top:Math.max(0,y),behavior:'instant'});
+}
+function route({initial=false,explicit=false}={}){
+ const hash=location.hash;if(!initial&&hash===activeHash)return;
+ let key=hash.slice(1)||'home';try{key=decodeURIComponent(key)}catch(e){}
+ const target=document.getElementById(key),page=target?.closest('main > section')||$(articleId||'home');
+ const anchor=target&&target!==page&&page.contains(target),entry=scrollCache[page.id];
+ const version=++routeVersion;restoring=true;
+ for(const sec of document.querySelectorAll('main > section'))sec.hidden=sec!==page;
+ activePage=page;activeHash=hash;
+ refreshExportTools();
+ // Explicit subsection links go to that heading. Reload/back restores the saved view.
+ if(anchor&&(explicit||!entry)){target.scrollIntoView({block:'start',behavior:'instant'})}
+ else restorePosition(page,entry);
+ requestAnimationFrame(()=>{if(version!==routeVersion)return;restoring=false;saveScroll()});
+}
+document.addEventListener('click',e=>{
+ const link=e.target.closest?.('a[href^="#"]');
+ if(!link||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||link.target&&link.target!=='_self')return;
+ e.preventDefault();saveScroll();
+ if(link.hash===location.hash||(link.hash==='#home'&&!location.hash&&activePage?.id==='home'))return;
+ history.pushState(null,'',link.getAttribute('href'));route({explicit:true});
+});
+window.addEventListener('scroll',saveScroll,{passive:true});
+window.addEventListener('pagehide',saveScroll);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveScroll()});
+window.addEventListener('popstate',()=>route());window.addEventListener('hashchange',()=>route());
+if (articleId) {
+ for (const link of document.querySelectorAll('a[href^="#"]')) {
+  if (!$(link.hash.slice(1))) link.setAttribute('href','index.html'+link.hash);
+ }
+}
+$('export-html').addEventListener('click',exportHtml);
+$('export-wiki').addEventListener('click',exportHtml);
+$('replace-page').addEventListener('click',()=>$('replacement-file').click());
+$('replacement-file').addEventListener('change',event=>{
+ const file=event.target.files[0];
+ event.target.value='';
+ replaceArticle(file);
+});
+setLanguage(currentLang,false);
+route({initial:true});
+</script><script>
+(()=>{if(!['content:','file:'].includes(location.protocol))return;
+ const link=document.getElementById('gift-simulator-link');
+ if(!link)return;
+ link.href='http://127.0.0.1:8080/terra_gift_simulator/index.html';
+ const img=link.querySelector('img');
+ if(img){img.dataset.iconFallbacks='http://127.0.0.1:8080/assets/items/599.png|http://127.0.0.1:8080/assets/items/600.png|http://127.0.0.1:8080/assets/items/601.png';}
+})();
+</script></body></html>
