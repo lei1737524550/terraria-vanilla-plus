@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "key": "Shadowflame_Knife",
+      "name": "暗影焰刀",
+      "job": "战士",
+      "jobs": [
+        "战士"
+      ],
+      "group": "仅有射弹的近战武器",
+      "stage": "hardmode",
+      "availability": "early",
+      "quantity": null,
+      "note": "",
+      "tier": 3,
+      "tier_name": "卓越",
+      "item_id": 3054
+    },
+    {
+      "key": "Shadowflame_Bow",
+      "name": "暗影焰弓",
+      "job": "射手",
+      "jobs": [
+        "射手"
+      ],
+      "group": "弓",
+      "stage": "hardmode",
+      "availability": "early",
+      "quantity": null,
+      "note": "",
+      "tier": 3,
+      "tier_name": "卓越",
+      "item_id": 3052
+    },
+    {
+      "key": "Shadowflame_Hex_Doll",
+      "name": "暗影焰妖娃",
+      "job": "法师",
+      "jobs": [
+        "法师"
+      ],
+      "group": "其他",
+      "stage": "hardmode",
+      "availability": "early",
+      "quantity": null,
+      "note": "",
+      "tier": 3,
+      "tier_name": "卓越",
+      "item_id": 3053
+    }
+  ],
+  "weapon_overrides": {
+    "Shadowflame_Bow": [
+      {
+        "key": "Ichor_Arrow",
+        "name": "灵液箭",
+        "quantity": 1500,
+        "item_id": 1334,
+        "availability": "pre_first_mech",
+        "stage": "hardmode"
+      }
+    ]
+  }
+}
