@@ -47,7 +47,8 @@
     "坐骑 ID 来自此前候选库，未全量重新核验。",
     "翅膀ID参考官方Wiki；中文名称为显示用译名，部分待校订。",
     "Sparkly Wings、Ghost Wings、Valentine Ring 未纳入现代版候选。",
-    "模拟器V1：仅移除史莱姆皇后奖池中9件机械Boss或更晚阶段装备；其他评级及奖池不变。"
+    "模拟器V1：仅移除史莱姆皇后奖池中9件机械Boss或更晚阶段装备；其他评级及奖池不变。",
+    "P0：600使用领取礼盒时的进度快照；event为无永久进度门槛的季节物品。条件补偿仅由进度决定，不受历史排除触发。"
   ],
   "bosses": [
     {
@@ -7785,7 +7786,11 @@
           "tier_name": "卓越",
           "required_bosses": [],
           "boss_note": "",
-          "reward_category": "mobility_equipment"
+          "reward_category": "mobility_equipment",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         {
           "name": "可靠的火焰疾旋鼬",
@@ -7810,7 +7815,11 @@
           "tier_name": "卓越",
           "required_bosses": [],
           "boss_note": "",
-          "reward_category": "mobility_equipment"
+          "reward_category": "mobility_equipment",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         {
           "name": "远古号角",
@@ -8031,6 +8040,90 @@
           "required_bosses": [],
           "boss_note": "",
           "reward_category": "mobility_equipment"
+        },
+        {
+          "item_id": 906,
+          "name": "熔岩护身符",
+          "name_en": "Lava Charm",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "短时熔岩免疫",
+          "expert_only": false,
+          "key": "906",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 3,
+          "tier_name": "卓越",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
+        },
+        {
+          "item_id": 950,
+          "name": "溜冰鞋",
+          "name_en": "Ice Skates",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "冰面移动",
+          "expert_only": false,
+          "key": "950",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 2,
+          "tier_name": "稀有",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
+        },
+        {
+          "item_id": 187,
+          "name": "脚蹼",
+          "name_en": "Flipper",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "游泳",
+          "expert_only": false,
+          "key": "187",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 1,
+          "tier_name": "普通",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
+        },
+        {
+          "item_id": 785,
+          "name": "鸟妖之翼",
+          "name_en": "Harpy Wings",
+          "category": "wing",
+          "gate": "hard",
+          "stage": "hardmode",
+          "inherits_item_ids": [],
+          "note": "飞行、缓降、免摔",
+          "expert_only": false,
+          "source": "https://terraria.wiki.gg/wiki/Wings",
+          "key": "785",
+          "gate_name": "困难模式",
+          "excluded_reason": "",
+          "tier": 2,
+          "tier_name": "稀有",
+          "required_bosses": [],
+          "boss_note": "P0：mech 尚未解锁时的补充候选。",
+          "reward_category": "move",
+          "fallback_missing_gate": "mech"
         }
       ]
     },
@@ -8955,7 +9048,11 @@
           "tier_name": "卓越",
           "required_bosses": [],
           "boss_note": "",
-          "reward_category": "mobility_equipment"
+          "reward_category": "mobility_equipment",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         {
           "name": "可靠的火焰疾旋鼬",
@@ -8980,7 +9077,11 @@
           "tier_name": "卓越",
           "required_bosses": [],
           "boss_note": "",
-          "reward_category": "mobility_equipment"
+          "reward_category": "mobility_equipment",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         {
           "name": "远古号角",
@@ -9201,6 +9302,69 @@
           "required_bosses": [],
           "boss_note": "",
           "reward_category": "mobility_equipment"
+        },
+        {
+          "item_id": 906,
+          "name": "熔岩护身符",
+          "name_en": "Lava Charm",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "短时熔岩免疫",
+          "expert_only": false,
+          "key": "906",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 3,
+          "tier_name": "卓越",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
+        },
+        {
+          "item_id": 950,
+          "name": "溜冰鞋",
+          "name_en": "Ice Skates",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "冰面移动",
+          "expert_only": false,
+          "key": "950",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 2,
+          "tier_name": "稀有",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
+        },
+        {
+          "item_id": 187,
+          "name": "脚蹼",
+          "name_en": "Flipper",
+          "category": "explore",
+          "gate": "early",
+          "stage": "pre_hardmode",
+          "inherits_item_ids": [],
+          "note": "游泳",
+          "expert_only": false,
+          "key": "187",
+          "gate_name": "肉前基础",
+          "source": "用户清单/坐骑候选库",
+          "excluded_reason": "",
+          "tier": 1,
+          "tier_name": "普通",
+          "required_bosses": [],
+          "boss_note": "P0：goblin 尚未解锁时的补充候选。",
+          "reward_category": "explore",
+          "fallback_missing_gate": "goblin"
         }
       ]
     }
@@ -14347,9 +14511,10 @@
           "note": ""
         },
         "187": {
-          "tier": 0,
+          "tier": 1,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "212": {
           "tier": 0,
@@ -14427,9 +14592,10 @@
           "note": ""
         },
         "785": {
-          "tier": 0,
+          "tier": 2,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：mech 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "mech"
         },
         "786": {
           "tier": 3,
@@ -14467,9 +14633,10 @@
           "note": ""
         },
         "906": {
-          "tier": 0,
+          "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "907": {
           "tier": 2,
@@ -14497,9 +14664,10 @@
           "note": ""
         },
         "950": {
-          "tier": 0,
+          "tier": 2,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "953": {
           "tier": 0,
@@ -15119,12 +15287,20 @@
         "6150": {
           "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         "6151": {
           "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         }
       },
       "empress": {
@@ -15164,9 +15340,10 @@
           "note": ""
         },
         "187": {
-          "tier": 0,
+          "tier": 1,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "212": {
           "tier": 0,
@@ -15284,9 +15461,10 @@
           "note": ""
         },
         "906": {
-          "tier": 0,
+          "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "907": {
           "tier": 2,
@@ -15314,9 +15492,10 @@
           "note": ""
         },
         "950": {
-          "tier": 0,
+          "tier": 2,
           "required_bosses": [],
-          "note": ""
+          "note": "P0：goblin 尚未解锁时的补充候选。",
+          "fallback_missing_gate": "goblin"
         },
         "953": {
           "tier": 0,
@@ -15936,12 +16115,20 @@
         "6150": {
           "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         },
         "6151": {
           "tier": 3,
           "required_bosses": [],
-          "note": ""
+          "note": "",
+          "tier_if_missing_gate": {
+            "gate": "golem",
+            "tier": 4
+          }
         }
       }
     }

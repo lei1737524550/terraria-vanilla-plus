@@ -1,120 +1,354 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-default-lang="zh-CN"><head><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><meta content="light dark" name="color-scheme"><title data-en="Terraria Vanilla+ Wiki">Terraria Vanilla+ Wiki</title><style>
-:root{--bg:#f5f6f8;--paper:#fff;--ink:#182337;--muted:#5b677c;--line:#dce1e9;--blue:#2b3e75;--accent:#17734f;--orange:#b56a26;--soft:#eff3fa;--chart:#c9d1df}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-underline-offset:3px}header{background:#2b3e75;color:white;padding:54px 22px 40px}header .wrap{max-width:1040px;margin:auto}h1{font-size:clamp(34px,6vw,64px);line-height:1.12;margin:12px 0;letter-spacing:-.04em}h2{font-size:clamp(25px,4vw,34px);line-height:1.3;margin:0 0 20px;letter-spacing:-.025em}h3{font-size:21px;line-height:1.4;margin:30px 0 12px}h4{margin:18px 0 6px}p{margin:10px 0 16px}header p{max-width:740px;color:#e4e9f8}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:750}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.actions a{color:#fff;border:1px solid #a4b6e0;border-radius:7px;padding:9px 15px;text-decoration:none;font-weight:650}.actions a:first-child{background:white;color:#2b3e75}.nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);display:flex;gap:18px;overflow:auto;padding:12px max(16px,calc((100vw - 1040px)/2));white-space:nowrap;font-size:14px}.nav a{color:var(--ink);text-decoration:none;font-weight:600}main{max-width:1080px;margin:0 auto;padding:22px 20px 60px}section{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:clamp(18px,4vw,40px)}.kicker{font-size:12px;letter-spacing:.13em;font-weight:700;color:var(--muted);margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px}.tile{border:1px solid var(--line);border-radius:9px;padding:16px}.tile h3,.tile h4{margin:0 0 8px}.tile p{margin:0;color:var(--muted)}.note{border-left:3px solid var(--blue);padding:10px 15px;background:var(--soft);margin:16px 0}.caution{border-left-color:var(--orange)}.tablewrap{overflow:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:14px;min-width:480px}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--soft);font-weight:700}td{font-variant-numeric:tabular-nums}code,pre{font:13px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace}pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}.formula{font:clamp(15px,2.7vw,23px)/1.7 Georgia,serif;background:var(--soft);border-radius:8px;padding:16px;overflow-wrap:anywhere;text-align:center;margin:12px 0}.recipe{display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding:12px 0}.item{display:inline-flex;gap:7px;align-items:center;font-size:14px;vertical-align:middle}.sprite{display:inline-grid;place-items:center;width:44px;height:44px;flex:0 0 44px;background:var(--soft);border:1px dashed var(--line);border-radius:6px;color:var(--muted);font-size:10px;position:relative}.sprite img{width:36px;height:36px;object-fit:contain;image-rendering:pixelated;position:absolute;inset:3px;background:var(--paper);z-index:1}.station{font-size:12px;color:var(--muted);font-weight:700}.plus{color:var(--muted)}figure{margin:14px 0}figure img{display:block;width:100%;border-radius:8px}figcaption,.small{font-size:13px;color:var(--muted)}.chart{border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}.chart svg{display:block;width:100%;height:auto;overflow:visible}.chart text{fill:var(--muted);font:12px system-ui}.chart .axis{stroke:var(--chart)}.chart .gridline{stroke:var(--line)}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:8px 0}.legend span:before{content:'';display:inline-block;width:19px;height:3px;margin-right:7px;vertical-align:middle;background:var(--c)}.controls{display:flex;flex-wrap:wrap;gap:12px 22px;margin:12px 0}.controls label{flex:1;min-width:165px;font-size:13px;font-weight:650}.controls input[type=range]{width:100%;accent-color:var(--blue)}.controls output{float:right;font-variant-numeric:tabular-nums}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.stats div{background:var(--soft);padding:10px 12px;border-radius:7px}.stats b{display:block;font-size:24px;line-height:1.4;font-variant-numeric:tabular-nums}.stats span{font-size:12px;color:var(--muted)}.hud{background:#2b3e75;color:white;border-radius:8px;padding:14px 18px;line-height:1.9;font-weight:600}.flow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}.flow .tile{flex:1;min-width:180px}.flow .arrow{align-self:center;color:var(--muted)}footer{padding:24px;text-align:center;color:var(--muted);font-size:13px}details{margin:14px 0}summary{cursor:pointer;font-weight:650}ul{padding-left:1.35em}li{margin:5px 0}@media(prefers-color-scheme:dark){:root{--bg:#121722;--paper:#1c2432;--ink:#edf1f8;--muted:#b6c1d5;--line:#374357;--blue:#9bb4f6;--accent:#6acba1;--soft:#263248;--chart:#536580}}@media(max-width:600px){main{padding:8px 10px 40px}section{padding:18px 14px}.nav{padding:10px 14px;gap:15px}.chart{padding:9px}.flow .arrow{display:none}header{padding-top:34px}.sprite{width:36px;height:36px;flex-basis:36px}.sprite img{width:28px;height:28px}}@media print{.nav,.actions,.controls{display:none}body,section{background:white;color:black}section{break-inside:auto;border:none;padding:15px}.chart,figure{break-inside:avoid}header{background:white;color:black}header p{color:black}}
+@font-face {
+  font-family: Wiki Roboto;
+  src: local("Roboto Variable"), url("assets/wiki/Roboto.woff") format("woff");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Wiki Noto SC;
+  src: local("Noto Sans SC Variable"), url("assets/wiki/NotoSansSC.woff") format("woff");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --primary: #365c3c; --on-primary: #fff; --primary-container: #d7ebc8; --on-primary-container: #213b26;
+  --secondary: #52634d; --secondary-container: #e3ecd8; --on-secondary-container: #2a3b28;
+  --tertiary: #825138; --tertiary-container: #f7dfca; --on-tertiary-container: #4e3325;
+  --surface: #fafaf5; --surface-low: #f1f3eb; --surface-container: #ebeee4; --surface-high: #e3e7dc;
+  --on-surface: #1b251e; --on-surface-variant: #4c584c; --outline: #788273; --outline-variant: #ced5c8;
+  --chart-green: #28704c; --chart-blue: #326f9b; --chart-grey: #64746b; --chart-marker: #8e5e2f;
+  --wrap: 1200px; --gutter: clamp(18px, 4.8vw, 72px);
+  --text: "Wiki Roboto", Roboto, "Wiki Noto SC", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  --ease: cubic-bezier(.2,.8,.2,1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #abd59d; --on-primary: #17381d; --primary-container: #304d32; --on-primary-container: #d1edc7;
+    --secondary: #b8ccad; --secondary-container: #313e31; --on-secondary-container: #daead0;
+    --tertiary: #ecb995; --tertiary-container: #4e382b; --on-tertiary-container: #ffdfc6;
+    --surface: #111711; --surface-low: #191f19; --surface-container: #202820; --surface-high: #2c352c;
+    --on-surface: #e3e9dd; --on-surface-variant: #bac5b6; --outline: #8d9b88; --outline-variant: #394538;
+    --chart-green: #97dca6; --chart-blue: #8bc4ef; --chart-grey: #b2bdb5; --chart-marker: #edbb8a;
+  }
+}
+*,*::before,*::after {box-sizing:border-box}
+[hidden] {display:none!important}
+html {scroll-padding-block:20px; -webkit-text-size-adjust:100%; scrollbar-gutter:stable}
+body {margin:0; background:var(--surface); color:var(--on-surface); font:400 16px/1.65 var(--text); -webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,figure {margin:0}
+button,summary,a,input {touch-action:manipulation}
+button,input {font:inherit}
+button,a,summary {-webkit-tap-highlight-color:transparent}
+button {color:inherit;cursor:pointer}
+a {color:var(--primary);text-underline-offset:.2em}
+:focus-visible {outline:3px solid var(--primary);outline-offset:3px}
+::selection {background:var(--primary-container);color:var(--on-primary-container)}
+.wrap,main {width:min(var(--wrap),calc(100% - 2 * var(--gutter))); margin-inline:auto}
+main {padding-bottom:clamp(48px,7vw,96px)}
+.icon,.with-icon::before,.module-card::after,summary::after {
+  content:"";display:inline-block;flex:none;width:20px;height:20px;background:currentColor;
+  mask:var(--glyph) center/contain no-repeat; -webkit-mask:var(--glyph) center/contain no-repeat;
+}
+.header-top {min-height:76px;display:flex;align-items:center;gap:12px}
+.wiki-brand,.project-link,.action,.back-link {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;color:var(--on-surface);text-decoration:none;font-weight:550}
+.wiki-brand {margin-right:auto;gap:11px;font-size:19px;white-space:nowrap}
+.brand-mark {width:37px;height:37px;display:grid;place-items:center;border-radius:13px 13px 6px 13px;background:var(--primary-container);color:var(--on-primary-container)}
+.brand-mark .icon {width:23px;height:23px;--glyph:var(--icon-menu-book)}
+.project-link,.action,.back-link {border:0;border-radius:999px;padding:0 14px;font-size:14px;line-height:1.3;background:transparent}
+.project-link .icon {--glyph:var(--icon-north-east);width:16px;height:16px}
+#export-wiki {background:var(--surface-container);color:var(--on-secondary-container);--glyph:var(--icon-download)}
+.language-switch {display:flex;align-items:center;padding:3px;background:var(--surface-container);border-radius:30px}
+.language-switch button {position:relative;border:0;min-height:36px;min-width:65px;border-radius:30px;padding:0 13px;font-size:13px;font-weight:550;background:transparent;color:var(--on-surface-variant);transition:background .15s var(--ease)}
+.language-switch button::after {content:"";position:absolute;inset:-6px 0}
+.language-switch [aria-pressed="true"] {background:var(--primary);color:var(--on-primary)}
+.home-page {display:grid;grid-template-columns:minmax(0,1.98fr) minmax(264px,.94fr);grid-template-areas:"hero hero" "catalog rail";align-items:start;gap:43px clamp(36px,5.2vw,80px)}
+.hero {grid-area:hero;position:relative;isolation:isolate;overflow:hidden;background:#142b1e url("assets/wiki/evergreen.webp") center 49% /cover no-repeat;color:#f1f6e2;border-radius:28px 70px 28px 28px;min-height:clamp(278px,25vw,318px);display:flex;flex-direction:column;justify-content:center;align-items:start;padding:32px clamp(32px,4.2vw,66px)}
+.hero h1 {font-size:clamp(68px,6.7vw,94px);font-weight:590;line-height:.90;letter-spacing:-.065em}
+.hero h1 span {display:block}
+.hero h1 b {font-weight:500;color:#d6e994}
+.hero-meta {display:flex;align-items:center;gap:11px;color:#e2e9d9;margin-top:23px;font-size:14px;font-weight:500}
+.hero-meta i {display:block;width:3px;height:3px;border-radius:100%;background:#b8c8b0}
+.catalog {grid-area:catalog;min-width:0}
+.home-rail {grid-area:rail;display:grid;gap:34px;min-width:0}
+.catalog-title,.rail-title {font-size:clamp(25px,2.35vw,34px);font-weight:650;line-height:1.24;letter-spacing:-.045em}
+.rail-title {font-size:clamp(22px,1.9vw,27px)}
+.module-group {margin-top:28px}
+.module-group + .module-group {margin-top:27px}
+.group-title {display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;font-size:19px;line-height:1.4;font-weight:620;letter-spacing:-.02em}
+.multiplayer {display:inline-flex;align-items:center;gap:4px;color:var(--secondary);font-size:12px;font-weight:500;letter-spacing:0}
+.multiplayer .icon {--glyph:var(--icon-group);width:15px;height:15px}
+.module-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.module-card {position:relative;display:flex;align-items:center;gap:12px;min-height:69px;min-width:0;padding:9px 6px 9px 0;text-decoration:none;color:var(--on-surface);font-size:16px;line-height:1.4;transition:background .15s var(--ease),transform .15s var(--ease)}
+.module-card::after {--glyph:var(--icon-chevron-right);margin-left:auto;width:18px;height:18px;color:var(--outline);transition:transform .18s var(--ease)}
+.module-info {min-width:0;overflow-wrap:break-word}
+.module-info strong {font-weight:540}
+.catalog .module-card::before {content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--outline-variant)}
+.module-icon {width:45px;height:45px;display:grid;place-items:center;flex:none;background:var(--surface-container);border-radius:14px;overflow:hidden}
+.module-icon img {width:33px;height:33px;object-fit:contain}
+.module-icon img,.sprite img,.pixel-group svg {image-rendering:pixelated}
+.utility-list {display:grid;gap:5px;margin-top:19px}
+.utility-list .module-card {min-height:78px;padding:12px 15px;gap:13px;color:var(--on-secondary-container);background:var(--secondary-container);border-radius:20px 20px 6px 6px}
+.utility-list .module-card:last-child {background:var(--tertiary-container);color:var(--on-tertiary-container);border-radius:6px 6px 20px 20px}
+.utility-list .module-card::after {--glyph:var(--icon-arrow-forward);color:inherit}
+.utility-list .module-icon {width:43px;height:43px;background:transparent}
+.utility-list strong {font-size:17px;font-weight:600}
+.announcement-board h2 {display:flex;align-items:center;gap:9px;font-size:20px;font-weight:620;line-height:1.4;letter-spacing:-.02em}
+.announcement-board h2 .icon {--glyph:var(--icon-campaign);color:var(--secondary);width:22px;height:22px}
+#announcement-list {margin-top:10px}
+.announcement-board details {margin:0;background:transparent;border-radius:0;border-top:1px solid var(--outline-variant)}
+.announcement-board summary {padding:11px 0;font-size:14px;font-weight:500}
+.announcement-text,.announcement-status {color:var(--on-surface-variant);font-size:14px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+.announcement-text {padding:2px 0 15px}
+.export-tools {display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:13px 0 17px;border-top:1px solid var(--outline-variant)}
+.export-tools .back-link {--glyph:var(--icon-arrow-back);margin-right:auto;padding-left:4px;color:var(--primary)}
+#export-html {--glyph:var(--icon-download);background:var(--secondary-container);color:var(--on-secondary-container)}
+#replace-page {--glyph:var(--icon-upload-file);color:var(--on-surface-variant)}
+#export-status:not(:empty) {flex-basis:100%;font-size:14px;color:var(--on-surface-variant)}
+.reading {max-width:1120px;display:grid;grid-template-columns:minmax(0,1fr);align-items:start}
+.reading.has-toc {grid-template-columns:minmax(0,1fr) minmax(180px,236px);gap:0 clamp(40px,6vw,92px)}
+.reading .export-tools {grid-column:1/-1}
+main > section:not(#home) {min-width:0;width:100%;max-width:820px;margin:0 auto;font-size:16px;line-height:1.85;overflow-wrap:break-word}
+.reading.has-toc > section:not(#home) {grid-column:1;grid-row:2}
+main > section:not(#home) > h2 {font-size:clamp(32px,4.4vw,59px);font-weight:630;letter-spacing:-.055em;line-height:1.14;margin:17px 0 32px;text-wrap:balance}
+main > section:not(#home) h3 {font-size:clamp(22px,2.3vw,30px);line-height:1.35;font-weight:620;letter-spacing:-.03em;margin:32px 0 10px}
+main > section:not(#home) h4 {font-size:18px;font-weight:620;line-height:1.5;margin:20px 0 7px}
+main > section:not(#home) p {margin:9px 0 16px}
+.reader-toc {grid-column:2;grid-row:2;position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto}
+.reader-toc details {margin:18px 0 0;background:var(--surface-low);border-radius:18px}
+.reader-toc summary {font-size:15px}
+.reader-toc nav {display:grid;padding:0 12px 12px}
+.reader-toc a {display:flex;align-items:center;min-height:44px;border-radius:9px;padding:5px 9px;color:var(--on-surface-variant);text-decoration:none;font-size:14px;line-height:1.4}
+.item-tooltip {padding:20px 0;border-bottom:1px solid var(--outline-variant)}
+main > section:not(#home) .item-tooltip .item-name {display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:23px}
+main > section:not(#home) .item-tooltip p {margin:4px 0;line-height:1.7}
+.item-vanilla {color:var(--on-surface-variant)}
+.item-vanilla>a {font-size:.87em;margin-right:4px}
+.item-mod-label,.item-recipe-label {display:block;color:var(--primary);font-weight:650;font-size:15px}
+.item-mod-label {margin-top:12px!important}
+.recipe {display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:10px 0}
+.recipe + .recipe {border-top:1px solid var(--outline-variant)}
+.item,.station {display:inline-flex;align-items:center;gap:6px;font-size:14px;vertical-align:middle}
+.station,.plus,.small,figcaption {color:var(--on-surface-variant)}
+.small,figcaption {font-size:14px}
+.sprite {position:relative;flex:0 0 35px;width:35px;height:35px;display:inline-grid;place-items:center;color:var(--on-surface-variant);font-size:10px;line-height:1}
+.sprite img {position:absolute;inset:1px;width:33px;height:33px;object-fit:contain}
+.sprite:has(img:not([hidden]))>span {visibility:hidden}
+.comparison-line {padding:18px 22px;border-radius:18px 18px 5px 5px;background:var(--surface-container);margin:4px 0!important}
+.comparison-line + .comparison-line {background:var(--secondary-container);color:var(--on-secondary-container);border-radius:5px 5px 18px 18px}
+.note {padding:12px 17px;background:var(--secondary-container);border-radius:6px 16px 16px 6px;color:var(--on-secondary-container)}
+.tablewrap {max-width:100%;overflow-x:auto;margin:15px 0 23px}
+table {width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+th,td {padding:11px 13px;text-align:start;vertical-align:top;border-bottom:1px solid var(--outline-variant);font-variant-numeric:tabular-nums}
+th {background:var(--surface-container);font-weight:650}
+.craft-comparison {table-layout:fixed}
+pre,code {font-family:"Roboto Mono",ui-monospace,monospace;font-size:13px}
+pre {max-width:100%;overflow:auto;background:var(--surface-container);padding:16px 20px;border-radius:13px;line-height:1.7;tab-size:4}
+.formula {padding:13px 16px;margin:14px 0;font-family:Georgia,serif;font-size:clamp(17px,2.2vw,23px);background:var(--surface-container);border-radius:12px;text-align:center;overflow-wrap:anywhere}
+figure {margin:18px 0}
+figure img,figure video {display:block;max-width:100%;height:auto;border-radius:16px}
+figure video {width:100%;background:#121813}
+details {min-width:0;margin:15px 0;background:var(--surface-low);border-radius:16px}
+summary {display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;list-style:none;cursor:pointer;padding:13px 17px;font-size:16px;font-weight:600;line-height:1.5}
+summary::-webkit-details-marker {display:none}
+summary::after {--glyph:var(--icon-expand-more);color:var(--on-surface-variant);transition:transform .18s var(--ease)}
+details[open]>summary::after {transform:rotate(180deg)}
+main > section:not(#home) details {padding-inline:clamp(12px,2.5vw,24px)}
+main > section:not(#home) details>summary {margin-inline:calc(-1 * clamp(12px,2.5vw,24px))}
+main > section:not(#home) details[open] {padding-bottom:10px}
+main > section:not(#home) details details {background:var(--surface-container)}
+.chart {margin:16px 0;min-width:0}
+.chart svg {display:block;width:100%;height:auto;overflow:visible}
+.chart svg text {font:13px var(--text);fill:var(--on-surface-variant)}
+.chart .gridline {stroke:var(--outline-variant)}
+.chart .axis {stroke:var(--outline)}
+.chart [stroke="#8693a7"] {stroke:var(--chart-grey)}
+.chart [stroke="#3182ce"] {stroke:var(--chart-blue)}
+.chart [stroke="#229b70"] {stroke:var(--chart-green)}
+.chart [fill="#229b70"] {fill:var(--chart-green)}
+.chart [stroke="#b68b50"] {stroke:var(--chart-marker)}
+.legend {display:flex;gap:3px 16px;flex-wrap:wrap;font-size:13px;color:var(--on-surface-variant)}
+.legend span::before {content:"";display:inline-block;width:17px;height:3px;border-radius:5px;margin-right:5px;vertical-align:middle;background:var(--c)}
+.legend [style*="8693a7"]::before {background:var(--chart-grey)}
+.legend [style*="3182ce"]::before {background:var(--chart-blue)}
+.legend [style*="229b70"]::before {background:var(--chart-green)}
+.controls {display:flex;gap:8px 22px;flex-wrap:wrap;margin:14px 0 6px}
+.controls label {flex:1 1 170px;min-width:0;font-size:14px;font-weight:550}
+.controls input {display:block;width:100%;height:44px;accent-color:var(--primary);margin:0}
+.controls output {float:right;color:var(--primary);font-variant-numeric:tabular-nums}
+.stats {display:grid;gap:4px;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr))}
+.stats>div {padding:11px 13px;background:var(--surface-high);border-radius:9px}
+.stats b {display:block;color:var(--on-secondary-container);font-size:23px;font-weight:610;line-height:1.3;font-variant-numeric:tabular-nums}
+.stats span {display:block;color:var(--on-surface-variant);font-size:12px;line-height:1.45}
+.grid,.flow,.layout-demo {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-block:14px}
+.tile {background:var(--surface-container);border-radius:13px;padding:16px}
+main > section:not(#home) .tile :is(h4,p) {margin:0 0 5px}
+.tile svg {display:block;max-width:100%}
+.hud,.hud-preview {color:#edf3e4;background:#243929;padding:17px;border-radius:16px}
+.hud-preview {width:100%;max-width:620px;margin:0 auto}
+.hud-preview>div {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:start}
+.hud-preview>div>div {min-width:0}
+.hud-preview>div>div>div:first-child {font-size:13px;margin-bottom:10px}
+.hud-preview .pixel-group {display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.hud-preview>div>div:last-child .pixel-group {grid-template-columns:1fr;width:22px;gap:6px;margin-top:26px}
+.pixel-group svg {display:block;width:100%;height:auto;aspect-ratio:1}
+.phone-demo {height:88px;border:2px solid var(--outline);border-radius:14px;background:var(--surface-low);position:relative;overflow:hidden}
+.phone-demo i {display:block;width:15%;height:70%;position:absolute;top:15%;background:var(--secondary);border-radius:4px}
+.left-panel {left:7%}.right-panel {right:7%}.phone-demo .drifting {left:18%;box-shadow:-12px 0 0 var(--outline-variant)}
+.phone-demo>span {position:absolute;left:4%;top:27%;color:var(--on-surface-variant)}
+.article-footer {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 16px;margin-top:34px;padding-top:12px;border-top:1px solid var(--outline-variant)}
+.article-footer a {display:inline-flex;align-items:center;min-height:48px;font-size:14px;font-weight:550}
+html[lang="zh-CN"] .menu-shot[lang="en"],html[lang="en"] .menu-shot[lang="zh-CN"] {display:none}
+@media (hover:hover) {
+  .module-card:hover::after {transform:translateX(3px)}
+  .catalog .module-card:hover,.project-link:hover,.back-link:hover,#replace-page:hover,.reader-toc a:hover {background:var(--surface-container)}
+  .utility-list .module-card:hover,#export-wiki:hover,#export-html:hover {filter:brightness(.96)}
+  summary:hover {color:var(--primary)}
+}
+.module-card:active,.action:active {transform:scale(.985)}
+section.view-in {animation:view-in .19s var(--ease) both}
+details[open]>.announcement-text {animation:view-in .17s var(--ease)}
+@keyframes view-in {from{opacity:.68;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media(max-width:890px) {
+  .home-page {column-gap:25px;grid-template-columns:minmax(0,1.67fr) minmax(220px,1fr)}
+  .module-grid {column-gap:12px}
+  .catalog .module-card {gap:8px}
+  .module-icon {width:39px;height:39px;border-radius:11px}
+  .reading.has-toc {column-gap:25px;grid-template-columns:minmax(0,1fr) 185px}
+}
+@media(max-width:720px) {
+  :root {--gutter:clamp(16px,4.6vw,28px)}
+  .header-top {min-height:65px;gap:5px}
+  .hero {min-height:230px;border-radius:22px 47px 22px 22px;padding:27px 25px}
+  .hero h1 {font-size:clamp(52px,10vw,72px)}
+  .hero-meta {font-size:12px;margin-top:16px}
+  .home-page {grid-template-columns:minmax(0,1fr);grid-template-areas:"hero" "rail" "catalog";gap:25px}
+  .home-rail {grid-template-columns:minmax(0,1fr);gap:15px}
+  .utility-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:0}
+  .utility-list .module-card,.utility-list .module-card:last-child {border-radius:18px 7px 7px 18px;min-height:66px;padding:9px 10px;gap:7px}
+  .utility-list .module-card:last-child {border-radius:7px 18px 18px 7px}
+  .utility-list .module-icon {width:32px;height:36px}
+  .utility-list .module-icon img {width:27px;height:27px}
+  .utility-list strong {font-size:14px}
+  .utility-list .module-card::after {width:16px;height:16px}
+  .rail-title {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .announcement-board {background:var(--surface-low);border-radius:15px;display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:start;gap:0 14px;padding:1px 14px}
+  .announcement-board h2 {min-height:48px;font-size:14px;gap:7px}
+  .announcement-board h2 .icon {width:18px;height:18px}
+  #announcement-list {margin:0}
+  .announcement-board details:first-child {border:0}
+  .announcement-board summary {min-height:48px;font-size:13px;align-items:center}
+  .announcement-status {grid-column:1/-1;padding-bottom:8px}
+  .module-group,.module-group + .module-group {margin-top:21px}
+  .catalog-title {font-size:26px}
+  .group-title {font-size:18px}
+  .reading.has-toc {display:flex;flex-direction:column;align-items:stretch}
+  .reader-toc {order:0;position:static;max-height:none;overflow:visible}
+  .reader-toc details {margin:0 0 7px}
+  .reading.has-toc>section:not(#home) {order:1}
+  .export-tools {gap:2px;padding:7px 0 12px}
+  main > section:not(#home) > h2 {margin:16px 0 22px}
+}
+@media(max-width:600px) {
+  .wiki-brand {font-size:16px;gap:7px}
+  .brand-mark {width:33px;height:33px;border-radius:11px 11px 5px 11px}
+  .project-link,#export-wiki {width:43px;height:46px;min-width:0;padding:0;background:transparent}
+  .project-link .icon {width:20px;height:20px}
+  .header-action-text {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .language-switch {padding:2px}
+  .language-switch button {min-width:51px;min-height:33px;padding:0 8px;font-size:12px}
+  .hero {min-height:211px;background-position:55% center}
+  .hero::before {content:"";position:absolute;z-index:-1;top:0;bottom:0;left:0;width:40%;background:#142a1c;border-radius:0 50% 36% 0}
+  .module-grid {grid-template-columns:1fr;gap:0}
+  .catalog .module-card {min-height:58px;gap:13px}
+  .module-icon {width:37px;height:37px}
+  .module-icon img {width:29px;height:29px}
+  .module-group + .module-group {margin-top:22px}
+  .back-link,.export-tools .action {font-size:13px;padding-inline:9px;gap:5px}
+  .chart svg text {font-size:15px}
+  .flow,.grid {grid-template-columns:minmax(0,1fr)}
+  pre {padding:13px}
+  th,td {padding:9px 8px}
+}
+@media(max-width:380px) {
+  :root {--gutter:12px}
+  .header-top {gap:2px}
+  .wiki-brand {font-size:14px;gap:5px}
+  .project-link,#export-wiki {width:38px}
+  .hero {padding-left:19px;min-height:181px}
+  .hero h1 {font-size:49px}
+  .utility-list .module-card {gap:4px}
+  .utility-list .module-icon {width:25px}
+  .announcement-board {gap:7px;padding-inline:10px}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media print {
+  body {background:white;color:black}
+  header,.export-tools,.reader-toc,.controls,.article-footer {display:none!important}
+  main,.reading,.reading.has-toc {display:block;width:100%;max-width:none}
+  .hero {background:none!important;min-height:0;padding:0;color:black}
+  .hero h1 b,.hero-meta {color:black}
+  .chart,figure,.recipe {break-inside:avoid}
+}
+/* Keep the app controls in view when the address initially targets a whole page. */
+#home {scroll-margin-top:90px}
+main>section:not(#home) {scroll-margin-top:160px}
+@media(max-width:720px) {
+  html {scrollbar-gutter:auto}
+  .utility-list .module-card,.utility-list .module-card:last-child {display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:28px auto;align-content:center;row-gap:4px;padding:12px 15px;min-height:80px}
+  .utility-list .module-icon {grid-column:1;grid-row:1;justify-self:start;width:28px;height:28px}
+  .utility-list .module-info {grid-column:1/-1;grid-row:2}
+  .utility-list .module-card::after {grid-column:2;grid-row:1}
+}
+@media(max-width:600px) {
+  .hero {background-position:17% center}
+  .hero::before {display:none}
+}
+@media(max-width:600px) {
+  .project-link .icon {--glyph:var(--icon-code)}
+}
+@media(max-width:720px) { .chart svg text {font-size:11px} }
 
-.header-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.language-switch{display:inline-flex;border:1px solid #a4b6e0;border-radius:7px;padding:3px;gap:3px;white-space:nowrap}.language-switch button{font:600 14px/1.4 system-ui,sans-serif;padding:8px 12px;border:0;border-radius:4px;background:transparent;color:#e4e9f8;cursor:pointer}.language-switch button[aria-pressed="true"]{background:white;color:#2b3e75}.language-switch button:focus-visible{outline:2px solid #ffe39b;outline-offset:2px}html[lang="en"] body{line-height:1.65}html[lang="en"] .recipe{column-gap:9px}html[lang="en"] .station{max-width:100%}.i18n-fragment{display:inline}@media print{.language-switch{display:none}}
+:root{
+  --icon-code: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22m193-479%20155%20155q11%2011%2011%2028t-11%2028q-11%2011-28%2011t-28-11L108-452q-6-6-8.5-13T97-480q0-8%202.5-15t8.5-13l184-184q12-12%2028.5-12t28.5%2012q12%2012%2012%2028.5T349-635L193-479Zm574-2L612-636q-11-11-11-28t11-28q11-11%2028-11t28%2011l184%20184q6%206%208.5%2013t2.5%2015q0%208-2.5%2015t-8.5%2013L668-268q-12%2012-28%2011.5T612-269q-12-12-12-28.5t12-28.5l155-155Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-menu-book: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M260-320q47%200%2091.5%2010.5T440-278v-394q-41-24-87-36t-93-12q-36%200-71.5%207T120-692v396q35-12%2069.5-18t70.5-6Zm260%2042q44-21%2088.5-31.5T700-320q36%200%2070.5%206t69.5%2018v-396q-33-14-68.5-21t-71.5-7q-47%200-93%2012t-87%2036v394Zm-40%2097q-14%200-26.5-3.5T430-194q-39-23-82-34.5T260-240q-42%200-82.5%2011T100-198q-21%2011-40.5-1T40-234v-482q0-11%205.5-21T62-752q46-24%2096-36t102-12q58%200%20113.5%2015T480-740q51-30%20106.5-45T700-800q52%200%20102%2012t96%2036q11%205%2016.5%2015t5.5%2021v482q0%2023-19.5%2035t-40.5%201q-37-20-77.5-31T700-240q-45%200-88%2011.5T530-194q-11%206-23.5%209.5T480-181ZM280-494Zm280-115q0-9%206.5-18.5T581-640q29-10%2058-15t61-5q20%200%2039.5%202.5T778-651q9%202%2015.5%2010t6.5%2018q0%2017-11%2025t-28%204q-14-3-29.5-4.5T700-600q-26%200-51%205t-48%2013q-18%207-29.5-1T560-609Zm0%20220q0-9%206.5-18.5T581-420q29-10%2058-15t61-5q20%200%2039.5%202.5T778-431q9%202%2015.5%2010t6.5%2018q0%2017-11%2025t-28%204q-14-3-29.5-4.5T700-380q-26%200-51%204.5T601-363q-18%207-29.5-.5T560-389Zm0-110q0-9%206.5-18.5T581-530q29-10%2058-15t61-5q20%200%2039.5%202.5T778-541q9%202%2015.5%2010t6.5%2018q0%2017-11%2025t-28%204q-14-3-29.5-4.5T700-490q-26%200-51%205t-48%2013q-18%207-29.5-1T560-499Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-download: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M480-337q-8%200-15-2.5t-13-8.5L308-492q-12-12-11.5-28t11.5-28q12-12%2028.5-12.5T365-549l75%2075v-286q0-17%2011.5-28.5T480-800q17%200%2028.5%2011.5T520-760v286l75-75q12-12%2028.5-11.5T652-548q11%2012%2011.5%2028T652-492L508-348q-6%206-13%208.5t-15%202.5ZM240-160q-33%200-56.5-23.5T160-240v-80q0-17%2011.5-28.5T200-360q17%200%2028.5%2011.5T240-320v80h480v-80q0-17%2011.5-28.5T760-360q17%200%2028.5%2011.5T800-320v80q0%2033-23.5%2056.5T720-160H240Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-north-east: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M680-624%20244-188q-11%2011-28%2011t-28-11q-11-11-11-28t11-28l436-436H400q-17%200-28.5-11.5T360-720q0-17%2011.5-28.5T400-760h320q17%200%2028.5%2011.5T760-720v320q0%2017-11.5%2028.5T720-360q-17%200-28.5-11.5T680-400v-224Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-arrow-forward: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M647-440H200q-17%200-28.5-11.5T160-480q0-17%2011.5-28.5T200-520h447L451-716q-12-12-11.5-28t12.5-28q12-11%2028-11.5t28%2011.5l264%20264q6%206%208.5%2013t2.5%2015q0%208-2.5%2015t-8.5%2013L508-188q-11%2011-27.5%2011T452-188q-12-12-12-28.5t12-28.5l195-195Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-chevron-right: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M504-480%20348-636q-11-11-11-28t11-28q11-11%2028-11t28%2011l184%20184q6%206%208.5%2013t2.5%2015q0%208-2.5%2015t-8.5%2013L404-268q-11%2011-28%2011t-28-11q-11-11-11-28t11-28l156-156Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-expand-more: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M480-362q-8%200-15-2.5t-13-8.5L268-557q-11-11-11-28t11-28q11-11%2028-11t28%2011l156%20156%20156-156q11-11%2028-11t28%2011q11%2011%2011%2028t-11%2028L508-373q-6%206-13%208.5t-15%202.5Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-campaign: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M840-440h-80q-17%200-28.5-11.5T720-480q0-17%2011.5-28.5T760-520h80q17%200%2028.5%2011.5T880-480q0%2017-11.5%2028.5T840-440ZM664-288q10-14%2026-16t30%208l64%2048q14%2010%2016%2026t-8%2030q-10%2014-26%2016t-30-8l-64-48q-14-10-16-26t8-30Zm120-424-64%2048q-14%2010-30%208t-26-16q-10-14-8-30t16-26l64-48q14-10%2030-8t26%2016q10%2014%208%2030t-16%2026ZM200-360h-40q-33%200-56.5-23.5T80-440v-80q0-33%2023.5-56.5T160-600h160l139-84q20-12%2040.5%200t20.5%2035v338q0%2023-20.5%2035t-40.5%200l-139-84h-40v120q0%2017-11.5%2028.5T240-200q-17%200-28.5-11.5T200-240v-120Zm240-22v-196l-98%2058H160v80h182l98%2058Zm120%2036v-268q27%2024%2043.5%2058.5T620-480q0%2041-16.5%2075.5T560-346ZM300-480Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-group: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M40-272q0-34%2017.5-62.5T104-378q62-31%20126-46.5T360-440q66%200%20130%2015.5T616-378q29%2015%2046.5%2043.5T680-272v32q0%2033-23.5%2056.5T600-160H120q-33%200-56.5-23.5T40-240v-32Zm800%20112H738q11-18%2016.5-38.5T760-240v-40q0-44-24.5-84.5T666-434q51%206%2096%2020.5t84%2035.5q36%2020%2055%2044.5t19%2053.5v40q0%2033-23.5%2056.5T840-160ZM360-480q-66%200-113-47t-47-113q0-66%2047-113t113-47q66%200%20113%2047t47%20113q0%2066-47%20113t-113%2047Zm400-160q0%2066-47%20113t-113%2047q-11%200-28-2.5t-28-5.5q27-32%2041.5-71t14.5-81q0-42-14.5-81T544-792q14-5%2028-6.5t28-1.5q66%200%20113%2047t47%20113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56%200-111%2013.5T140-306q-9%205-14.5%2014t-5.5%2020v32Zm240-320q33%200%2056.5-23.5T440-640q0-33-23.5-56.5T360-720q-33%200-56.5%2023.5T280-640q0%2033%2023.5%2056.5T360-560Zm0%20320Zm0-400Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-arrow-back: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22m313-440%20196%20196q12%2012%2011.5%2028T508-188q-12%2011-28%2011.5T452-188L188-452q-6-6-8.5-13t-2.5-15q0-8%202.5-15t8.5-13l264-264q11-11%2027.5-11t28.5%2011q12%2012%2012%2028.5T508-715L313-520h447q17%200%2028.5%2011.5T800-480q0%2017-11.5%2028.5T760-440H313Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-upload-file: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M440-367v127q0%2017%2011.5%2028.5T480-200q17%200%2028.5-11.5T520-240v-127l36%2036q6%206%2013.5%209t15%202.5q7.5-.5%2014.5-3.5t13-9q11-12%2011.5-28T612-388L508-492q-6-6-13-8.5t-15-2.5q-8%200-15%202.5t-13%208.5L348-388q-12%2012-11.5%2028t12.5%2028q12%2011%2028%2011.5t28-11.5l35-35ZM240-80q-33%200-56.5-23.5T160-160v-640q0-33%2023.5-56.5T240-880h287q16%200%2030.5%206t25.5%2017l194%20194q11%2011%2017%2025.5t6%2030.5v447q0%2033-23.5%2056.5T720-80H240Zm280-560v-160H240v640h480v-440H560q-17%200-28.5-11.5T520-640ZM240-800v200-200%20640-640Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-auto-stories: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M480-178q-11%200-21.5-3t-19.5-8q-41-25-86-38t-93-13q-42%200-82.5%2011T100-198q-21%2011-40.5-1T40-234v-482q0-11%205.5-21T62-752q46-24%2096-36t102-12q58%200%20113.5%2015T480-740v484q51-32%20107-48t113-16q36%200%2070.5%206t69.5%2018v-480q15%205%2029.5%2010.5T898-752q11%205%2016.5%2015t5.5%2021v482q0%2023-19.5%2035t-40.5%201q-37-20-77.5-31T700-240q-48%200-93%2013t-86%2038q-9%205-19.5%208t-21.5%203Zm113-212q-10%209-21.5%203.5T560-405v-327q0-4%201.5-7.5t4.5-6.5l160-160q10-10%2022-5t12%2019v343q0%205-2%208.5t-5%206.5L593-390Zm-193%2095v-396q-33-14-68.5-21.5T260-720q-37%200-72%207t-68%2021v397q35-13%2069.5-19t70.5-6q36%200%2070.5%206t69.5%2019Zm0%200v-396%20396Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-translate: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22m603-202-34%2097q-4%2011-14%2018t-22%207q-20%200-32.5-16.5T496-133l152-402q5-11%2015-18t22-7h30q12%200%2022%207t15%2018l152%20403q8%2019-4%2035.5T868-80q-13%200-22.5-7T831-106l-34-96H603ZM362-401%20188-228q-11%2011-27.5%2011.5T132-228q-11-11-11-28t11-28l174-174q-35-35-63.5-80T190-640h84q20%2039%2040%2068t48%2058q33-33%2068.5-92.5T484-720H80q-17%200-28.5-11.5T40-760q0-17%2011.5-28.5T80-800h240v-40q0-17%2011.5-28.5T360-880q17%200%2028.5%2011.5T400-840v40h240q17%200%2028.5%2011.5T680-760q0%2017-11.5%2028.5T640-720h-76q-21%2072-63%20148t-83%20116l96%2098-30%2082-122-125Zm266%20129h144l-72-204-72%20204Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-list-alt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2224%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224%22%3E%3Cpath%20d%3D%22M320-280q17%200%2028.5-11.5T360-320q0-17-11.5-28.5T320-360q-17%200-28.5%2011.5T280-320q0%2017%2011.5%2028.5T320-280Zm0-160q17%200%2028.5-11.5T360-480q0-17-11.5-28.5T320-520q-17%200-28.5%2011.5T280-480q0%2017%2011.5%2028.5T320-440Zm0-160q17%200%2028.5-11.5T360-640q0-17-11.5-28.5T320-680q-17%200-28.5%2011.5T280-640q0%2017%2011.5%2028.5T320-600Zm160%20320h160q17%200%2028.5-11.5T680-320q0-17-11.5-28.5T640-360H480q-17%200-28.5%2011.5T440-320q0%2017%2011.5%2028.5T480-280Zm0-160h160q17%200%2028.5-11.5T680-480q0-17-11.5-28.5T640-520H480q-17%200-28.5%2011.5T440-480q0%2017%2011.5%2028.5T480-440Zm0-160h160q17%200%2028.5-11.5T680-640q0-17-11.5-28.5T640-680H480q-17%200-28.5%2011.5T440-640q0%2017%2011.5%2028.5T480-600ZM200-120q-33%200-56.5-23.5T120-200v-560q0-33%2023.5-56.5T200-840h560q33%200%2056.5%2023.5T840-760v560q0%2033-23.5%2056.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z%22%2F%3E%3C%2Fsvg%3E");
+}
 
-/* Wiki navigation and desktop */
-[hidden]{display:none!important}header{padding:24px 22px 25px}header h1{font-size:clamp(30px,4.5vw,47px);margin:8px 0}
-header .wrap{max-width:1100px}header p{margin:6px 0;line-height:1.55}header p:nth-of-type(2){font-size:14px}
-header .actions{margin-top:14px;font-size:13px}.actions a{padding:6px 12px}
-.nav{padding-top:10px;padding-bottom:10px;gap:24px}.nav a[aria-current="page"]{color:var(--blue);border-bottom:2px solid var(--blue)}
-main{max-width:1140px}.home-page{padding:clamp(18px,3vw,34px)}
-.module-group{margin-top:26px}.module-group h3{font-size:18px;margin:0 0 10px;padding-bottom:7px;border-bottom:1px solid var(--line)}
-.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.module-card{display:flex;align-items:center;gap:12px;min-height:100px;border:1px solid var(--line);border-radius:9px;padding:13px;background:var(--paper);text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s,transform .15s}
-.module-card:hover,.module-card:focus-visible{border-color:var(--blue);background:var(--soft);transform:translateY(-1px)}
-.module-icon{flex:0 0 48px;height:48px;position:relative;display:grid;place-items:center;border-radius:8px;background:var(--soft);color:var(--blue);font-size:25px;font-weight:750;line-height:1}
-.module-icon:has(img)>span{font-size:10px}.module-icon img{position:absolute;inset:5px;width:38px;height:38px;object-fit:contain;image-rendering:pixelated;background:var(--soft)}
-.module-info{min-width:0;flex:1;overflow-wrap:anywhere}.module-info strong{font-size:16px;line-height:1.4}
-.wiki-search{display:flex;align-items:center;gap:12px}.wiki-search input{width:min(100%,420px);font:inherit;padding:9px 13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:7px}
-.breadcrumbs{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:22px;font-size:13px;color:var(--muted)}
-.article-toc{border:1px solid var(--line);background:var(--soft);padding:13px 16px;border-radius:8px;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px}.article-toc strong{flex-basis:100%}
-.article-footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:32px;border-top:1px solid var(--line);padding-top:15px;font-size:14px}
-.hud-preview{background:#262f40;border-radius:9px;padding:15px;color:#fff;max-width:450px}.hud-preview-row{display:flex;align-items:center;gap:15px;margin:9px 0}.hud-preview-row>span{min-width:60px;font-size:13px}.pixel-group{display:flex;gap:3px;flex-wrap:wrap}.pixel-group svg{width:22px;height:22px;image-rendering:pixelated}
-.layout-demo{display:grid;grid-template-columns:1fr 1fr;gap:15px}.phone-demo{height:90px;border:2px solid var(--chart);border-radius:12px;background:var(--soft);position:relative;overflow:hidden}.phone-demo i{display:block;width:15%;height:70%;position:absolute;top:15%;background:#667faf;border-radius:4px}.left-panel{left:7%}.right-panel{right:7%}.phone-demo .drifting{left:18%;box-shadow:-12px 0 0 #667faf44}.phone-demo>span{position:absolute;left:4%;top:27%;color:var(--muted)}
-@media(max-width:820px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){header{padding:16px 14px}header h1{font-size:31px}header .actions{margin-top:10px}.module-card{min-height:100px;padding:10px;gap:8px;align-items:flex-start}.module-grid{gap:8px}.module-icon{flex-basis:34px;height:34px;font-size:20px}.module-icon img{width:26px;height:26px;inset:4px}.module-info strong{font-size:14px}.home-page{padding:16px 12px}.wiki-search{display:block}.layout-demo{gap:8px}.hud-preview-row{gap:8px}.pixel-group svg{width:19px;height:19px}}
-@media(max-width:330px){.module-grid{grid-template-columns:1fr}}
-@media print{.article-footer,.wiki-search{display:none!important}}
-
-/* Compact two-column wiki home */
-html{scroll-padding-top:12px}
-header{padding:12px 20px}header .header-top{gap:10px;justify-content:flex-start;flex-wrap:wrap}
-.wiki-brand{color:white;text-decoration:none;letter-spacing:.08em;font-size:15px;white-space:nowrap;margin-right:auto}
-.project-link{color:white;font-weight:600;font-size:13px;white-space:nowrap;text-decoration:none;border-bottom:1px solid #a4b6e0}
-.language-switch{padding:2px}.language-switch button{padding:6px 9px;font-size:12px}
-main{padding-top:12px}.home-page{margin:0;padding:0;border:0;border-radius:0;background:transparent}
-.home-page .module-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.home-page .module-card{min-height:64px;align-items:center;padding:9px 13px;gap:10px}
-.home-page .module-info strong{overflow-wrap:anywhere}
-footer{padding:18px 12px 24px}.release-link{white-space:normal}
-@media(max-width:520px){header{padding:10px 12px}.header-top{column-gap:9px}.wiki-brand{font-size:13px}.project-link{font-size:12px}.language-switch button{padding:5px 7px;font-size:11px}main{padding:10px 10px 24px}.home-page .module-grid{gap:8px}.home-page .module-card{min-height:52px;padding:8px;gap:7px}.home-page .module-icon{flex-basis:30px;height:30px;font-size:18px}.home-page .module-icon img{inset:3px;width:24px;height:24px}.home-page .module-info strong{font-size:14px}}
-@media(max-width:350px){.home-page .module-card{padding:8px 6px;gap:5px}.home-page .module-icon{flex-basis:24px;height:24px;font-size:15px}.home-page .module-icon img{width:20px;height:20px;inset:2px}.home-page .module-info strong{font-size:13px}}
-
-/* Stable language control: independent of translated labels. */
-header .header-top{display:grid;grid-template-columns:172px minmax(0,1fr) auto;grid-template-areas:"language brand project";align-items:center;gap:12px;min-height:40px}
-header .language-switch{grid-area:language;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:172px;min-width:0;gap:3px;justify-self:start;box-sizing:border-box}
-header .language-switch button{width:100%;min-width:0;height:32px;padding:0 3px;font-size:13px;line-height:1.2;white-space:nowrap;text-align:center}
-header .wiki-brand{grid-area:brand;margin:0;justify-self:start;letter-spacing:.04em;white-space:normal;line-height:1.25}
-header .project-link{grid-area:project;justify-self:end;white-space:normal;text-align:right;line-height:1.25}
-@media(max-width:560px){header{padding:10px 12px}header .header-top{grid-template-columns:152px minmax(0,1fr);grid-template-rows:18px 18px;grid-template-areas:"language brand" "language project";gap:2px 12px;min-height:38px}header .language-switch{width:152px}header .language-switch button{height:30px;font-size:12px}header .wiki-brand,header .project-link{justify-self:end;text-align:right;white-space:normal;font-size:12px}}
-@media(max-width:300px){header .header-top{grid-template-columns:132px minmax(0,1fr);gap:2px 7px}header .language-switch{width:132px}header .language-switch button{font-size:11px}header .wiki-brand,header .project-link{font-size:11px}}
-
-/* 首页原版物品像素图标：无底板、统一图标占位、加载失败显示符号。 */
-.home-page .module-icon{flex:0 0 44px;height:44px;background:transparent;border-radius:0;font-size:25px;overflow:hidden}
-.home-page .module-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;background:transparent}
-.home-page .module-icon .module-fallback{display:none!important}
-.home-page .module-icon .module-fallback[hidden]{display:none!important}
-@media(max-width:600px){.home-page .module-icon{flex-basis:34px;height:34px;font-size:20px}}
-@media(max-width:360px){.home-page .module-icon{flex-basis:26px;height:26px;font-size:16px}}
-
-/* Show the screenshots for the selected guide language. */
-html[lang="zh-CN"] .menu-shot[lang="en"],html[lang="en"] .menu-shot[lang="zh-CN"]{display:none}
-
-.export-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;margin:0 0 10px}
-.export-tools button{color:var(--blue);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
-.export-tools button:hover,.export-tools button:focus-visible{border-color:var(--blue);background:var(--soft)}
-#export-status:not(:empty){flex-basis:100%;font-size:13px;color:var(--muted);text-align:right}
-@media print{.export-tools{display:none!important}}
-
-.module-icon img[hidden]{display:none}
-
-.item-tooltip{padding:15px 0;border-top:1px solid var(--line)}
-.item-tooltip:first-of-type{border-top:0;padding-top:0}
-.item-tooltip .item-name{display:flex;align-items:center;gap:8px;margin:0 0 8px}
-.item-tooltip .item-name .sprite{flex:none}
-.item-tooltip p{margin:3px 0;line-height:1.55}
-.item-tooltip .item-vanilla > a{color:var(--muted);font-size:.86em;margin-right:4px}
-.item-tooltip .item-mod-label{display:block;font-size:15px;font-weight:700;color:var(--accent);margin:9px 0 1px}
-.item-tooltip .item-recipe-label{margin:10px 0 0;font-size:15px}
-.item-tooltip .recipe{margin-top:6px}
-
-.home-page .module-group{margin:0 0 18px}
-.home-page .module-group h2{font-size:clamp(15px,2.5vw,19px);letter-spacing:normal;margin:0 0 9px}
-.home-page .wiki-reference-card .module-card{grid-column:1/-1}
-
-#crafting .craft-comparison{min-width:0;table-layout:fixed}
-#crafting .craft-comparison th,#crafting .craft-comparison td{padding:8px}
-
-
-
-.comparison-line b{color:var(--ink)}
-
-/* Full-Wiki export belongs to the home header only. */
-header .header-top.home-export-visible{grid-template-columns:172px auto minmax(0,1fr) auto;grid-template-areas:"language export brand project"}
-header #export-wiki{grid-area:export;justify-self:start;box-sizing:border-box;min-width:0;max-width:100%;min-height:36px;padding:5px 10px;border:1px solid #a4b6e0;border-radius:7px;background:transparent;color:#fff;font:600 13px/1.25 system-ui,sans-serif;cursor:pointer;text-align:center}
-header #export-wiki:hover,header #export-wiki:focus-visible{background:#fff;color:#2b3e75}
-@media(max-width:560px){header .header-top.home-export-visible{grid-template-columns:152px minmax(0,1fr) auto;grid-template-rows:minmax(18px,auto) minmax(18px,auto);grid-template-areas:"language export brand" "language export project";gap:2px 8px}header #export-wiki{min-height:34px;padding:4px 6px;font-size:12px;justify-self:start}header .header-top.home-export-visible .project-link{max-width:110px}}
-@media(max-width:350px){header .header-top.home-export-visible{grid-template-columns:132px minmax(0,1fr) auto;gap:2px 5px}header .home-export-visible .language-switch{width:132px}header .home-export-visible .language-switch button{font-size:11px}header #export-wiki{font-size:11px;padding:4px}header .home-export-visible .project-link{max-width:85px}}
-@media print{header #export-wiki{display:none!important}}
-
-#mining figure video{display:block;width:100%;height:auto;border-radius:8px;background:#111}
-
-
-/* Plain-text announcement board */
-.announcement-board{margin:0 0 20px;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
-.announcement-board h2{font-size:clamp(16px,2.5vw,20px);letter-spacing:normal;margin:0 0 6px}
-.announcement-board details{margin:0;border-top:1px solid var(--line);padding:10px 0}
-.announcement-board summary{overflow-wrap:anywhere;color:var(--ink);line-height:1.5}
-.announcement-board .announcement-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0 0;color:var(--ink);font:inherit;font-size:14px}
-.announcement-board .announcement-status{margin:0;font-size:13px;color:var(--muted)}
-</style></head><body><header><div class="wrap"><div class="header-top"><div aria-label="Language / 语言" class="language-switch" role="group"><button aria-pressed="true" id="lang-zh" lang="zh-CN" type="button">简体中文</button><button aria-pressed="false" id="lang-en" lang="en" type="button">English</button></div><button type="button" id="export-wiki" hidden="">导出完整 Wiki</button><a class="eyebrow wiki-brand" data-en="Mod Wiki" href="#home">模组 Wiki</a><a class="project-link" data-en="Project repository" href="https://github.com/lei1737524550/terraria-vanilla-plus">项目主页</a></div></div></header><main><noscript><p class="note">JavaScript 已关闭：所有条目将在同一页显示，双语切换与交互图表需要 JavaScript。 JavaScript is disabled; articles remain visible, but language switching and interactive charts require it.</p></noscript><div class="export-tools">
-<button type="button" id="export-html">导出完整 Wiki</button>
-<button type="button" id="replace-page" hidden="">替换本页</button>
+</style></head><body><header><div class="wrap header-top">
+<a class="wiki-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span class="icon" aria-hidden="true"></span></span><span class="" data-en="Mod Wiki">模组 Wiki</span></a>
+<a class="project-link" href="https://github.com/lei1737524550/terraria-vanilla-plus" aria-label="项目主页" data-en-aria-label="Project repository"><span class="header-action-text" data-en="Project repository">项目主页</span><span class="icon" aria-hidden="true"></span></a>
+<button type="button" class="action with-icon" id="export-wiki" aria-label="导出完整 Wiki" data-en-aria-label="Export full Wiki" hidden><span class="header-action-text" data-en="Export full Wiki">导出完整 Wiki</span></button>
+<div class="language-switch" role="group" aria-label="语言" data-en-aria-label="Language"><button id="lang-zh" lang="zh-CN" type="button" aria-pressed="true">简体中文</button><button id="lang-en" lang="en" type="button" aria-pressed="false">English</button></div>
+</div></header><main><noscript><p class="note">JavaScript 已关闭：所有条目将在同一页显示，双语切换与交互图表需要 JavaScript。 JavaScript is disabled; articles remain visible, but language switching and interactive charts require it.</p></noscript><div class="export-tools"><a class="back-link with-icon" href="#home"><span class="" data-en="Wiki home">返回首页</span></a>
+<button type="button" class="action with-icon" id="export-html">导出完整 Wiki</button>
+<button type="button" class="action with-icon" id="replace-page" hidden=""><span class="" data-en="Replace this page">替换本页</span></button>
 <input id="replacement-file" type="file" accept=".html,.htm,text/html" hidden="">
 <span id="export-status" role="status"></span>
-</div><section class="home-page" id="home"><div class="announcement-board" aria-labelledby="announcement-heading"><h2 id="announcement-heading" data-en="Announcements">公告栏</h2><div id="announcement-list"></div><p id="announcement-status" class="announcement-status" role="status" aria-live="polite">正在读取公告…</p></div><div class="module-group"><h2 data-en="Vanilla Quality of Life (Multiplayer)">原版优化（联机可用）</h2><div class="module-grid"><a class="module-card" href="#minecart"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/minecart.png|https://terraria.wiki.gg/wiki/Special:FilePath/Minecart.png|https://terraria.wiki.gg/images/Minecart.png" decoding="async" hidden="" src="assets/items/2343.png"/></span><span class="module-info"><strong data-en="Minecart Protection">矿车防误触</strong></span></a><a class="module-card" href="#zoom"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/zoom.png|https://terraria.wiki.gg/wiki/Special:FilePath/Binoculars.png|https://terraria.wiki.gg/images/Binoculars.png" decoding="async" hidden="" src="assets/items/1299.png"/></span><span class="module-info"><strong data-en="Zoom Range">扩大缩放范围</strong></span></a><a class="module-card" href="#quick-buff"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/quick-buff.png|https://terraria.wiki.gg/wiki/Special:FilePath/Archery_Potion.png|https://terraria.wiki.gg/images/Archery_Potion.png" decoding="async" hidden="" src="assets/items/303.png"/></span><span class="module-info"><strong data-en="Better Quick Buff">更好的快速喝药</strong></span></a><a class="module-card" href="#crafting"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/crafting.png|https://terraria.wiki.gg/wiki/Special:FilePath/Iron_Anvil.png|https://terraria.wiki.gg/images/Iron_Anvil.png" decoding="async" hidden="" src="assets/items/35.png"/></span><span class="module-info"><strong data-en="Better Crafting Speed">更好的合成速度</strong></span></a></div></div><div class="module-group"><h2 data-en="Interface (Multiplayer)">界面（联机可用）</h2><div class="module-grid"><a class="module-card" href="#symmetric-ui"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/symmetric-ui.png|https://terraria.wiki.gg/wiki/Special:FilePath/Cell_Phone.png|https://terraria.wiki.gg/images/Cell_Phone.png" decoding="async" hidden="" src="assets/items/3124.png"/></span><span class="module-info"><strong data-en="Remove Safe Area">移除安全区</strong></span></a><a class="module-card" href="#mc-style"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/mc-style.png|https://terraria.wiki.gg/wiki/Special:FilePath/Life_Crystal.png|https://terraria.wiki.gg/images/Life_Crystal.png" decoding="async" hidden="" src="assets/items/29.png"/></span><span class="module-info"><strong data-en="MC Hearts &amp; Mana">MC红心魔力</strong></span></a></div></div><div class="module-group"><h2 data-en="Vanilla Enhancements">原版增强</h2><div class="module-grid"><a class="module-card" href="#merchant-arrival"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Peddler%27s_Hat.png|https://terraria.wiki.gg/images/Peddler%27s_Hat.png" decoding="async" hidden="" src="assets/items/2222.png"/></span><span class="module-info"><strong data-en="Traveling Merchant Guarantee">旅商到来保底</strong></span></a><a class="module-card" href="#mining"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/mining.png|https://terraria.wiki.gg/wiki/Special:FilePath/Ancient_Chisel.png|https://terraria.wiki.gg/images/Ancient_Chisel.png" decoding="async" hidden="" src="assets/items/4056.png"/></span><span class="module-info"><strong data-en="Mining Enhancement">挖掘增强</strong></span></a><a class="module-card" href="#building"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/building.png|https://terraria.wiki.gg/wiki/Special:FilePath/Brick_Layer.png|https://terraria.wiki.gg/images/Brick_Layer.png" decoding="async" hidden="" src="assets/items/2214.png"/></span><span class="module-info"><strong data-en="Block Placement">物块放置增强</strong></span></a><a class="module-card" href="#wall-placement"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Portable_Cement_Mixer.png|https://terraria.wiki.gg/images/Portable_Cement_Mixer.png" decoding="async" hidden="" src="assets/items/2217.png"/></span><span class="module-info"><strong data-en="Wall Placement">墙壁放置增强</strong></span></a><a class="module-card" href="#peddler-satchel"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Peddler%27s_Satchel.png|https://terraria.wiki.gg/images/Peddler%27s_Satchel.png" decoding="async" hidden="" src="assets/items/5343.png"/></span><span class="module-info"><strong data-en="Peddler’s Satchel">商贩背包</strong></span></a><a class="module-card" href="#fishing"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Angler_Hat.png|https://terraria.wiki.gg/images/Angler_Hat.png" decoding="async" hidden="" src="assets/items/2367.png"/></span><span class="module-info"><strong data-en="Fast Bites">快速上钩</strong></span></a><a class="module-card" href="#quest-refresh"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Fishing_Bobber.png|https://terraria.wiki.gg/images/Fishing_Bobber.png" decoding="async" hidden="" src="assets/items/5139.png"/></span><span class="module-info"><strong data-en="Angler Quest Refresh">渔夫任务刷新</strong></span></a><a class="module-card" href="#storm-globe"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Gravity_Globe.png|https://terraria.wiki.gg/images/Gravity_Globe.png" decoding="async" hidden="" src="assets/items/1131.png"/></span><span class="module-info"><strong data-en="Storm Gravity Globe">风暴重力球</strong></span></a></div></div><div class="module-grid wiki-reference-card"><a class="module-card" href="#recipes"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/recipes.png|https://terraria.wiki.gg/wiki/Special:FilePath/Book.png|https://terraria.wiki.gg/images/Book.png" decoding="async" hidden="" src="assets/items/149.png"/></span><span class="module-info"><strong data-en="Mod Recipes">MOD 配方总表</strong></span></a><a class="module-card" href="terra_gift_simulator/index.html" id="gift-simulator-link"><span aria-hidden="true" class="module-icon gift-entry-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Blue_Present.png|https://terraria.wiki.gg/images/Blue_Present.png" decoding="async" hidden="" src="assets/items/599.png"/></span><span class="module-info"><strong data-en="Terra Gift Simulator">泰拉礼盒模拟器</strong></span></a></div></section>
+</div><section class="home-page" id="home"><div class="hero"><h1 aria-label="Terraria Vanilla+"><span>Terraria</span><span>Vanilla<b>+</b></span></h1>
+<div class="hero-meta"><span class="" data-en="3 categories">3 个分类</span><i aria-hidden="true"></i><span class="" data-en="14 features">14 项功能</span></div></div>
+<div class="catalog"><h2 class="catalog-title"><span class="" data-en="Mod directory">模组目录</span></h2><div class="module-group"><h3 class="group-title"><span class="" data-en="Vanilla Quality of Life">原版优化</span><span class="multiplayer"><span class="icon" aria-hidden="true"></span><span class="" data-en="Multiplayer">联机可用</span></span></h3><div class="module-grid"><a class="module-card" href="#minecart"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/minecart.png|https://terraria.wiki.gg/wiki/Special:FilePath/Minecart.png|https://terraria.wiki.gg/images/Minecart.png" decoding="async" hidden="" src="assets/items/2343.png"></span><span class="module-info"><strong data-en="Minecart Protection">矿车防误触</strong></span></a><a class="module-card" href="#zoom"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/zoom.png|https://terraria.wiki.gg/wiki/Special:FilePath/Binoculars.png|https://terraria.wiki.gg/images/Binoculars.png" decoding="async" hidden="" src="assets/items/1299.png"></span><span class="module-info"><strong data-en="Zoom Range">扩大缩放范围</strong></span></a><a class="module-card" href="#quick-buff"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/quick-buff.png|https://terraria.wiki.gg/wiki/Special:FilePath/Archery_Potion.png|https://terraria.wiki.gg/images/Archery_Potion.png" decoding="async" hidden="" src="assets/items/303.png"></span><span class="module-info"><strong data-en="Better Quick Buff">更好的快速喝药</strong></span></a><a class="module-card" href="#crafting"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/crafting.png|https://terraria.wiki.gg/wiki/Special:FilePath/Iron_Anvil.png|https://terraria.wiki.gg/images/Iron_Anvil.png" decoding="async" hidden="" src="assets/items/35.png"></span><span class="module-info"><strong data-en="Better Crafting Speed">更好的合成速度</strong></span></a></div></div>
+<div class="module-group"><h3 class="group-title"><span class="" data-en="Interface">界面</span><span class="multiplayer"><span class="icon" aria-hidden="true"></span><span class="" data-en="Multiplayer">联机可用</span></span></h3><div class="module-grid"><a class="module-card" href="#symmetric-ui"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/symmetric-ui.png|https://terraria.wiki.gg/wiki/Special:FilePath/Cell_Phone.png|https://terraria.wiki.gg/images/Cell_Phone.png" decoding="async" hidden="" src="assets/items/3124.png"></span><span class="module-info"><strong data-en="Remove Safe Area">移除安全区</strong></span></a><a class="module-card" href="#mc-style"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/mc-style.png|https://terraria.wiki.gg/wiki/Special:FilePath/Life_Crystal.png|https://terraria.wiki.gg/images/Life_Crystal.png" decoding="async" hidden="" src="assets/items/29.png"></span><span class="module-info"><strong data-en="MC Hearts &amp; Mana">MC红心魔力</strong></span></a></div></div>
+<div class="module-group"><h3 class="group-title"><span class="" data-en="Vanilla Enhancements">原版增强</span></h3><div class="module-grid"><a class="module-card" href="#merchant-arrival"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Peddler%27s_Hat.png|https://terraria.wiki.gg/images/Peddler%27s_Hat.png" decoding="async" hidden="" src="assets/items/2222.png"></span><span class="module-info"><strong data-en="Traveling Merchant Guarantee">旅商到来保底</strong></span></a><a class="module-card" href="#mining"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/mining.png|https://terraria.wiki.gg/wiki/Special:FilePath/Ancient_Chisel.png|https://terraria.wiki.gg/images/Ancient_Chisel.png" decoding="async" hidden="" src="assets/items/4056.png"></span><span class="module-info"><strong data-en="Mining Enhancement">挖掘增强</strong></span></a><a class="module-card" href="#building"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/building.png|https://terraria.wiki.gg/wiki/Special:FilePath/Brick_Layer.png|https://terraria.wiki.gg/images/Brick_Layer.png" decoding="async" hidden="" src="assets/items/2214.png"></span><span class="module-info"><strong data-en="Block Placement">物块放置增强</strong></span></a><a class="module-card" href="#wall-placement"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Portable_Cement_Mixer.png|https://terraria.wiki.gg/images/Portable_Cement_Mixer.png" decoding="async" hidden="" src="assets/items/2217.png"></span><span class="module-info"><strong data-en="Wall Placement">墙壁放置增强</strong></span></a><a class="module-card" href="#peddler-satchel"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Peddler%27s_Satchel.png|https://terraria.wiki.gg/images/Peddler%27s_Satchel.png" decoding="async" hidden="" src="assets/items/5343.png"></span><span class="module-info"><strong data-en="Peddler’s Satchel">商贩背包</strong></span></a><a class="module-card" href="#fishing"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Angler_Hat.png|https://terraria.wiki.gg/images/Angler_Hat.png" decoding="async" hidden="" src="assets/items/2367.png"></span><span class="module-info"><strong data-en="Fast Bites">快速上钩</strong></span></a><a class="module-card" href="#quest-refresh"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Fishing_Bobber.png|https://terraria.wiki.gg/images/Fishing_Bobber.png" decoding="async" hidden="" src="assets/items/5139.png"></span><span class="module-info"><strong data-en="Angler Quest Refresh">渔夫任务刷新</strong></span></a><a class="module-card" href="#storm-globe"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Gravity_Globe.png|https://terraria.wiki.gg/images/Gravity_Globe.png" decoding="async" hidden="" src="assets/items/1131.png"></span><span class="module-info"><strong data-en="Storm Gravity Globe">风暴重力球</strong></span></a></div></div>
+</div>
+<div class="home-rail"><div><h2 class="rail-title"><span class="" data-en="References &amp; tools">资料与工具</span></h2><div class="utility-list wiki-reference-card"><a class="module-card" href="#recipes"><span aria-hidden="true" class="module-icon"><img alt="" data-home-icon="" data-icon-fallbacks="assets/items/recipes.png|https://terraria.wiki.gg/wiki/Special:FilePath/Book.png|https://terraria.wiki.gg/images/Book.png" decoding="async" hidden="" src="assets/items/149.png"></span><span class="module-info"><strong data-en="Mod Recipes">MOD 配方总表</strong></span></a><a class="module-card" href="terra_gift_simulator/index.html" id="gift-simulator-link"><span aria-hidden="true" class="module-icon gift-entry-icon"><img alt="" data-home-icon="" data-icon-fallbacks="https://terraria.wiki.gg/wiki/Special:FilePath/Blue_Present.png|https://terraria.wiki.gg/images/Blue_Present.png" decoding="async" hidden="" src="assets/items/599.png"></span><span class="module-info"><strong data-en="Terra Gift Simulator">泰拉礼盒模拟器</strong></span></a></div></div><div class="announcement-board" aria-labelledby="announcement-heading"><h2 id="announcement-heading"><span class="icon" aria-hidden="true"></span><span class="" data-en="Announcements">公告栏</span></h2><div id="announcement-list"></div><p id="announcement-status" class="announcement-status" role="status" aria-live="polite">正在读取公告…</p></div></div></section>
 <section id="minecart"><h2 data-en="MP: Minecart Protection">联机可用：矿车防误触</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Tapping a nearby track launches an iron grappling hook and automatically mounts the minecart upon reaching the track. The Mount button also works.">点击附近的铁轨时，角色会伸出铁制钩爪钩住铁轨，并在抵达铁轨后自动上矿车。也可通过坐骑按钮上矿车。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Disables tap-to-mount on tracks to prevent accidental boarding. The vanilla Mount button still works.">移除点击铁轨自动上矿车的交互，保留原版通过坐骑按钮上矿车的方式，避免误触。</span></p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="zoom"><h2 data-en="MP: Extended Zoom Range">联机可用：扩大缩放范围</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="0.60×–2.00×. The zoom level is not saved and resets to 2.00× each time you re-enter the world.">0.60～2.00 倍。不保存缩放设置，每次重新进入世界时均会重置为 2.00 倍。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="0.50×–2.00×. Saves the last zoom level and restores it when you re-enter the world.">0.50～2.00 倍。自动记录上次的缩放倍率，重新进入世界时恢复。</span></p><p data-en="Zooming out expands the view in both directions, reducing the mobile–PC visibility gap and finger obstruction during three- or four-finger play.">缩小后，横向和纵向都能看到更多场景，弥补手机端相较端游的视野差距，并减轻三指、四指操作时的遮挡。</p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="quick-buff"><h2 data-en="MP: Better Quick Buff">联机可用：更好的快速喝药</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Quick Buff uses eligible buff potions from the inventory or open Void Bag, including unfavorited potions.">快速喝药会使用背包或已打开的虚空袋中符合条件的增益药水，未收藏的也会用。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Uses only favorited buff potions from those sources. The button is grayed out when none are available.">只使用其中已收藏的增益药水。没有可用的收藏药水时，按钮变灰。</span></p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section><section id="crafting"><h2 data-en="MP: Better Crafting Speed">联机可用：更好的合成速度</h2><p class="comparison-line"><b data-en="Vanilla: ">原版：</b><span data-en="Tapping the Craft button executes the recipe once. Holding it speeds up repeated crafting, but each trigger still executes the recipe only once.">点击合成键执行一次合成，长按时会逐渐加快合成频率，但每次触发仍只执行一次合成。</span></p><p class="comparison-line"><b data-en="With the mod: ">该模组：</b><span data-en="Keeps vanilla’s hold-to-accelerate behavior and gradually increases the number of recipe executions per trigger while the button is held, up to 256. If materials or storage space are insufficient, the batch size is repeatedly halved until it fits. As you continue holding, the remaining materials are handled the same way. Crafting stops when even one execution is impossible. Releasing the button resets the acceleration.">沿用原版的长按合成加速机制，并在加速过程中逐步提高单次触发的合成次数，最多 256 次。材料或存放空间不足时，自动将本次合成数量逐次减半，直至满足合成条件；继续长按即可按相同规则处理剩余材料，直到无法再合成。松开合成键后恢复初始状态。</span></p><details><summary data-en="View crafting speed comparison and calculations">查看合成速度对比与计算</summary><h3 data-en="Crafts per trigger">单次触发的合成次数上限</h3><div class="formula">B(t) = 2<sup>k(t)</sup><br><span class="small">k(t) = 0 (t &lt; 2); min(8, ⌊(t−2)/0.5⌋+1) (t ≥ 2)</span></div><div class="tablewrap"><table class="craft-comparison"><thead><tr><th data-en="Hold time">长按时间</th><th scope="col"><a href="https://terraria.wiki.gg/wiki/Game_controls#Crafting_Tab" data-en="Vanilla">原版</a></th><th data-en="Mod">模组</th></tr></thead><tbody><tr><td>0–&lt;2 s</td><td>1</td><td>1</td></tr><tr><td>2 s</td><td>1</td><td>2</td></tr><tr><td>2.5 s</td><td>1</td><td>4</td></tr><tr><td>3 s</td><td>1</td><td>8</td></tr><tr><td>3.5 s</td><td>1</td><td>16</td></tr><tr><td>4 s</td><td>1</td><td>32</td></tr><tr><td>4.5 s</td><td>1</td><td>64</td></tr><tr><td>5 s</td><td>1</td><td>128</td></tr><tr><td>≥ 5.5 s</td><td>1</td><td>256</td></tr></tbody></table></div><div class="chart"><h4 data-en="Batch limit over hold time">长按时间与批量上限</h4><svg aria-label="Batch limit chart" id="craftChart" role="img" viewBox="0 0 640 320"></svg><div class="legend"><span data-en="Batch limit" style="--c:#229b70">批量上限</span><span data-en="Vanilla" style="--c:#8693a7">原版</span></div><div class="controls"><label><span data-en="Hold time">持续长按时间</span><output id="craftTimeOut"></output><input id="craftTime" max="8" min="0" step="0.5" type="range" value="5.5"></label></div><div class="stats" id="craftStats"></div><p class="small" data-en="Counts are recipe executions. A single craft can yield multiple items.">合成次数按配方执行计，每次合成可产出多件。</p></div><h3 data-en="Handling remaining materials">剩余材料处理示例</h3><p data-en="For example, if the current batch limit is 256 but the remaining materials allow only 13 recipe executions and storage is sufficient, consecutive triggers craft 8, then 4, then 1.">例如，当前单次上限为 256 次，剩余材料仅够合成 13 次且存放空间充足时，后续触发将依次合成 8、4、1 次。</p></details><details><summary data-en="View crafting logic">查看合成逻辑</summary><pre><code>def craft_batch(hold_time, n=8, delay=2, interval=0.5):
     level = 0 if hold_time &lt; delay else min(
         n, int((hold_time - delay) / interval) + 1)
@@ -471,33 +705,8 @@ Before actual mining:
 <section id="quest-refresh"><h2 data-en="Angler Quest Refresh">渔夫任务刷新</h2><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-1"><span aria-hidden="true" class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"/><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Fishing_Bobbers">原版</a> <span data-en="Grants +10 Fishing Power and changes the bobber’s appearance.">渔力 +10，改变鱼漂外观。</span></p><strong class="item-mod-label" data-en="[MOD] Angler Quest Refresh">[MOD] 渔夫任务刷新</strong><p class="item-effect" data-en="With a Fishing Bobber or one of its upgrades equipped, you can refresh the next Angler quest after turning in the current one, without waiting for the next day.">装备钓鱼浮标或其上位浮标时，提交当前渔夫任务后即可刷新下一项任务，不必等到第二天。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="3191"><img alt="" loading="lazy" src="assets/items/3191.png"/><span>#3191</span></span><span data-en="Enchanted Nightcrawler ×5">附魔夜行者 ×5</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="2309"><img alt="" loading="lazy" src="assets/items/2309.png"/><span>#2309</span></span><span data-en="Specular Fish ×5">镜面鱼 ×5</span></span><span class="station">→ <span class="sprite" data-id="345"><img alt="" loading="lazy" src="assets/items/345.png"/><span>#345</span></span><span class="i18n-fragment" data-en=" Cooking Pot →"> 烹饪锅 →</span></span><span class="item"><span class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"/><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></span></div></div><h3 data-en="Related fishing information (previous Wiki)">相关钓鱼信息（旧版 Wiki）</h3><p class="small" data-en="The following information is retained from the previous Wiki; its new module assignment is not confirmed.">以下是旧版钓鱼增强的附加说明；新版本归属尚未确认。</p><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-3"><span aria-hidden="true" class="sprite" data-id="3120"><img alt="" loading="lazy" src="assets/items/3120.png"/><span>#3120</span></span><span data-en="Fisherman’s Pocket Guide and upgrades">渔民袖珍宝典及上位信息饰品</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Fisherman%27s_Pocket_Guide">原版</a> <span data-en="Displays current Fishing Power.">显示当前渔力。</span></p><strong class="item-mod-label" data-en="[MOD] Fishing Enhancement">[MOD] 钓鱼增强</strong><p class="item-effect" data-en="Also displays the pond’s effective tile count and the current quest fish. Works from your inventory.">额外显示有效水体格数和当前任务鱼。放在背包即可生效。</p></div><details><summary data-en="Fishing info example">钓鱼信息栏示例</summary><div class="grid"><div><p class="small" data-en="Fishing · Example">正在钓鱼 · 示意</p><div class="hud"><span class="i18n-fragment" data-en="Fishing power: 125 (−20%) ">渔力：125（-20%）</span><br/><span class="i18n-fragment" data-en="Effective liquid: 240 tiles">有效水体：240 格</span><br/><span class="i18n-fragment" data-en=" Quest fish: Batfish (Underground, Cavern)">任务鱼：蝙蝠鱼（地下、洞穴）</span></div></div><div><p class="small" data-en="No cast · Example">未抛竿 · 示意</p><div class="hud"><span class="i18n-fragment" data-en="Fishing power: 125 ">渔力：125</span><br/><span class="i18n-fragment" data-en="Effective liquid: —">有效水体：—</span><br/><span class="i18n-fragment" data-en=" Quest fish: Batfish (Underground, Cavern)">任务鱼：蝙蝠鱼（地下、洞穴）</span></div></div></div></details><div class="article-footer"><a data-en="← Back to Wiki home" href="#home">← 返回 Wiki 首页</a><a data-en="Mod recipe index →" href="#recipes">查看MOD 配方总表 →</a></div></section>
 <section id="storm-globe"><h2 data-en="Storm Gravity Globe">风暴重力球</h2><div class="item-tooltip"><h3 class="item-name" id="fishing-topic-4"><span aria-hidden="true" class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe">风暴重力球</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Gravity_Globe">原版</a> <span data-en="Equipping the vanilla Gravity Globe lets you reverse your gravity.">装备原版重力球可反转自身重力。</span></p><strong class="item-mod-label" data-en="[MOD] Storm Gravity Globe">[MOD] 风暴重力球</strong><p class="item-effect" data-en="Consume one to trigger rain and a sandstorm. In Snow biomes, the rain becomes a blizzard.">消耗 1 个可引发降雨和沙尘暴。雪原中的降雨表现为暴雪。</p><p class="item-effect" data-en="Still reverses gravity when equipped. Each recipe yields five. Shimmer cannot decraft it.">装备时保留重力反转能力。配方每次产出 5 个，禁止微光分解。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"/><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"/><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"/><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"/><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"/><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"/><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"/><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"/><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"/><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"/><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"/><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"/><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div></div><div class="article-footer"><a data-en="← Back to Wiki home" href="#home">← 返回 Wiki 首页</a><a data-en="Mod recipe index →" href="#recipes">查看MOD 配方总表 →</a></div></section>
 <section id="recipes"><h2 data-en="Mod Recipe Index">MOD 配方总表</h2><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-1"><span aria-hidden="true" class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"/><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Ancient_Chisel">原版</a> <span data-en="Accessory and crafting material. Increases mining speed by 25%.">饰品、材料。挖矿速度提高 25%。</span></p><a class="item-mod-label" data-en="[MOD] Mining Enhancement" href="#mining">[MOD] 挖掘增强</a><p class="item-effect" data-en="Mines connected ore in a chain. The cap equals pickaxe power, up to 225 blocks.">连锁挖掘相连矿石，数量上限等于镐力，最多 225 格。</p><p class="item-effect" data-en="Breaks the mining speed cap and applies a separate 1.5× mining speed multiplier.">突破挖掘速度上限，提供 1.5 倍独立挖掘速度乘区。</p><p class="item-effect" data-en="Mod effects work in eligible equipment slots across all three loadouts.">模组效果可在三套配装的有效装备槽位生效。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"/><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"/><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="22"><img alt="" loading="lazy" src="assets/items/22.png"/><span>#22</span></span><span data-en="Iron Bar ×5">铁锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="35"><img alt="" loading="lazy" src="assets/items/35.png"/><span>#35</span></span><span class="i18n-fragment" data-en=" Iron Anvil →"> 铁砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"/><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="323"><img alt="" loading="lazy" src="assets/items/323.png"/><span>#323</span></span><span data-en="Antlion Mandible ×2">蚁狮上颚 ×2</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="276"><img alt="" loading="lazy" src="assets/items/276.png"/><span>#276</span></span><span data-en="Cactus ×10">仙人掌 ×10</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="704"><img alt="" loading="lazy" src="assets/items/704.png"/><span>#704</span></span><span data-en="Lead Bar ×5">铅锭 ×5</span></span><span class="station">→ <span class="sprite" data-id="716"><img alt="" loading="lazy" src="assets/items/716.png"/><span>#716</span></span><span class="i18n-fragment" data-en=" Lead Anvil →"> 铅砧 →</span></span><span class="item"><span class="sprite" data-id="4056"><img alt="" loading="lazy" src="assets/items/4056.png"/><span>#4056</span></span><span data-en="Ancient Chisel">远古凿子</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-2"><span aria-hidden="true" class="sprite" data-id="5343"><img alt="" loading="lazy" src="assets/items/5343.png"/><span>#5343</span></span><span data-en="Peddler’s Satchel">商贩背包</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Peddler%27s_Satchel">原版</a> <span data-en="Use once per world to permanently add one item slot to the Traveling Merchant’s stock.">每个世界可用一次，永久增加旅商 1 个商品栏位。</span></p><a class="item-mod-label" data-en="[MOD] Building Enhancement" href="#peddler-satchel">[MOD] 建筑增强</a><p class="item-effect" data-en="Raises the extra stock from +1 to +4 slots in total.">额外商品栏位从 +1 提升至总计 +4。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="225"><img alt="" loading="lazy" src="assets/items/225.png"/><span>#225</span></span><span data-en="Silk ×10">丝绸 ×10</span></span><span class="station">→ <span class="sprite" data-id="332"><img alt="" loading="lazy" src="assets/items/332.png"/><span>#332</span></span><span class="i18n-fragment" data-en=" Loom →"> 织布机 →</span></span><span class="item"><span class="sprite" data-id="5343"><img alt="" loading="lazy" src="assets/items/5343.png"/><span>#5343</span></span><span data-en="Peddler's Satchel">商贩背包</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-3"><span aria-hidden="true" class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"/><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Fishing_Bobbers">原版</a> <span data-en="Grants +10 Fishing Power and changes the bobber’s appearance.">渔力 +10，改变鱼漂外观。</span></p><a class="item-mod-label" data-en="[MOD] Fishing Enhancement" href="#quest-refresh">[MOD] 钓鱼增强</a><p class="item-effect" data-en="With a Fishing Bobber or one of its upgrades equipped, you can refresh the next Angler quest after turning in the current one, without waiting for the next day.">装备钓鱼浮标或其上位浮标时，提交当前渔夫任务后即可刷新下一项任务，不必等到第二天。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="3191"><img alt="" loading="lazy" src="assets/items/3191.png"/><span>#3191</span></span><span data-en="Enchanted Nightcrawler ×5">附魔夜行者 ×5</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="2309"><img alt="" loading="lazy" src="assets/items/2309.png"/><span>#2309</span></span><span data-en="Specular Fish ×5">镜面鱼 ×5</span></span><span class="station">→ <span class="sprite" data-id="345"><img alt="" loading="lazy" src="assets/items/345.png"/><span>#345</span></span><span class="i18n-fragment" data-en=" Cooking Pot →"> 烹饪锅 →</span></span><span class="item"><span class="sprite" data-id="5139"><img alt="" loading="lazy" src="assets/items/5139.png"/><span>#5139</span></span><span data-en="Fishing Bobber">钓鱼浮标</span></span></div></div><div class="item-tooltip"><h3 class="item-name" id="recipes-topic-4"><span aria-hidden="true" class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe">风暴重力球</span></h3><p class="item-vanilla"><a data-en="Vanilla" href="https://terraria.wiki.gg/wiki/Gravity_Globe">原版</a> <span data-en="Equipping the vanilla Gravity Globe lets you reverse your gravity.">装备原版重力球可反转自身重力。</span></p><a class="item-mod-label" data-en="[MOD] Fishing Enhancement" href="#storm-globe">[MOD] 钓鱼增强</a><p class="item-effect" data-en="Consume one to trigger rain and a sandstorm. In Snow biomes, the rain becomes a blizzard.">消耗 1 个可引发降雨和沙尘暴。雪原中的降雨表现为暴雪。</p><p class="item-effect" data-en="Still reverses gravity when equipped. Each recipe yields five. Shimmer cannot decraft it.">装备时保留重力反转能力。配方每次产出 5 个，禁止微光分解。</p><h4 class="item-recipe-label" data-en="[MOD] Added recipes">[MOD] 新增合成配方</h4><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"/><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"/><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"/><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="987"><img alt="" loading="lazy" src="assets/items/987.png"/><span>#987</span></span><span data-en="Blizzard in a Bottle">暴雪瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="3380"><img alt="" loading="lazy" src="assets/items/3380.png"/><span>#3380</span></span><span data-en="Sturdy Fossil ×3">坚固化石 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"/><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"/><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"/><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="520"><img alt="" loading="lazy" src="assets/items/520.png"/><span>#520</span></span><span data-en="Soul of Light ×5">光明之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div><div class="recipe"><span class="item"><span class="sprite" data-id="857"><img alt="" loading="lazy" src="assets/items/857.png"/><span>#857</span></span><span data-en="Sandstorm in a Bottle">沙暴瓶</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="5070"><img alt="" loading="lazy" src="assets/items/5070.png"/><span>#5070</span></span><span data-en="Flinx Fur ×3">小雪怪皮毛 ×3</span></span><span class="plus">+</span><span class="item"><span class="sprite" data-id="521"><img alt="" loading="lazy" src="assets/items/521.png"/><span>#521</span></span><span data-en="Soul of Night ×5">暗影之魂 ×5</span></span><span class="station">→ <span class="sprite" data-id="398"><img alt="" loading="lazy" src="assets/items/398.png"/><span>#398</span></span><span class="i18n-fragment" data-en=" Tinkerer's Workshop →"> 工匠作坊 →</span></span><span class="item"><span class="sprite" data-id="1131"><img alt="" loading="lazy" src="assets/items/1131.png"/><span>#1131</span></span><span data-en="Storm Gravity Globe ×5">风暴重力球 ×5</span></span></div></div><h3 data-en="Fonts" id="language">字体</h3><p data-en="Chinese uses Source Han Sans CN Medium. English and numerals use DejaVu Sans Bold. Character spacing and vertical alignment have been adjusted.">中文使用思源黑体 CN Medium，英文和数字使用 DejaVu Sans Bold。调整了字符间距和中英文垂直对齐。</p><p data-en="Official Simplified Chinese is the default. You can switch to the Yagong translation.">默认使用官方简体中文，可切换为亚共汉化。</p><div class="article-footer"><a data-en="← Back to wiki home" href="#home">← 返回 Wiki 首页</a></div></section>
-</main><script>
-/* Retain image elements; leave unavailable homepage icons blank. */
-(()=>{
- const isIcon=img=>img instanceof HTMLImageElement && img.hasAttribute('data-home-icon');
- if(['content:','file:'].includes(location.protocol))for(const img of document.querySelectorAll('img[data-home-icon]')){
-  const path=img.getAttribute('src');
-  if(path?.startsWith('assets/items/'))img.dataset.iconFallbacks=['http://127.0.0.1:8080/'+path,img.dataset.iconFallbacks].filter(Boolean).join('|');
- }
- function update(img){
-  if(!(img instanceof HTMLImageElement))return;
-  if(isIcon(img)){
-   if(img.naturalWidth>0){img.hidden=false;return;}
-   img.hidden=true;
-   const candidates=(img.dataset.iconFallbacks||'').split('|').filter(Boolean);
-   let n=Number(img.dataset.iconAttempt||0);
-   if(n<candidates.length){img.dataset.iconAttempt=String(n+1);img.src=candidates[n];}
-  }else if(img.getAttribute('src')?.startsWith('assets/items/')){
-   img.hidden=!(img.naturalWidth>0);
-  }
- }
- document.addEventListener('DOMContentLoaded',()=>{
-  document.addEventListener('load',e=>update(e.target),true);
-  document.addEventListener('error',e=>update(e.target),true);
-  for(const img of document.querySelectorAll('img'))if(img.complete)update(img);
- });
-})();
-</script><script>// Keep an untranslated copy for lossless exports after switching languages.
+<aside class="reader-toc" id="reader-toc" hidden><details><summary><span class="" data-en="On this page">本页目录</span></summary><nav aria-label="本页目录" data-en-aria-label="On this page"></nav></details></aside></main><script>
+// Keep an untranslated copy for lossless exports after switching languages.
 const exportSource = document.documentElement.cloneNode(true);
 const articleId = document.documentElement.dataset.article || '';
 let replacementPending = false;
@@ -531,11 +740,37 @@ function exportHtml() {
  setTimeout(() => URL.revokeObjectURL(url), 30000);
 }
 
+function refreshReader() {
+ const main = document.querySelector('main');
+ const aside = document.getElementById('reader-toc');
+ const article = activePage && activePage.id !== 'home';
+ main.classList.toggle('reading', Boolean(article));
+ const headings = article ? Array.from(activePage.querySelectorAll('h3[id], details[id]')) : [];
+ const show = headings.length > 1;
+ main.classList.toggle('has-toc', show);
+ aside.hidden = !show;
+ if (!show) return;
+ const details = aside.querySelector('details');
+ if (aside.dataset.page !== activePage.id) {
+  details.open = window.matchMedia('(min-width:721px)').matches;
+  aside.dataset.page = activePage.id;
+ }
+ const links = headings.map(heading => {
+  const title = (heading.matches('details') ? heading.querySelector('summary') : heading).cloneNode(true);
+  for (const icon of title.querySelectorAll('.sprite')) icon.remove();
+  const link = document.createElement('a');
+  link.href = '#' + heading.id;
+  link.textContent = title.textContent.trim();
+  return link;
+ });
+ aside.querySelector('nav').replaceChildren(...links);
+}
+
 function refreshExportTools() {
  const home = activePage?.id === 'home';
  $('export-wiki').hidden = !home;
- $('export-wiki').textContent = tr('导出完整 Wiki','Export full Wiki');
- document.querySelector('header .header-top').classList.toggle('home-export-visible', home);
+ 
+ refreshReader();
  $('export-html').hidden = home;
  $('export-html').textContent = tr('导出本页 HTML','Export this page');
  document.querySelector('.export-tools').hidden = home && !replacementPending;
@@ -592,7 +827,9 @@ async function replaceArticle(file) {
   const stored = exportSource.querySelector('main > section#' + previous.id);
   stored.replaceWith(imported.cloneNode(true));
   const live = document.importNode(imported, true);
+  for (const svg of previous.querySelectorAll(".chart svg")) chartResize?.unobserve(svg);
   previous.replaceWith(live);
+  observeCharts(live);
   // Unchanged nodes may already be displayed in English. Keep their original translations.
   collectTranslations(live, previous);
   setLanguage(currentLang, false);
@@ -642,7 +879,43 @@ function setLanguage(lang,remember=true){
 const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
 const v=x=>1/(1-Math.min(x,.7)), g=x=>10/3+7*Math.asinh(12.7*(x-.7))/(3*Math.asinh(8.89)), m=x=>2*g(x), fmt=x=>x.toFixed(2)+'×';
 function node(tag,attrs,txt){const e=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(txt!==undefined)e.textContent=txt;return e}
-function graph(id,xmax,ymax,xTicks,yTicks,lines,marks,xf,yf,xlabel,ylabel){const s=$(id);s.textContent='';const L=54,R=622,T=20,B=264,X=x=>L+(R-L)*x/xmax,Y=y=>B-(B-T)*y/ymax;function add(t,a,c){s.append(node(t,a,c))}for(const y of yTicks){add('line',{x1:L,x2:R,y1:Y(y),y2:Y(y),class:'gridline'});add('text',{x:L-8,y:Y(y)+4,'text-anchor':'end'},yf(y))}for(const x of xTicks){add('line',{x1:X(x),x2:X(x),y1:T,y2:B,class:'gridline'});add('text',{x:X(x),y:B+18,'text-anchor':'middle'},xf(x))}add('path',{d:`M${L},${T}V${B}H${R}`,class:'axis',fill:'none'});add('text',{x:(L+R)/2,y:305,'text-anchor':'middle'},xlabel);add('text',{x:L,y:12},ylabel);for(const line of lines){let d='';for(let i=0;i<=180;i++){let x=xmax*i/180,y=line.fn(x);d+=(i?' L':'M')+X(x).toFixed(2)+','+Y(y).toFixed(2)}add('path',{d,fill:'none',stroke:line.color,'stroke-width':2.7,'stroke-linejoin':'round','stroke-linecap':'round',...(line.dash?{'stroke-dasharray':'6 4'}:{})})}for(const mark of marks){add('line',{x1:X(mark.x),x2:X(mark.x),y1:T,y2:B,stroke:mark.color||'#b68b50','stroke-dasharray':'4 5'});if(mark.label)add('text',{x:X(mark.x)+5,y:T+13},mark.label);if(mark.y!==undefined)add('circle',{cx:X(mark.x),cy:Y(mark.y),r:4.3,fill:mark.color||'#229b70',stroke:'white','stroke-width':1})}}
+function graph(id,xmax,ymax,xTicks,yTicks,lines,marks,xf,yf,xlabel,ylabel) {
+ const svg = $(id);
+ svg.replaceChildren();
+ const width = Math.max(230, Math.min(760, Math.round(svg.clientWidth) || 640));
+ const compact = width < 480;
+ const height = compact ? 218 : 312;
+ const left = compact ? 34 : 52, right = width - 19, top = 24, bottom = height - 47;
+ svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+ const X = x => left + (right-left)*x/xmax;
+ const Y = y => bottom - (bottom-top)*y/ymax;
+ const add = (tag, attrs, text) => svg.append(node(tag,attrs,text));
+ for (const y of yTicks) {
+  add('line',{x1:left,x2:right,y1:Y(y),y2:Y(y),class:'gridline'});
+  add('text',{x:left-6,y:Y(y)+4,'text-anchor':'end'},yf(y));
+ }
+ for (const x of xTicks) {
+  add('line',{x1:X(x),x2:X(x),y1:top,y2:bottom,class:'gridline'});
+  add('text',{x:X(x),y:bottom+17,'text-anchor':'middle'},xf(x));
+ }
+ add('path',{d:'M'+left+','+top+'V'+bottom+'H'+right,class:'axis',fill:'none'});
+ add('text',{x:(left+right)/2,y:height-5,'text-anchor':'middle'},xlabel);
+ add('text',{x:left,y:14},ylabel);
+ for (const line of lines) {
+  const points=[];
+  for(let i=0;i<=180;i++) {
+   const x=xmax*i/180;
+   points.push(X(x).toFixed(2)+','+Y(line.fn(x)).toFixed(2));
+  }
+  add('path',{d:'M'+points.join(' L'),fill:'none',stroke:line.color,'stroke-width':2.7,
+   'stroke-linejoin':'round','stroke-linecap':'round',...(line.dash ? {'stroke-dasharray':'6 4'} : {})});
+ }
+ for(const mark of marks) {
+  add('line',{x1:X(mark.x),x2:X(mark.x),y1:top,y2:bottom,stroke:mark.color||'#b68b50','stroke-dasharray':'4 5'});
+  if(mark.label) add('text',{x:X(mark.x)+5,y:top+13},mark.label);
+  if(mark.y!==undefined) add('circle',{cx:X(mark.x),cy:Y(mark.y),r:4.3,fill:mark.color||'#229b70',stroke:'white','stroke-width':1});
+ }
+}
 function stats(id,rows){const container=$(id);container.textContent='';container.append(...rows.map(([label,value])=>{let d=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=value;s.textContent=label;d.append(b,s);return d}))}
 function mine(){let x=+$('mineX').value/100,t=+$('mineT').value;$('mineXOut').textContent=Math.round(x*100)+'%';$('mineTOut').textContent=t+' tick';graph('miningChart',1.5,12,[0,.25,.5,.7,1,1.25,1.5],[0,2,4,6,8,10,12],[{fn:v,color:'#8693a7',dash:true},{fn:g,color:'#3182ce'},{fn:m,color:'#229b70'}],[{x:.7,label:tr("70% 拐点","70% inflection")},{x,y:m(x),color:'#229b70'}],x=>Math.round(x*100)+'%',y=>y+'×',tr("原版累计挖掘加成","Total vanilla mining bonus"),tr("频率倍率","Frequency multiplier"));stats('mineStats',[[tr("原版理论倍率","Vanilla theoretical multiplier"),fmt(v(x))],[tr("仅新曲线","New curve only"),fmt(g(x))],[tr("模组理论倍率","Mod theoretical multiplier"),fmt(m(x))],[tr("原版 / 模组计时","Vanilla / mod interval"),Math.max(1,Math.floor(t/v(x)))+' / '+Math.max(1,Math.floor(t/m(x)))+' tick']])}
 function place(){let t=+$('placeT').value;$('placeTOut').textContent=t+' tick';let max=Math.max(4,Math.ceil(t/5)*5);graph('placeChart',1.5,max,[0,.25,.5,.7,1,1.25,1.5],Array.from({length:6},(_,i)=>max*i/5),[{fn:v,color:'#8693a7',dash:true},{fn:x=>1+x,color:'#3182ce'},{fn:x=>t,color:'#229b70'}],[{x:.7,label:tr("挖掘封顶","Mining cap")}],x=>Math.round(x*100)+'%',y=>Number(y.toFixed(1))+'×',tr("各自类别的累计加成","Bonus in each category"),tr("频率倍率","Frequency multiplier"));stats('placeStats',[[tr("原版 +50%（理论）","Vanilla +50% (theory)"),'1.50×'],[tr("模组计时目标","Mod interval target"),'1 tick'],[tr("模组计时倍率（理论）","Mod timer multiplier (theory)"),fmt(t)]])}
@@ -659,6 +932,21 @@ const charts = [
  {input:['fishT'], required:['fishT','fishTOut','fishChart','fishStats'], render:fish},
  {input:['craftTime'], required:['craftTime','craftTimeOut','craftChart','craftStats'], render:craftGraph}
 ];
+// Repaint axes at the actual display width when a chart opens or the viewport changes.
+const chartWidths = new WeakMap();
+const chartResize = 'ResizeObserver' in window ? new ResizeObserver(entries => {
+ for (const {target,contentRect} of entries) {
+  const width = Math.round(contentRect.width);
+  if (!width || chartWidths.get(target) === width) continue;
+  chartWidths.set(target,width);
+  const plot = charts.find(chart => chart.required.includes(target.id));
+  if (plot && plot.required.every(id => $(id))) plot.render();
+ }
+}) : null;
+function observeCharts(root) {
+ for (const svg of root.querySelectorAll('.chart svg[id]')) chartResize?.observe(svg);
+}
+observeCharts(document);
 document.addEventListener('input',event=>{
  const chart=charts.find(item=>item.input.includes(event.target.id));
  if(chart?.required.every(id=>$(id))) chart.render();
@@ -705,6 +993,16 @@ function route({initial=false,explicit=false}={}){
  activePage=page;activeHash=hash;
  refreshExportTools();
  // Explicit subsection links go to that heading. Reload/back restores the saved view.
+ if (anchor) {
+  for (let el = target; el && el !== page; el = el.parentElement) if (el.matches('details')) el.open = true;
+ }
+ if (explicit && !anchor) {
+  page.classList.remove('view-in');
+  void page.offsetWidth;
+  page.classList.add('view-in');
+  const heading = page.querySelector('h1,h2');
+  if (heading) { heading.tabIndex = -1; heading.focus({preventScroll:true}); }
+ }
  if(anchor&&(explicit||!entry)){target.scrollIntoView({block:'start',behavior:'instant'})}
  else restorePosition(page,entry);
  requestAnimationFrame(()=>{if(version!==routeVersion)return;restoring=false;saveScroll()});
@@ -735,14 +1033,45 @@ $('replacement-file').addEventListener('change',event=>{
 });
 setLanguage(currentLang,false);
 route({initial:true});
-</script><script>
+
+// Keep the numeric local item first and retain the original homepage fallback order.
+(() => {
+ const localProtocol = ['content:', 'file:'].includes(location.protocol);
+ function observeImage(img, loaded) {
+  if (!(img instanceof HTMLImageElement)) return;
+  const path = img.dataset.originalItem || img.getAttribute('src') || '';
+  const item = /^assets\/items\/(\d+)\.png$/.exec(path);
+  if (!item) return;
+  if (loaded && img.naturalWidth) { img.hidden = false; return; }
+  img.dataset.originalItem = path;
+  img.hidden = true;
+  const candidates = [
+   ...(localProtocol ? ['http://127.0.0.1:8080/' + path] : []),
+   ...(img.dataset.iconFallbacks || '').split('|').filter(Boolean),
+   'https://cdn.jsdelivr.net/gh/lei1737524550/terraria-vanilla-plus@main/' + path
+  ];
+  const i = Number(img.dataset.iconAttempt || 0);
+  if (i < candidates.length) {
+   img.dataset.iconAttempt = String(i + 1);
+   img.src = candidates[i];
+  }
+ }
+ document.addEventListener('load', e => observeImage(e.target, true), true);
+ document.addEventListener('error', e => observeImage(e.target, false), true);
+ for (const img of document.querySelectorAll('img')) {
+  if (img.complete) observeImage(img, img.naturalWidth > 0);
+ }
+})();
+
+
 (()=>{if(!['content:','file:'].includes(location.protocol))return;
  const link=document.getElementById('gift-simulator-link');
  if(!link)return;
  link.href='http://127.0.0.1:8080/terra_gift_simulator/index.html';
 
 })();
-</script><script>
+
+
 (()=>{
  const list=document.getElementById('announcement-list');
  const status=document.getElementById('announcement-status');
@@ -783,4 +1112,5 @@ route({initial:true});
  }
  load();
 })();
+
 </script></body></html>

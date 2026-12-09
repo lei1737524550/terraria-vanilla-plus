@@ -33,3 +33,7 @@
 .gift-static{cursor:default}
 .gift-page .openpair{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:350px){.gift-page .gift-heading{gap:4px}.gift-page .gift-heading>.gift-hint{font-size:10px}}
+
+/* Mainline boss marker: compact Material-style flame, offline SVG. */
+#allStages .stage-mainline-flame{width:16px;height:16px;flex:0 0 16px;fill:currentColor;color:#ffb477;pointer-events:none;display:block}
+@media(max-width:350px){#allStages .stage-mainline-flame{width:13px;height:13px;flex-basis:13px}}

@@ -8,14 +8,28 @@ const key='terra-gift-run-v4';
 function gates(done){const g=new Set(['early',...done]);if(g.has('eater')||g.has('brain'))g.add('evil');if(g.has('wall')){g.add('hard');g.add('ore2');g.add('ore3');}if(mech.some(x=>g.has(x)))g.add('mech');if(mech.every(x=>g.has(x)))g.add('mech_all');return g;}
 function missing(done,source){const g=gates(done);return (req[source]||[]).filter(x=>!g.has(x));}
 function label(id,source){return +id===601&&source==='wall'?'首次进入困难模式':names[source];}
-function grant(done,boxes,source){if(!names[source]||done.has(source)||missing(done,source).length)return false;done.add(source);const progress=[...gates(done)];for(const [id,sources] of Object.entries(groups))if(sources.includes(source))boxes.set(`${id}:${source}`,{id:+id,source,progress:progress.slice()});return true;}
+// Higher-tier events also complete all previously unclaimed lower tiers.
+const eventPredecessors={goblin2:['goblin'],t2:['t1'],t3:['t1','t2']};
+function grant(done,boxes,source){
+ if(!names[source]||done.has(source)||missing(done,source).length)return false;
+ for(const stage of [...(eventPredecessors[source]||[]),source]){
+  if(done.has(stage))continue;
+  done.add(stage);
+  const progress=[...gates(done)];
+  for(const [id,sources] of Object.entries(groups))if(sources.includes(stage)){
+   const key=`${id}:${stage}`;
+   if(!boxes.has(key))boxes.set(key,{id:+id,source:stage,progress:progress.slice()});
+  }
+ }
+ return true;
+}
 // Preview the minimum legal prerequisites, without granting any real progress.
 function preview(done,source){
  const virtual=new Set(done);
  function visit(s){if(virtual.has(s))return;for(const gate of req[s]||[]){if(gates(virtual).has(gate))continue;
   if(gate==='hard')visit('wall');else if(gate==='evil'){virtual.add('evil');}
   else if(gate==='mech'){visit(mech[0]);}else if(gate==='mech_all'){for(const m of mech)visit(m);}else visit(gate);
- }virtual.add(s);}
+ }for(const stage of eventPredecessors[s]||[])virtual.add(stage);virtual.add(s);}
  visit(source);return [...gates(virtual)];
 }
 const api={key,names,mech,groups,gates,missing,label,grant,preview};if(typeof module!=='undefined')module.exports=api;else root.GiftProgress=api;

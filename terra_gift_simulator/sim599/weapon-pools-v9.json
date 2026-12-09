@@ -11713,30 +11713,12 @@
         "stage": "hardmode",
         "availability": "golem",
         "quantity": null,
-        "note": "火星暴乱；按推荐进度纳入石巨人礼盒。",
+        "note": "火星暴乱；按推荐进度纳入石巨人礼盒。；P0：替代特殊获取途径装备的传说席位。",
         "required_bosses": [],
         "source_group": "martian",
-        "tier": 3,
-        "tier_name": "卓越",
-        "item_id": 2749
-      },
-      {
-        "key": "Terraprisma",
-        "name": "泰拉棱镜",
-        "job": "召唤师",
-        "jobs": [
-          "召唤师"
-        ],
-        "group": "召唤武器",
-        "stage": "hardmode",
-        "availability": "golem",
-        "quantity": null,
-        "note": "原版需全程白天伤害击败光之女皇；高难度特殊奖励，请自行决定是否纳入。",
-        "required_bosses": [],
-        "source_group": "empress",
         "tier": 4,
         "tier_name": "传说",
-        "item_id": 5005
+        "item_id": 2749
       },
       {
         "key": "Ballista_Staff",
@@ -11845,6 +11827,23 @@
         "tier": 2,
         "tier_name": "稀有",
         "item_id": 5478
+      },
+      {
+        "key": "Desert_Tiger_Staff",
+        "name": "沙漠虎杖",
+        "job": "召唤师",
+        "group": "召唤武器",
+        "quantity": null,
+        "note": "P0：世纪之花后已可获取，补充本阶段召唤师卓越候选。",
+        "stage": "hardmode",
+        "availability": "golem",
+        "jobs": [
+          "召唤师"
+        ],
+        "required_bosses": [],
+        "tier": 3,
+        "tier_name": "卓越",
+        "item_id": 4607
       }
     ],
     "ammunition": {
@@ -13938,30 +13937,12 @@
         "stage": "hardmode",
         "availability": "cultist",
         "quantity": null,
-        "note": "天界柱碎片合成；邪教徒礼盒阶段新增。",
+        "note": "天界柱碎片合成；邪教徒礼盒阶段新增。；P0：替代特殊获取途径装备的传说席位。",
         "required_bosses": [],
         "source_group": "pillar",
-        "tier": 3,
-        "tier_name": "卓越",
-        "item_id": 3531
-      },
-      {
-        "key": "Terraprisma",
-        "name": "泰拉棱镜",
-        "job": "召唤师",
-        "jobs": [
-          "召唤师"
-        ],
-        "group": "召唤武器",
-        "stage": "hardmode",
-        "availability": "cultist",
-        "quantity": null,
-        "note": "追踪和持续伤害优秀；原版为白天光之女皇特殊奖励。",
-        "required_bosses": [],
-        "source_group": "recommended",
         "tier": 4,
         "tier_name": "传说",
-        "item_id": 5005
+        "item_id": 3531
       },
       {
         "key": "Starlight",
@@ -14034,6 +14015,23 @@
         "tier": 2,
         "tier_name": "稀有",
         "item_id": 5478
+      },
+      {
+        "key": "Desert_Tiger_Staff",
+        "name": "沙漠虎杖",
+        "job": "召唤师",
+        "group": "召唤武器",
+        "quantity": null,
+        "note": "P0：世纪之花后已可获取，补充本阶段召唤师卓越候选。",
+        "stage": "hardmode",
+        "availability": "cultist",
+        "jobs": [
+          "召唤师"
+        ],
+        "required_bosses": [],
+        "tier": 3,
+        "tier_name": "卓越",
+        "item_id": 4607
       }
     ],
     "ammunition": {
@@ -16040,11 +16038,11 @@
         "stage": "hardmode",
         "availability": "moon_lord",
         "quantity": null,
-        "note": "月亮领主直接掉落（1.4.5 版本）。",
+        "note": "月亮领主直接掉落（1.4.5 版本）。；P0：替代特殊获取途径装备的传说席位。",
         "required_bosses": [],
         "source_group": "moon_drop",
-        "tier": 3,
-        "tier_name": "卓越",
+        "tier": 4,
+        "tier_name": "传说",
         "item_id": 3065
       },
       {
@@ -16118,24 +16116,6 @@
         "tier": 2,
         "tier_name": "稀有",
         "item_id": 3473
-      },
-      {
-        "key": "Zenith",
-        "name": "天顶剑",
-        "job": "战士",
-        "jobs": [
-          "战士"
-        ],
-        "group": "其他",
-        "stage": "hardmode",
-        "availability": "moon_lord",
-        "quantity": null,
-        "note": "月亮领主后合成；直接发放会跳过原版合成过程，是否纳入由你决定。",
-        "required_bosses": [],
-        "source_group": "crafted",
-        "tier": 4,
-        "tier_name": "传说",
-        "item_id": 4956
       },
       {
         "key": "Phantasm",
@@ -16354,24 +16334,6 @@
         "item_id": 3531
       },
       {
-        "key": "Terraprisma",
-        "name": "泰拉棱镜",
-        "job": "召唤师",
-        "jobs": [
-          "召唤师"
-        ],
-        "group": "召唤武器",
-        "stage": "hardmode",
-        "availability": "moon_lord",
-        "quantity": null,
-        "note": "毕业仆从混搭核心之一。",
-        "required_bosses": [],
-        "source_group": "recommended",
-        "tier": 4,
-        "tier_name": "传说",
-        "item_id": 5005
-      },
-      {
         "key": "Lunar_Portal_Staff",
         "name": "月亮传送门法杖",
         "job": "召唤师",
@@ -16485,7 +16447,7 @@
         "job": "召唤师",
         "group": "鞭",
         "quantity": null,
-        "note": "月亮领主直接掉落（1.4.5 版本）。",
+        "note": "月亮领主直接掉落（1.4.5 版本）。；P0：替代特殊获取途径装备的传说席位。",
         "stage": "hardmode",
         "availability": "moon_lord",
         "jobs": [
@@ -16493,8 +16455,8 @@
         ],
         "required_bosses": [],
         "source_group": "moon_drop",
-        "tier": 3,
-        "tier_name": "卓越",
+        "tier": 4,
+        "tier_name": "传说",
         "item_id": 5480
       }
     ],

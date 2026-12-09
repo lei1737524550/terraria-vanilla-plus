@@ -1,6 +1,6 @@
 'use strict';
 const BoxEngine=(()=>{
-const H=typeof module!=='undefined'?require('../shared-history.js'):GiftHistory;
+const H=typeof module!=='undefined'?require('../core/shared-history.js'):GiftHistory;
 const stages=['邪恶Boss','骷髅王','血肉墙','机械三王','世纪之花','石巨人','拜月邪教徒','月亮领主'], jobs=['战士','法师','射手','召唤师'], tiers=['普通','稀有','卓越','传说'];
 const base=m=>m==='随机'?[30,34,30,6]:[36,34,27,3];
 const mech=['destroyer','twins','prime'];

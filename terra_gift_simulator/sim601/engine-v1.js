@@ -1,6 +1,6 @@
 'use strict';
 (function(root){
-const H=typeof module!=='undefined'?require('../shared-history.js'):root.GiftHistory;
+const H=typeof module!=='undefined'?require('../core/shared-history.js'):root.GiftHistory;
 const CATS=['production','support'];
 function create(data){
  const base=data.rules.probabilities.map(Number), cap=Number(data.rules.legendary_cap);
