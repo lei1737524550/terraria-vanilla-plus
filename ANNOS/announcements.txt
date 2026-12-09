@@ -1,4 +1,4 @@
 # ANNOS/ — 每行一个同目录公告文件名；最新公告放在最上面。
 # One filename per line in this folder, newest first.
 # 示例 / Example: announcement_example.txt
-announcement_example.txt
+v3.7.txt

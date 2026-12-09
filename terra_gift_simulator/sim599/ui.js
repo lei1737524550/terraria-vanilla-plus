@@ -1,15 +1,56 @@
-GiftApp.initializers[599]=function(){
-
-'use strict';const E=BoxEngine,$=id=>document.getElementById("b599-"+id), stages=[{name:'世界吞噬怪',s:0,id:3320,source:'eater'},{name:'克苏鲁之脑',s:0,id:3321,source:'brain'},{name:'骷髅王',s:1,id:3323},{name:'血肉墙',s:2,id:3324},{name:'毁灭者',s:3,id:3325,b:'destroyer'},{name:'双子魔眼',s:3,id:3326,b:'twins'},{name:'机械骷髅王',s:3,id:3327,b:'prime'},{name:'世纪之花',s:4,id:3328},{name:'石巨人',s:5,id:3329},{name:'拜月邪教徒',s:6,id:3331},{name:'月亮领主',s:7,id:3332},{name:'哥布林军队 T2',s:2,id:361}],cats=['武器','盔甲','战斗饰品'],keys=['weapon','armor','accessory'],modes=['随机','战士','射手','法师','召唤师'];let pools,goblinPool,stage=0,mode=GiftApp.mode,seen=GiftApp.seen;stages.forEach((x,i)=>x.source=GiftProgress.groups[599][i]);function el(tag,cls,text){let e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}function sprite(id,cls=''){let im=el('img','sprite '+cls);im.src=`../assets/items/${id}.png`;im.alt=`#${id}`;im.onerror=()=>{im.onerror=null;im.classList.add('missing');im.removeAttribute('src');};return im;}function config(source=stages[stage].source,progress=GiftApp.progress(599,source)){let x=stages.find(x=>x.source===source);return {...x,bosses:GiftProgress.mech.filter(k=>progress.includes(k)),m:GiftApp.mode};}function fmt(n){return Math.abs(n-Math.round(n))<1e-7?`${Math.round(n)}%`:`${n.toFixed(2)}%`;}
-function render(){mode=GiftApp.mode;let x=config();$('giftTitle').textContent='武装礼盒（'+mode+'）';if(!$('boxSlot').children.length)$('boxSlot').append(sprite(E.boxId));GiftApp.controls(599,x.source,!!pools);}
-function openPool(){if(!pools)return;renderPool();document.body.classList.add('dialog-open');$('auditDialog').showModal();$('auditResults').scrollTop=0;}
-function auditEntry(i,cls='',note=''){let line=el('div','audit-entry'),ids=i.part_ids?Object.values(i.part_ids).flat():[i.item_id];const icons=el('div','pool-icons');for(let id of ids.filter(Boolean))icons.append(sprite(id));line.append(icons);let info=el('div','itemtext');info.append(el('strong',cls,i.name+(i.quantity>1?' ×'+i.quantity:'')));if(note)info.append(el('small','muted',note));line.title='ID '+ids.join(' / ')+(i.variant_label?' · '+i.variant_label:'');line.append(info);return line;}
-function poolSection(root,title,cls=''){const s=el('section','flat-pool-group');s.append(el('h3',cls,title));const grid=el('div','pool-items');s.append(grid);root.append(s);return grid;}
-function renderPool(){const x=config(),js=mode==='随机'?E.jobs:[mode],root=$('auditResults'),p=poolFor(x);$('auditLabel').textContent=x.name+' / '+mode+(GiftProgress.missing(GiftApp.done,x.source).length?' · 阶段预览':'');root.replaceChildren();for(const j of js){const a=E.prepare(p,x.s,x.bosses,j,mode,'all',seen);if(js.length>1)root.append(el('h3','pool-job-title',j));for(let i=0;i<3;i++){root.append(el('h3','pool-cat-title',cats[i]));if(i===0){const coal=Math.max(0,100-a.outcomeWeapon.reduce((a,b)=>a+b,0));if(coal>0){const grid=poolSection(root,'煤球 · '+fmt(coal));grid.append(auditEntry(E.COAL));}if(a.refill)root.append(el('p','meta','弹药补给模式'));}for(let k=0;k<4;k++){const prob=a.probs[keys[i]][k],items=i===0?a.w[k]:i===2?a.ac[k]:k===3?a.sets:a.parts;if(!items.length&&!prob)continue;const grid=poolSection(root,E.tiers[k]+' · '+fmt(prob)+(i===1&&k<3?' · '+(k+1)+' 个不同部位':''),'t'+(k+1));for(const item of items)grid.append(auditEntry(item,'t'+(k+1)));}}
-if(j==='射手'){let heading=false;for(let k=0;k<4;k++)for(let w of a.w[k]){if(w.group==='消耗品'||w.quantity>1)continue;let ammo=E.ammoCandidates(p,x.s,x.bosses,w,k+1);if(!ammo.items.length)continue;if(!heading){root.append(el('h3','pool-cat-title','配套弹药'));heading=true;}const grid=poolSection(root,w.name+' · '+(ammo.all?'全部附赠':'随机一组'),'t'+(k+1));for(const item of ammo.items)grid.append(auditEntry(item,'t'+(k+1)));}}}if(!root.querySelector('.audit-entry'))root.append(el('p','meta','当前没有候选物品'));root.scrollTop=0;}
-$('auditX').onclick=()=>$('auditDialog').close();$('auditDialog').addEventListener('close',()=>document.body.classList.remove('dialog-open'));
-function show(r,x){$('dialogIcon').replaceChildren(sprite(E.boxId));$('resultLabel').textContent=x.name+' · '+r.job+(r.mode==='随机'?'（随机）':'');$('results').replaceChildren(...r.rewards.map(g=>{let box=el('article','reward'),head=el('div','reward-head');head.append(el('h3','',g.category),el('span',g.tier?'badge t'+g.tier:'muted',g.tier?E.tiers[g.tier-1]:g.items.some(i=>i.item_id===E.COAL.item_id)?'煤球':'未发放'));box.append(head);for(let i of g.items){let row=el('div','item'),info=el('div','itemtext');info.append(el('strong',g.tier?'t'+g.tier:'',i.name),el('div','muted','ID '+i.item_id+(i.previouslySeen?' · 已获得过':'')));row.append(sprite(i.item_id),info,el('span','qty','×'+(i.quantity||1)));box.append(row);}if(g.reason)box.append(el('p','meta',g.reason));return box;}));document.body.classList.add('dialog-open');$('rewardDialog').showModal();$('results').scrollTop=0;$('closeX').focus({preventScroll:true});$('results').scrollTop=0;}
-function poolFor(x){return x.source==='goblin2'?goblinPool:pools[x.s];}function setStage(source){const i=stages.findIndex(x=>x.source===source);if(i>=0)stage=i;}function draw(box,next,m){let x=config(box.source,box.progress),r=E.roll(poolFor(x),x.s,x.bosses,m,next,.25,Math.random,'all');E.record(r,next);return {items:r.rewards.flatMap(g=>g.items.map(i=>({...i,tier:g.tier||0}))),show:()=>show(r,x)};}
-let last=-Infinity;$('boxSlot').onclick=e=>{let t=performance.now();if(e.detail===0||t-last<450){GiftApp.cycleMode();last=-Infinity;}else last=t;};$('boxSlot').ondblclick=e=>e.preventDefault();$('claim').onclick=()=>GiftApp.claim(599,config().source);$('open').onclick=()=>GiftApp.open(599,config().source);$('viewPool').onclick=()=>openPool();$('closeX').onclick=$('closeDialog').onclick=()=>$('rewardDialog').close();$('rewardDialog').addEventListener('close',()=>{document.body.classList.remove('dialog-open');$('open').focus({preventScroll:true});});$('rewardDialog').addEventListener('click',e=>{if(e.target!==$('rewardDialog'))return;let r=$('rewardDialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('rewardDialog').close();});render();Promise.all(['sim599/weapon-pools-v9.json','sim599/goblin-t2-extra.json'].map(path=>fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}))).then(([d,extra])=>{pools=E.load(d);const wall=pools[2];goblinPool={...wall,weapon:{...wall.weapon,items:[...wall.weapon.items,...extra.items],ammunition:{...wall.weapon.ammunition,weapon_overrides:{...wall.weapon.ammunition.weapon_overrides,...extra.weapon_overrides}}}};GiftApp.register(599,render,draw,setStage);}).catch(e=>{$('status').textContent='无法加载奖池：'+e.message+'。请通过 Python HTTP 服务器访问。';});
-
-};
+'use strict';
+function weaponAdapter(data, extra) {
+  const E=BoxEngine, pools=E.load(data),wall=pools[2];
+  const goblin={...wall,weapon:{...wall.weapon,items:[...wall.weapon.items,...extra.items],ammunition:{...wall.weapon.ammunition,weapon_overrides:{...wall.weapon.ammunition.weapon_overrides,...extra.weapon_overrides}}}};
+  const ranks={eater:0,brain:0,skeletron:1,wall:2,goblin2:2,destroyer:3,twins:3,prime:3,plantera:4,golem:5,cultist:6,moon:7};
+  const cats=['武器','盔甲','战斗饰品'];
+  function config(ctx) {
+    const s=ranks[ctx.source];
+    const bosses=s>3?E.mech:s===3?E.mech.filter(k=>ctx.progress.includes(k)):[];
+    return {s,bosses,pool:ctx.source==='goblin2'?goblin:pools[s]};
+  }
+  const jobs=ctx=>ctx.mode==='随机'?E.jobs:[ctx.mode];
+  const percentages=list=>[...list,Math.max(0,100-list.reduce((sum,v)=>sum+v,0))];
+  return {
+    cats,
+    roll(ctx,seen,rng) {
+      const {pool,s,bosses}=config(ctx),r=E.roll(pool,s,bosses,ctx.mode,seen,.25,rng,'all');
+      E.record(r,seen);
+      return {job:r.job,groups:r.rewards.map(g=>({cat:g.category,tier:g.tier||0,note:g.reason,items:g.items.map(i=>({...i,tier:g.tier||0}))}))};
+    },
+    theory(ctx,seen) {
+      const {pool,s,bosses}=config(ctx),js=jobs(ctx),rows=cats.map(()=>Array(5).fill(0));
+      for(const j of js){
+        const a=E.prepare(pool,s,bosses,j,ctx.mode,'all',seen);
+        [a.outcomeWeapon,a.probs.armor,a.probs.accessory].forEach((v,c)=>percentages(v).forEach((p,t)=>rows[c][t]+=p/js.length));
+      }
+      return rows;
+    },
+    pool(ctx,seen) {
+      const {pool,s,bosses}=config(ctx),out=[];
+      for(const job of jobs(ctx)){
+        const a=E.prepare(pool,s,bosses,job,ctx.mode,'all',seen);
+        ['weapon','armor','accessory'].forEach((key,c)=>{
+          const sections=[];
+          for(let t=0;t<4;t++){
+            const items=c===0?a.w[t]:c===2?a.ac[t]:t===3?a.sets:a.parts;
+            if(items.length||a.probs[key][t])sections.push({tier:t+1,prob:a.probs[key][t],parts:c===1&&t<3?t+1:0,items:items.map(i=>({i}))});
+          }
+          const coal=percentages(a.outcomeWeapon)[4];
+          if(c===0&&coal>1e-7)sections.push({tier:0,prob:coal,items:[{i:E.COAL}]});
+          out.push({cat:cats[c],job,refill:c===0&&a.refill,sections});
+        });
+        if(job==='射手') {
+          const sections=[];
+          a.w.forEach((ws,t)=>{for(const w of ws){
+            if(w.group==='消耗品'||w.quantity>1)continue;
+            const ammo=E.ammoCandidates(pool,s,bosses,w,t+1);
+            if(ammo.items.length)sections.push({tier:t+1,weapon:w,all:ammo.all,items:ammo.items.map(i=>({i}))});
+          }});
+          if(sections.length)out.push({cat:'配套弹药',job,sections});
+        }
+      }
+      return out;
+    }
+  };
+}

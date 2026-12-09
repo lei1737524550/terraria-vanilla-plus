@@ -1,0 +1,4 @@
+Roboto and Material Symbols Rounded by Google. Distributed under the Apache License, Version 2.0.
+Noto Sans CJK SC by the Noto project. Font subset, SIL Open Font License 1.1.
+See Apache-2.0.txt and Noto-LICENSE.txt in this directory.
+Item PNGs and evergreen.webp are the unchanged assets from the Terraria Vanilla+ project at https://github.com/lei1737524550/terraria-vanilla-plus. The stage icons and opening sound are from the supplied simulator package.
