@@ -30,7 +30,7 @@ python3 -m http.server 8080
 
 将本次交付覆盖合并至现有仓库，**不要删除** `assets/items/` 和 `terra_gift_simulator/`。它们未包含在用户提供的压缩包中，本次保留原路径，不重建这些目录。缺少物品图时显示 ID 或通用图标，不再反复访问第三方图床。完整发布前请保留或恢复这两个目录。
 
-远程联机技术页保留中文原版、全部 98 项参数及交互演示；从英文首页进入仍显示中文技术正文，返回时保留所选语言。
+远程联机技术页支持简体中文和英文，保留全部 98 项参数及交互演示，与首页共享 `terraria-vanilla-plus-language` 语言偏好。英文参数与静态文案位于 `assets/js/remote-locale.js`，动态演示文案位于 `remote-demo.js`，参数搜索状态位于 `network-spec.js`。`NETWORK_SPEC.md` 为中文原始规范，`NETWORK_SPEC.en.md` 为英文译本。
 
 ## 参考规范
 
