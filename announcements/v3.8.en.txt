@@ -1,0 +1,37 @@
+Terraria Vanilla+ V3.8 Release Notes
+
+1. Remote Multiplayer
+
+Vanilla+ now includes QUIC-based peer-to-peer remote multiplayer. Players can attempt a direct connection across different local networks without hosting a dedicated signaling server or configuring DDNS.
+
+• Supports dual-stack IPv4 / IPv6, candidate discovery, UDP hole punching and STUN public endpoint discovery, with automatic selection of a mutually reachable path.
+• Uses encrypted QUIC transport with TLS 1.3, authenticated UDP probes and manually exchanged CML1 connection credentials.
+• Includes a native ARM64 communication engine on Android (Go / quic-go), with no Termux or Python runtime dependency. A separate PC tool is available for testing and connecting.
+• Android and PC can exchange host and guest roles; the guest is shown the local game address and port.
+• Persists session information and attempts automatic reconnection after accidental background termination, without requiring another exchange of valid credentials. Explicit disconnection clears the session cache.
+
+How to connect
+1. Select Create Room or Join Room on each device (use the companion connection tool on PC).
+2. Generate and exchange both credentials, paste the peer credential, and establish the connection.
+3. The host launches Terraria and opens a multiplayer world. The guest joins using the displayed local address and port (defaults: 127.0.0.1 and 17777).
+4. If switching networks invalidates the previous credentials, disconnect, regenerate and exchange them again. Do not share connection credentials publicly.
+
+Validation and limitations
+Wi-Fi, mobile data, both Android/PC role directions, reconnection after background termination, explicit disconnection and rule-based VPN compatibility have been tested. The current validation covers one host and one remote guest; direct connectivity is not guaranteed across every NAT, carrier or VPN environment. STUN discovers endpoints only and does not relay game traffic. No TURN relay is included. Automatic reconnection depends on credential validity and network reachability.
+
+2. Vanilla+ Launcher Rework
+
+• Adds a dedicated launcher with centralized Mods, Wiki, Backpack, Remote and Settings pages.
+• Tap a mod to add it directly to the backpack. Each backpack entry has a removal action and an on/off switch; configuration is saved automatically.
+• Multiplayer support for Vanilla Enhancements is enabled by default; individual feature compatibility remains subject to game mechanics and the verified scope.
+• Adopts continuous corners, a unified shape system and a compact layout, removing redundant headings, navigation labels and unnecessary actions.
+• Opens the Wiki and gift simulator in an external browser to avoid embedded-page scaling issues.
+
+3. Wiki and Technical Documentation
+
+• Adds a remote multiplayer reference page with the communication architecture, interactive connection flow, IPv4 / IPv6 simulations and the complete network protocol specification.
+• Documents the CML1 protocol, ports, hole-punching intervals, authenticated packets, QUIC parameters and session recovery for future maintenance and reconstruction.
+• Separates Chinese and English release notes and improves the frontend file structure.
+
+This mod is permanently free. Commercial monetization in any form is prohibited. Back up your game saves before updating.
+Made by Cain.

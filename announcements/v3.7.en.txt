@@ -1,0 +1,31 @@
+Terraria Vanilla+ V3.7 Release Notes
+
+1. Vanilla Quality of Life
+New independent module: Better Fishing Info. Enabled by default, multiplayer-compatible and requires no host authorization. The Fisherman’s Pocket Guide and its upgrades show effective liquid tile count, today’s quest fish and its habitat while preserving vanilla Fishing Power information. Fishing mechanics are unchanged.
+
+2. Vein Mining Rework
+• New chat commands: /c he (help), /c pr (block list), /c ad (add blocks), /c rm (remove blocks), /c st (recall all Mining Avatars). Supports item IDs, localized names and multiple arguments.
+• Combines BFS and DFS; separates vein discovery, route planning and mining to improve continuity in irregular veins.
+• Large veins use batched discovery, frontier continuation and multi-frame scheduling without a fixed cumulative mining cap.
+• Improves independent avatar tasks, assignment, food and rest, whip interactions, ore collection and return behavior.
+• Avatars unlock at 45% pickaxe power; each additional 45% adds one avatar, up to five. Mining speed uses a separate 2× multiplier.
+• Improves handling of desert fossils, gravity-affected blocks, grass and other special blocks.
+
+3. Multiplayer Support
+• Adds a multiplayer support option for Vanilla Enhancements.
+• Reworks host and member authorization. Authorized members can use vein mining, tile placement and wall placement enhancements.
+• Improves tile edits, item drops, remote avatar visuals and cleanup after disconnections or invalid tasks.
+• Fast Bites has a separate member authorization patch awaiting multiplayer device testing. Other enhancements retain their existing multiplayer implementation; full compatibility is not guaranteed.
+
+4. Independent Modules and Mechanics
+Vanilla Enhancements are split into Traveling Merchant Guarantee, Mining Enhancement, Tile Placement Enhancement, Wall Placement Enhancement, Peddler’s Satchel, Fast Bites, Angler Quest Refresh and Storm Gravity Globe.
+Angler Quest Refresh now preserves today’s quest fish and resets only the player’s own completion eligibility.
+
+5. Interface and Wiki
+• Refines module order, bilingual labels and item icons; removes extra decorative brackets around item icons.
+• The Wiki uses Remove Safe Area in place of Symmetric UI.
+• Rebuilds the Wiki with Material 3 Expressive, organizing 15 features into three categories: Vanilla Quality of Life, Interface and Vanilla Enhancements.
+• Integrates the Mod Recipe Index, gift simulator and announcements.
+
+This mod is permanently free. Commercial monetization in any form is prohibited.
+Made by Cain.
